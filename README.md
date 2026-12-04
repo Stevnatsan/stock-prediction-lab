@@ -7,7 +7,7 @@
 ## Live scoreboard
 
 <!-- scoreboard:start -->
-**Updated:** 2026-12-03 21:33 UTC · predictions made after the close of 2026-12-03
+**Updated:** 2026-12-04 01:59 UTC · predictions made after the close of 2026-12-03
 
 ### Next-session calls
 
