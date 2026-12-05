@@ -1,6 +1,6 @@
 # Stock prediction lab: latest report
 
-Generated 2026-12-05 03:39 UTC.
+Generated 2026-12-05 09:01 UTC.
 
 ## Next-session calls
 
@@ -152,7 +152,7 @@ Hypothetical: each session a strategy buys, at the open, the (up to) 3 stocks it
 | Top 3 by logistic, price only | 1,085 | +22.9% | +4.9% | 0.33 | 50.4% |
 | Top 3 by logistic, all sources (VADER) | 1,085 | +18.6% | +4.0% | 0.30 | 50.1% |
 | Top 3 by logistic, all sources (FinBERT) | 1,085 | +19.2% | +4.2% | 0.31 | 50.0% |
-| Top 3 by gradient boosting | 1,026 | +49.0% | +10.3% | 0.60 | 36.6% |
+| Top 3 by gradient boosting | 1,026 | +48.6% | +10.2% | 0.60 | 36.7% |
 | Top 3 by ensemble | 1,026 | +4.6% | +1.1% | 0.15 | 45.8% |
 | Buy every stock, every session | 1,085 | -16.4% | -4.1% | -0.14 | 51.9% |
 
@@ -178,33 +178,31 @@ No paper orders yet. Connect an Alpaca paper account (see the README) and the ch
 | alpaca | 0 | 0 | 0 | skipped: set ALPACA_API_KEY and ALPACA_SECRET_KEY to enable |
 | analysts | 10 | 0 | 7786 |  |
 | earnings | 10 | 0 | 500 |  |
-| finbert | 10 | 0 | 581 |  |
+| finbert | 10 | 0 | 122 |  |
 | finnhub | 0 | 0 | 0 | skipped: set FINNHUB_API_KEY to enable |
 | fred | 0 | 1 | 0 | ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20) |
-| google_news | 10 | 0 | 993 |  |
+| google_news | 9 | 1 | 895 | HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=JPM+stock&hl=en-US&gl=US&ceid=US:en |
 | macro_yahoo | 1 | 0 | 1090 |  |
-| major_news | 10 | 0 | 1000 |  |
-| options | 10 | 0 | 20 |  |
+| major_news | 8 | 2 | 800 | HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28unh+OR+unitedhealth%29+%28site%3Areuters.com+OR+site%3Abloomberg.com+OR+site%3Acnbc.com+OR+site%3Awsj.co |
 | prices | 11 | 0 | 11957 |  |
 | reddit | 0 | 0 | 0 | skipped: set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to enable |
 | sec_filings | 0 | 0 | 0 | skipped: set SEC_USER_AGENT to enable |
-| stocktwits | 10 | 0 | 300 |  |
-| yahoo_rss | 10 | 0 | 185 |  |
+| yahoo_rss | 10 | 0 | 186 |  |
 
 ## This run, per stock
 
 | Stock | Status | Data through | History replayed | Scored today | Headlines (24 h) |
 |---|---|---|---|---|---|
-| AAPL | ok | 2026-12-04 | 0 | 8 | 61 |
-| MSFT | ok | 2026-12-04 | 0 | 8 | 48 |
-| NVDA | ok | 2026-12-04 | 0 | 8 | 89 |
-| AMZN | ok | 2026-12-04 | 0 | 8 | 40 |
-| GOOGL | ok | 2026-12-04 | 0 | 8 | 40 |
-| META | ok | 2026-12-04 | 0 | 8 | 31 |
-| TSLA | ok | 2026-12-04 | 0 | 8 | 37 |
-| JPM | ok | 2026-12-04 | 0 | 8 | 20 |
-| XOM | ok | 2026-12-04 | 0 | 8 | 11 |
-| UNH | ok | 2026-12-04 | 0 | 8 | 15 |
+| AAPL | ok | 2026-12-04 | 0 | 0 | 0 |
+| MSFT | ok | 2026-12-04 | 0 | 0 | 0 |
+| NVDA | ok | 2026-12-04 | 0 | 0 | 0 |
+| AMZN | ok | 2026-12-04 | 0 | 0 | 0 |
+| GOOGL | ok | 2026-12-04 | 0 | 0 | 0 |
+| META | ok | 2026-12-04 | 0 | 0 | 0 |
+| TSLA | ok | 2026-12-04 | 0 | 0 | 0 |
+| JPM | ok | 2026-12-04 | 0 | 0 | 0 |
+| XOM | ok | 2026-12-04 | 0 | 0 | 0 |
+| UNH | ok | 2026-12-04 | 0 | 0 | 0 |
 
 ---
 
