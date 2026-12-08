@@ -1,6 +1,6 @@
 # Market insight
 
-Generated 2026-12-08 07:41 UTC. Plain-language snapshot of each stock. Describes what has happened; it is not a forecast or advice.
+Generated 2026-12-08 11:52 UTC. Plain-language snapshot of each stock. Describes what has happened; it is not a forecast or advice.
 
 ## The market (SPY) · $721.14 on 2026-12-07
 
@@ -28,14 +28,14 @@ Generated 2026-12-08 07:41 UTC. Plain-language snapshot of each stock. Describes
 - A typical day moves it about 0.9%. Lately it is calmer than its usual year (19% vs 25% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 18 percentage points.
 - It is close to its 1-year high of $358.54 (-2.5%).
-- News mood over the last week: negative (597 headlines).
+- News mood over the last week: negative (600 headlines).
 - The models give 56% odds the next session closes above its open (a slight lean to rise). On this stock they were right 49.2% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
 
-- 2026-12-07: Apple Stocks Rise 1.25% as Evercore ISI Brands It a Super Staple
-- 2026-12-07: iPhone owners can claim a piece of Apple’s $250 million Siri settlement—and the fewer people who file by Dec. 21, the more everyone gets
 - 2026-12-08: Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub
+- 2026-12-08: Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas
+- 2026-12-08: ‘Big Short’ Investor Steve Eisman Won’t Sell ‘Very Expensive’ Apple Stock — Weighs Musk’s ‘Telepocalypse’ And Meta’s Soaring Costs
 
 ## MSFT · $458.57 on 2026-12-07
 
@@ -44,14 +44,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.3%. Lately it is about as jumpy as its usual year (28% vs 34% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 10 percentage points.
 - It sits 17% below its 1-year high of $554.73.
-- News mood over the last week: negative (471 headlines).
+- News mood over the last week: negative (484 headlines).
 - The models give 37% odds the next session closes above its open (a slight lean to fall). On this stock they were right 50.8% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
 
-- 2026-12-04: Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake - TradingView
+- 2026-12-08: Microsoft Has Fallen 18% in a Month, but One Analyst Says Its Customers Aren’t Going Anywhere
+- 2026-12-08: S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus - TradingView
 - 2026-12-08: S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus - Yahoo Finance
-- 2026-12-05: Microsoft Stock Just Had Its Worst Week Since March 2020 - 24/7 Wall St.
 
 ## NVDA · $130.87 on 2026-12-07
 
@@ -60,14 +60,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.9%. Lately it is choppier than its usual year (137% vs 53% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 35 percentage points.
 - It sits 45% below its 1-year high of $238.86.
-- News mood over the last week: negative (754 headlines).
+- News mood over the last week: negative (742 headlines).
 - The models give 40% odds the next session closes above its open (a slight lean to fall). On this stock they were right 53.3% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
 
-- 2026-12-07: Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses - Yahoo Finance
-- 2026-12-07: Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street - Yahoo Finance
-- 2026-12-08: S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus - Yahoo Finance
+- 2026-12-08: Stock Market Today: Nvidia's (NVDA) Slide Deepens and Tesla (TSLA) Loses Its SpaceX (SPCX) Lifeline as Chips Drag the Nasdaq Lower - ChartMill
+- 2026-12-08: Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit
+- 2026-12-08: Nvidia Stock Has a New Problem. Its Delayed Filing Could Raise Bigger Questions
 
 ## AMZN · $255.26 on 2026-12-07
 
@@ -76,14 +76,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.4%. Lately it is about as jumpy as its usual year (40% vs 35% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 5 percentage points.
 - It sits 10% below its 1-year high of $284.02.
-- News mood over the last week: mixed (619 headlines).
+- News mood over the last week: mixed (630 headlines).
 - The models give 48% odds the next session closes above its open (a slight lean to fall). On this stock they were right 55.8% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
 
-- 2026-12-07: Amazon Stock (AMZN) Falls 1.6% as Tech Stocks Slide (Dec 4) - Gotrade
-- 2026-12-07: AWS re:Invent boosts Deutsche Bank’s confidence in Amazon stock - Investing.com
 - 2026-12-07: AWS Says It Now Brings Data Center Space Online in About 12 Months, Down From 30. Good News for Amazon - TIKR.com
+- 2026-12-07: Amazon's Profit Got An Anthropic Boost. Its Stock Didn't.
+- 2026-12-07: Amazon Stocks Move Higher as TD Cowen Names It Top 2027 Pick - TradingView
 
 ## GOOGL · $287.75 on 2026-12-07
 
@@ -92,7 +92,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.2%. Lately it is choppier than its usual year (47% vs 35% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 16 percentage points.
 - It sits 28% below its 1-year high of $401.81.
-- News mood over the last week: negative (631 headlines).
+- News mood over the last week: negative (645 headlines).
 - The models give 56% odds the next session closes above its open (a slight lean to rise). On this stock they were right 54.2% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
@@ -108,7 +108,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.9%. Lately it is about as jumpy as its usual year (50% vs 43% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 8 percentage points.
 - It sits 16% below its 1-year high of $777.59.
-- News mood over the last week: negative (719 headlines).
+- News mood over the last week: negative (711 headlines).
 - The models give 50% odds the next session closes above its open (a slight lean to fall). On this stock they were right 54.2% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
@@ -124,14 +124,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.6%. Lately it is choppier than its usual year (74% vs 48% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 26 percentage points.
 - It sits 25% below its 1-year high of $489.88.
-- News mood over the last week: negative (584 headlines).
+- News mood over the last week: negative (599 headlines).
 - The models give 50% odds the next session closes above its open (a slight lean to fall). On this stock they were right 58.3% of the time over the last 120 sessions, a meaningful edge, if it lasts.
 
 Headlines with the strongest tone this week:
 
+- 2026-12-08: TSLA: Tesla Stock Plunges 10% as Blockbuster $3.5 Trillion SpaceX Merger Talks Collapse - TradingView
 - 2026-12-08: S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus - Yahoo Finance
 - 2026-12-08: S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus
-- 2026-12-08: Tesla Stock (TSLA) Falls 10.4% After SpaceX Merger Talks End (Dec 7) - Gotrade
 
 ## JPM · $314.78 on 2026-12-07
 
@@ -140,7 +140,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 0.8%. Lately it is about as jumpy as its usual year (23% vs 23% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 5 percentage points.
 - It sits 13% below its 1-year high of $363.37.
-- News mood over the last week: mixed (348 headlines).
+- News mood over the last week: mixed (353 headlines).
 - The models give 36% odds the next session closes above its open (a slight lean to fall). On this stock they were right 48.3% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -156,7 +156,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 0.8%. Lately it is calmer than its usual year (21% vs 27% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 36 percentage points.
 - It sits 13% below its 1-year high of $186.08.
-- News mood over the last week: positive (185 headlines).
+- News mood over the last week: positive (184 headlines).
 - The models give 61% odds the next session closes above its open (a slight lean to rise). On this stock they were right 54.2% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
@@ -172,7 +172,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.1%. Lately it is choppier than its usual year (51% vs 36% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 5 percentage points.
 - It sits 17% below its 1-year high of $430.90.
-- News mood over the last week: positive (116 headlines).
+- News mood over the last week: positive (113 headlines).
 - The models give 52% odds the next session closes above its open (a slight lean to rise). On this stock they were right 50.8% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
