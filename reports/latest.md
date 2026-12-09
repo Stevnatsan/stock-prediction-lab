@@ -1,6 +1,6 @@
 # Stock prediction lab: latest report
 
-Generated 2026-12-09 06:44 UTC.
+Generated 2026-12-09 12:45 UTC.
 
 ## Next-session calls
 
@@ -152,7 +152,7 @@ Hypothetical: each session a strategy buys, at the open, the (up to) 3 stocks it
 | Top 3 by logistic, price only | 1,087 | +23.6% | +5.0% | 0.34 | 50.4% |
 | Top 3 by logistic, all sources (VADER) | 1,087 | +17.8% | +3.9% | 0.29 | 50.0% |
 | Top 3 by logistic, all sources (FinBERT) | 1,087 | +18.4% | +4.0% | 0.30 | 50.0% |
-| Top 3 by gradient boosting | 1,028 | +47.5% | +10.0% | 0.59 | 36.8% |
+| Top 3 by gradient boosting | 1,028 | +47.4% | +10.0% | 0.58 | 36.8% |
 | Top 3 by ensemble | 1,028 | +4.1% | +1.0% | 0.15 | 45.7% |
 | Buy every stock, every session | 1,087 | -16.3% | -4.0% | -0.14 | 51.9% |
 
@@ -178,33 +178,31 @@ No paper orders yet. Connect an Alpaca paper account (see the README) and the ch
 | alpaca | 0 | 0 | 0 | skipped: set ALPACA_API_KEY and ALPACA_SECRET_KEY to enable |
 | analysts | 10 | 0 | 7786 |  |
 | earnings | 10 | 0 | 500 |  |
-| finbert | 10 | 0 | 813 |  |
+| finbert | 10 | 0 | 373 |  |
 | finnhub | 0 | 0 | 0 | skipped: set FINNHUB_API_KEY to enable |
 | fred | 0 | 1 | 0 | ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20) |
-| google_news | 10 | 0 | 995 |  |
-| macro_yahoo | 1 | 0 | 1089 |  |
+| google_news | 10 | 0 | 993 |  |
+| macro_yahoo | 1 | 0 | 1090 |  |
 | major_news | 10 | 0 | 1000 |  |
-| options | 10 | 0 | 20 |  |
 | prices | 11 | 0 | 11946 |  |
 | reddit | 0 | 0 | 0 | skipped: set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to enable |
 | sec_filings | 0 | 0 | 0 | skipped: set SEC_USER_AGENT to enable |
-| stocktwits | 10 | 0 | 300 |  |
-| yahoo_rss | 10 | 0 | 185 |  |
+| yahoo_rss | 10 | 0 | 191 |  |
 
 ## This run, per stock
 
 | Stock | Status | Data through | History replayed | Scored today | Headlines (24 h) |
 |---|---|---|---|---|---|
-| AAPL | ok | 2026-12-08 | 0 | 8 | 50 |
-| MSFT | ok | 2026-12-08 | 0 | 8 | 68 |
-| NVDA | ok | 2026-12-08 | 0 | 8 | 82 |
-| AMZN | ok | 2026-12-08 | 0 | 8 | 60 |
-| GOOGL | ok | 2026-12-08 | 0 | 8 | 30 |
-| META | ok | 2026-12-08 | 0 | 8 | 52 |
-| TSLA | ok | 2026-12-08 | 0 | 8 | 49 |
-| JPM | ok | 2026-12-08 | 0 | 8 | 38 |
-| XOM | ok | 2026-12-08 | 0 | 8 | 9 |
-| UNH | ok | 2026-12-08 | 0 | 8 | 10 |
+| AAPL | ok | 2026-12-08 | 0 | 0 | 0 |
+| MSFT | ok | 2026-12-08 | 0 | 0 | 0 |
+| NVDA | ok | 2026-12-08 | 0 | 0 | 0 |
+| AMZN | ok | 2026-12-08 | 0 | 0 | 0 |
+| GOOGL | ok | 2026-12-08 | 0 | 0 | 0 |
+| META | ok | 2026-12-08 | 0 | 0 | 0 |
+| TSLA | ok | 2026-12-08 | 0 | 0 | 0 |
+| JPM | ok | 2026-12-08 | 0 | 0 | 0 |
+| XOM | ok | 2026-12-08 | 0 | 0 | 0 |
+| UNH | ok | 2026-12-08 | 0 | 0 | 0 |
 
 ---
 
