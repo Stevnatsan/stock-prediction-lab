@@ -1,6 +1,6 @@
 # Market insight
 
-Generated 2026-12-16 09:51 UTC. Plain-language snapshot of each stock. Describes what has happened; it is not a forecast or advice.
+Generated 2026-12-16 12:22 UTC. Plain-language snapshot of each stock. Describes what has happened; it is not a forecast or advice.
 
 ## The market (SPY) · $697.43 on 2026-12-14
 
@@ -28,7 +28,7 @@ Generated 2026-12-16 09:51 UTC. Plain-language snapshot of each stock. Describes
 - A typical day moves it about 0.9%. Lately it is calmer than its usual year (20% vs 25% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 18 percentage points.
 - It is close to its 1-year high of $358.54 (-7.2%).
-- News mood over the last week: mixed (641 headlines).
+- News mood over the last week: mixed (629 headlines).
 - The models give 60% odds the next session closes above its open (a slight lean to rise). On this stock they were right 49.2% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -44,7 +44,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.3%. Lately it is about as jumpy as its usual year (33% vs 35% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 13 percentage points.
 - It sits 23% below its 1-year high of $554.73.
-- News mood over the last week: negative (575 headlines).
+- News mood over the last week: negative (584 headlines).
 - The models give 42% odds the next session closes above its open (a slight lean to fall). On this stock they were right 50.0% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -60,14 +60,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 2.1%. Lately it is choppier than its usual year (137% vs 53% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 34 percentage points.
 - It sits 48% below its 1-year high of $238.86.
-- News mood over the last week: negative (618 headlines).
+- News mood over the last week: negative (628 headlines).
 - The models give 59% odds the next session closes above its open (a slight lean to rise). On this stock they were right 53.3% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
 
-- 2026-12-16: Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’ - MarketWatch
 - 2026-12-16: Nvidia shares down 50% from peak as reports of further Huang affairs emerge
-- 2026-12-16: NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed - Yahoo Finance
+- 2026-12-16: Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next - Yahoo Finance
+- 2026-12-16: Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next
 
 ## AMZN · $253.28 on 2026-12-14
 
@@ -76,14 +76,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.4%. Lately it is about as jumpy as its usual year (40% vs 35% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 8 percentage points.
 - It sits 11% below its 1-year high of $284.02.
-- News mood over the last week: mixed (580 headlines).
+- News mood over the last week: mixed (566 headlines).
 - The models give 61% odds the next session closes above its open (a slight lean to rise). On this stock they were right 56.7% of the time over the last 120 sessions, a meaningful edge, if it lasts.
 
 Headlines with the strongest tone this week:
 
 - 2026-12-15: Amazon doubles down on threat to move delivery operations out of NYC if Mamdani-backed bill passes
 - 2026-12-15: EXCLUSIVE: Amazon to face new labor complaint over Chicago area delivery drivers, emails show - Reuters
-- 2026-12-16: Nvidia Shares Edge Higher Overnight - Apple (NASDAQ:AAPL), Amazon.com (NASDAQ:AMZN) - Benzinga
+- 2026-12-16: Alphabet (GOOGL) vs. Amazon (AMZN): Which AI Giant Has Stronger Upside in 2027, According to Analysts? - TipRanks
 
 ## GOOGL · $266.59 on 2026-12-14
 
@@ -92,7 +92,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.2%. Lately it is choppier than its usual year (47% vs 35% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 17 percentage points.
 - It sits 34% below its 1-year high of $401.81.
-- News mood over the last week: negative (702 headlines).
+- News mood over the last week: negative (699 headlines).
 - The models give 41% odds the next session closes above its open (a slight lean to fall). On this stock they were right 55.0% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
@@ -108,14 +108,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.9%. Lately it is about as jumpy as its usual year (52% vs 43% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 1 percentage points.
 - It sits 15% below its 1-year high of $777.00.
-- News mood over the last week: negative (675 headlines).
+- News mood over the last week: negative (677 headlines).
 - The models give 47% odds the next session closes above its open (a slight lean to fall). On this stock they were right 55.0% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
 
-- 2026-12-14: Meta Platforms (NASDAQ:META) Stock Falls 4.1% on Analyst Downgrade - MarketBeat
 - 2026-12-15: Meta (NASDAQ:META) Stock Tumbles as Global Outages and Analyst Price Target Cut Shake Investor Confidence - Stocks Down Under
-- 2026-12-14: Meta Platforms Stock (META) Drops as Company Says Outages Are ‘Not a Cyber Attack’ - TipRanks
+- 2026-12-15: Meta Hit With €275M French Antitrust Fine Over Ad Verification Rules — Watchdog Finds Discriminatory Treatment Of Adloox - Yahoo Finance
+- 2026-12-15: Meta Fined €275 Million by French Watchdog Over Ad Practices - Bloomberg
 
 ## TSLA · $362.57 on 2026-12-14
 
@@ -124,14 +124,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.6%. Lately it is choppier than its usual year (73% vs 49% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 21 percentage points.
 - It sits 26% below its 1-year high of $489.88.
-- News mood over the last week: negative (473 headlines).
+- News mood over the last week: negative (483 headlines).
 - The models give 66% odds the next session closes above its open (a slight lean to rise). On this stock they were right 57.5% of the time over the last 120 sessions, a meaningful edge, if it lasts.
 
 Headlines with the strongest tone this week:
 
-- 2026-12-15: Buying Tesla “Would’ve Cut Their Earnings per Share Next Year by 60%,” per Jim Chanos. SpaceX Holders Got Lucky
 - 2026-12-15: Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there
 - 2026-12-15: Tesla Stock (NASDAQ:TSLA) Gains amid New, Unexpected Cybertruck Win - TipRanks
+- 2026-12-16: Tesla Stock (TSLA) Rises 1.0% on EU Assisted Driving Vote (Dec 15) - Gotrade
 
 ## JPM · $294.09 on 2026-12-14
 
@@ -140,14 +140,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (24% vs 23% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 8 percentage points.
 - It sits 19% below its 1-year high of $363.37.
-- News mood over the last week: negative (441 headlines).
+- News mood over the last week: negative (464 headlines).
 - The models give 59% odds the next session closes above its open (a slight lean to rise). On this stock they were right 47.5% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
 
 - 2026-12-15: JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook - MarketWatch
 - 2026-12-14: JPMorgan Stock Nears a Bear Market After Plunging 19% From Its August High - Yahoo Finance
-- 2026-12-15: JPMorgan Stock Nears a Bear Market After Plunging 19% From Its August High - BeInCrypto
+- 2026-12-16: JPMorgan Now Has Wall Street’s Lowest S&P 500 Target for 2027
 
 ## XOM · $151.23 on 2026-12-14
 
@@ -156,7 +156,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (27% vs 28% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 28 percentage points.
 - It sits 19% below its 1-year high of $186.08.
-- News mood over the last week: negative (137 headlines).
+- News mood over the last week: negative (139 headlines).
 - The models give 54% odds the next session closes above its open (a slight lean to rise). On this stock they were right 54.2% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
@@ -172,11 +172,11 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.1%. Lately it is choppier than its usual year (51% vs 36% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 1 percentage points.
 - It sits 21% below its 1-year high of $430.90.
-- News mood over the last week: negative (171 headlines).
+- News mood over the last week: negative (190 headlines).
 - The models give 51% odds the next session closes above its open (a slight lean to rise). On this stock they were right 48.3% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
 
 - 2026-12-15: UnitedHealth expects double-digit earnings growth in 2027 - StockTitan
-- 2026-12-12: UnitedHealth Has Slumped Since July: Why Morgan Stanley Still Sees 55% Upside
+- 2026-12-15: UnitedHealth (UNH) Projects 2026 Adjusted Earnings Above Consensus - GuruFocus
 - 2026-12-14: UnitedHealth's Medicaid Exposure: Could Funding Gaps Squeeze Margins?

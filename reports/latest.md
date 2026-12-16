@@ -1,6 +1,6 @@
 # Stock prediction lab: latest report
 
-Generated 2026-12-16 09:51 UTC.
+Generated 2026-12-16 12:22 UTC.
 
 ## Next-session calls
 
@@ -176,35 +176,33 @@ No paper orders yet. Connect an Alpaca paper account (see the README) and the ch
 | Source | Calls ok | Failed | Items | Note |
 |---|---|---|---|---|
 | alpaca | 0 | 0 | 0 | skipped: set ALPACA_API_KEY and ALPACA_SECRET_KEY to enable |
-| analysts | 0 | 10 | 0 | ValueError: no analyst actions returned |
+| analysts | 10 | 0 | 7762 |  |
 | earnings | 10 | 0 | 500 |  |
-| finbert | 10 | 0 | 511 |  |
+| finbert | 10 | 0 | 232 |  |
 | finnhub | 0 | 0 | 0 | skipped: set FINNHUB_API_KEY to enable |
 | fred | 0 | 1 | 0 | ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20) |
-| google_news | 9 | 1 | 905 | HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=META+stock&hl=en-US&gl=US&ceid=US:en |
+| google_news | 10 | 0 | 1004 |  |
 | macro_yahoo | 1 | 0 | 1089 |  |
-| major_news | 10 | 0 | 900 |  |
-| options | 0 | 10 | 0 | ValueError: no option expiry at least a week out |
+| major_news | 9 | 1 | 900 | HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28amazon+OR+amzn%29+%28site%3Areuters.com+OR+site%3Abloomberg.com+OR+site%3Acnbc.com+OR+site%3Awsj.com+OR+ |
 | prices | 11 | 0 | 11935 |  |
 | reddit | 0 | 0 | 0 | skipped: set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to enable |
 | sec_filings | 0 | 0 | 0 | skipped: set SEC_USER_AGENT to enable |
-| stocktwits | 10 | 0 | 300 |  |
-| yahoo_rss | 10 | 0 | 177 |  |
+| yahoo_rss | 10 | 0 | 166 |  |
 
 ## This run, per stock
 
 | Stock | Status | Data through | History replayed | Scored today | Headlines (24 h) |
 |---|---|---|---|---|---|
-| AAPL | ok | 2026-12-14 | 0 | 0 | 73 |
-| MSFT | ok | 2026-12-14 | 0 | 0 | 101 |
-| NVDA | ok | 2026-12-14 | 0 | 0 | 119 |
-| AMZN | ok | 2026-12-14 | 0 | 0 | 92 |
-| GOOGL | ok | 2026-12-14 | 0 | 0 | 79 |
-| META | ok | 2026-12-14 | 0 | 0 | 59 |
-| TSLA | ok | 2026-12-14 | 0 | 0 | 76 |
-| JPM | ok | 2026-12-14 | 0 | 0 | 46 |
-| XOM | ok | 2026-12-14 | 0 | 0 | 13 |
-| UNH | ok | 2026-12-14 | 0 | 0 | 21 |
+| AAPL | ok | 2026-12-14 | 0 | 0 | 0 |
+| MSFT | ok | 2026-12-14 | 0 | 0 | 0 |
+| NVDA | ok | 2026-12-14 | 0 | 0 | 0 |
+| AMZN | ok | 2026-12-14 | 0 | 0 | 0 |
+| GOOGL | ok | 2026-12-14 | 0 | 0 | 0 |
+| META | ok | 2026-12-14 | 0 | 0 | 0 |
+| TSLA | ok | 2026-12-14 | 0 | 0 | 0 |
+| JPM | ok | 2026-12-14 | 0 | 0 | 0 |
+| XOM | ok | 2026-12-14 | 0 | 0 | 0 |
+| UNH | ok | 2026-12-14 | 0 | 0 | 0 |
 
 ---
 
