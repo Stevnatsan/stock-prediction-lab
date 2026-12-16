@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T20:19:26+00:00",
+ "generated": "2026-12-16T09:51:13+00:00",
  "market": {
   "as_of": "2026-12-14",
   "close": 697.43,
@@ -7,17 +7,17 @@
    "1 week": -0.032878527735304086,
    "1 month": -0.07883823281165281,
    "3 months": -0.07688001783760989,
-   "1 year": 0.02290346600551696
+   "1 year": 0.02290337443646817
   },
   "ytd": 0.030732939635150336,
   "high_1y": 779.09,
   "low_1y": 628.78,
   "off_high": -0.10481463164055682,
   "sma50": 747.474794921875,
-  "sma200": 733.3246353149414,
-  "rsi_14": 34.10729339654918,
+  "sma200": 733.3246350097656,
+  "rsi_14": 34.107293395135244,
   "vol_now": 0.27861176771866364,
-  "vol_1y": 0.15412146031150062,
+  "vol_1y": 0.15412142657344224,
   "typical_day": 0.00534437709072233,
   "up_days_1y": 0.49603174603174605,
   "summary": [
@@ -35,27 +35,27 @@
     "3 months": 0.004776891294084429,
     "1 year": 0.200694206330158
    },
-   "ytd": 0.22794461879518502,
+   "ytd": 0.2279444804723374,
    "high_1y": 358.54,
    "low_1y": 245.84,
    "off_high": -0.07215371925207681,
    "sma50": 345.8039855957031,
-   "sma200": 308.8989221954346,
-   "rsi_14": 36.299919016326605,
+   "sma200": 308.8989205169678,
+   "rsi_14": 36.299919066473244,
    "vol_now": 0.19882403792592362,
-   "vol_1y": 0.2520558719521972,
+   "vol_1y": 0.25205595231020556,
    "typical_day": 0.0093483624404192,
    "up_days_1y": 0.5119047619047619,
    "vs_market": {
     "3 months": 0.08165690913169432,
-    "1 year": 0.17779074032464104
+    "1 year": 0.17779083189368983
    },
-   "beta": 0.5823360253461363,
+   "beta": 0.5823362942432034,
    "models": {
     "up": {
      "model": "finbert",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.59843,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.49166666666666664,
      "recent_sessions": 120,
      "accuracy_live": 0.4909090909090909,
@@ -116,8 +116,8 @@
     },
     "beat": {
      "model": "beat_full",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.61092,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.5666666666666667,
      "recent_sessions": 120,
      "accuracy_live": 0.5818181818181818,
@@ -178,8 +178,8 @@
     }
    },
    "news": {
-    "count_7d": 662,
-    "mood_7d": -0.045773867069486406,
+    "count_7d": 641,
+    "mood_7d": -0.029426677067082685,
     "headlines": [
      {
       "title": "Apple Stock (AAPL) Falls Despite \u2018New Chapter\u2019 in $600B U.S. Manufacturing Push - TipRanks",
@@ -201,38 +201,33 @@
     "A typical day moves it about 0.9%. Lately it is calmer than its usual year (20% vs 25% annualised volatility).",
     "Over the past year it beat the S&P 500 (SPY) by 18 percentage points.",
     "It is close to its 1-year high of $358.54 (-7.2%).",
-    "News mood over the last week: mixed (662 headlines).",
-    "No call from the models for the next session."
+    "News mood over the last week: mixed (641 headlines).",
+    "The models give 60% odds the next session closes above its open (a slight lean to rise). On this stock they were right 49.2% of the time over the last 120 sessions, which is no better than a coin flip."
    ],
    "press": {
     "week": {
-     "count": 262,
-     "score": -0.023537022900763357,
-     "positive": 24,
-     "neutral": 207,
-     "negative": 31
+     "count": 257,
+     "score": -0.010528793774319065,
+     "positive": 25,
+     "neutral": 203,
+     "negative": 29
     },
     "previous_week": {
-     "count": 200,
-     "score": -0.005006500000000001,
-     "positive": 25,
-     "neutral": 152,
-     "negative": 23
+     "count": 210,
+     "score": -0.016862857142857145,
+     "positive": 26,
+     "neutral": 157,
+     "negative": 27
     },
     "trend": "steady",
     "major_mood": {
-     "count": 16,
-     "score": -0.30396875,
+     "count": 17,
+     "score": -0.26436470588235295,
      "positive": 1,
-     "neutral": 6,
-     "negative": 9
+     "neutral": 8,
+     "negative": 8
     },
     "daily": [
-     {
-      "date": "2026-12-02",
-      "count": 35,
-      "score": -0.03934857142857143
-     },
      {
       "date": "2026-12-03",
       "count": 26,
@@ -290,16 +285,28 @@
      },
      {
       "date": "2026-12-14",
-      "count": 67,
-      "score": -0.01673134328358209
+      "count": 68,
+      "score": -0.014676470588235294
      },
      {
       "date": "2026-12-15",
-      "count": 26,
-      "score": -0.020819230769230763
+      "count": 35,
+      "score": 0.03382285714285714
+     },
+     {
+      "date": "2026-12-16",
+      "count": 4,
+      "score": 0.22957500000000003
      }
     ],
     "read": [
+     {
+      "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+      "outlet": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOVNFRC1TZmZlcXZqTE13eUFySXp2Zm1fVV9rYUllc0FlcGRrcmx5OGQ1VDRkRjJtcjIzcVd3bjlOZ0puX2FicnlKM2pTaGJHcmp0RWE4b2hCYk11LXFNdmNiRHYzc2pUaWdzUC1oNVlxM21Pd2t1dUJlcFNGckhiOEZiYTdXS1Y0VFlnRFp3OTZqU0lmcHUwbHE3SXJ1RTdNYVBGdHJ3M3Rya3R3OWoxSGl5MUU1dm5OeFFoQ0RrYzhDd3RxU2fSAcsBQVVfeXFMTVVEdVpLckExalJWVGdmU0FfTWpFQTh0eXVhZjlmbGpsbXEwTUZnS1FvZDd3MXdzd1ZmS1BFc0c1bkdJbzF2TnBSVHJaeXBlQ1lhb0NnU1FKTzlXMUgzZU5BaDFYRldTYUdDcjVfQTRnX0NWdnczVDlWUHN5cnU0M2tFUVBRQkt1S1BXVkJUbUZpdTQ5RVgtS3N5a1d3LWhCSWw4OEE1QUEtZ3JIN1RFYkw4WUVIMV94TGNjSldtRm9ETG9YY1dEYXJIYlk?oc=5",
+      "published": "2026-12-15T20:10:10+00:00",
+      "mood": "neutral"
+     },
      {
       "title": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports",
       "outlet": "Reuters",
@@ -322,13 +329,6 @@
       "mood": "neutral"
      },
      {
-      "title": "Apple stock is not cheap. Why it's still worth it in a market looking for value",
-      "outlet": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa2NBWllza1BUZ0RqTXB6UnZHVUlTbEhrRGNIY2lPWTNBQVJhM2gteU9GODZIQmZoRHBfTlBUU01Dei1iV3hlbmpFSG92a2cyYnJTOXhmbnY3MENRaUhSWWtKUFEya2ZrbWhiVExFMWpJODlSaWxkZmJSajU1bFdiRHJfckgzMkpVa2lkR1J2a2hpS0gxdEFwdFUzSlRQd3B3d3pnLWI0NjdJUWxYcDZxd05HTjBEbFBycl95dnBVU3BmT1A5WmNN?oc=5",
-      "published": "2026-12-14T19:32:04+00:00",
-      "mood": "neutral"
-     },
-     {
       "title": "Apple Inks First Offshore Wind Deal, Trailing Microsoft, Alphabet and Amazon",
       "outlet": "Investor's Business Daily",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUloSFpZN040cEdsVFktRllMSFl0b0NLOHhfZkxIX21KdGxxbmtzNEJVMlo5ZWEyREd4QnRpanM2U01RLXU3MXBaNFJ2V0xNeVNMQzR1UzVGdnFFNTJYUW5qeHEteTlpanNLYVctaFJxU0E2Z1BnaXVvMUNQZkNIb3I4SmpTQ2hTOGFPRWo5bUo?oc=5",
@@ -336,30 +336,22 @@
       "mood": "neutral"
      }
     ],
-    "major_count": 16,
+    "major_count": 17,
     "earnings": {
      "next": "2027-01-28",
      "next_time": "after the close",
-     "days_until": 44,
+     "days_until": 43,
      "last": {
       "date": "2026-11-02",
       "surprise": 5.8,
       "move": -0.018976131496446058
      },
-     "typical_move": 0.025300913542400577,
+     "typical_move": 0.02530089238249056,
      "reports": 8,
      "beat_count": 8,
      "beat_of": 8
     },
-    "analysts": {
-     "days": 30,
-     "notes": 0,
-     "upgrades": 0,
-     "downgrades": 0,
-     "raised": 0,
-     "cut": 0,
-     "target_change": null
-    }
+    "analysts": null
    }
   },
   "MSFT": {
@@ -369,29 +361,29 @@
     "1 week": -0.06624943715809395,
     "1 month": -0.17969949876705837,
     "3 months": -0.13699475483818313,
-    "1 year": -0.10699962150240572
+    "1 year": -0.10699950783213896
    },
-   "ytd": -0.1072764932021989,
+   "ytd": -0.10727655000208369,
    "high_1y": 554.73,
    "low_1y": 351.49,
    "off_high": -0.22810873318098246,
    "sma50": 508.5775573730469,
-   "sma200": 447.31378158569333,
-   "rsi_14": 29.124643362214428,
+   "sma200": 447.3137811279297,
+   "rsi_14": 29.124643342542512,
    "vol_now": 0.33268622678421955,
-   "vol_1y": 0.34813085070013755,
+   "vol_1y": 0.3481307906280906,
    "typical_day": 0.01298063748788747,
    "up_days_1y": 0.4801587301587302,
    "vs_market": {
     "3 months": -0.06011473700057324,
-    "1 year": -0.12990308750792268
+    "1 year": -0.12990288226860713
    },
-   "beta": 0.9501527147187991,
+   "beta": 0.9501522160321546,
    "models": {
     "up": {
      "model": "finbert",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.42026,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.5,
      "recent_sessions": 120,
      "accuracy_live": 0.4909090909090909,
@@ -452,8 +444,8 @@
     },
     "beat": {
      "model": "beat_full",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.41103,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.48333333333333334,
      "recent_sessions": 120,
      "accuracy_live": 0.5272727272727272,
@@ -514,20 +506,20 @@
     }
    },
    "news": {
-    "count_7d": 583,
-    "mood_7d": -0.10439279588336192,
+    "count_7d": 575,
+    "mood_7d": -0.12398556521739132,
     "headlines": [
+     {
+      "title": "Microsoft Issued An Emergency Fix After NASA Cyberattack. Its Shares Still Extend Losses.",
+      "published": "2026-12-15"
+     },
      {
       "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Microsoft 365 Flaw Discovery - TipRanks",
       "published": "2026-12-15"
      },
      {
-      "title": "Microsoft Stock Hits Its Lowest Since July After a Second Outage in 2 Days - 24/7 Wall St.",
-      "published": "2026-12-15"
-     },
-     {
-      "title": "Microsoft Stock Called Oversold After Service Outages",
-      "published": "2026-12-15"
+      "title": "Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next.",
+      "published": "2026-12-16"
      }
     ]
    },
@@ -537,38 +529,33 @@
     "A typical day moves it about 1.3%. Lately it is about as jumpy as its usual year (33% vs 35% annualised volatility).",
     "Over the past year it lagged the S&P 500 (SPY) by 13 percentage points.",
     "It sits 23% below its 1-year high of $554.73.",
-    "News mood over the last week: negative (583 headlines).",
-    "No call from the models for the next session."
+    "News mood over the last week: negative (575 headlines).",
+    "The models give 42% odds the next session closes above its open (a slight lean to fall). On this stock they were right 50.0% of the time over the last 120 sessions, which is no better than a coin flip."
    ],
    "press": {
     "week": {
-     "count": 180,
-     "score": -0.08084222222222223,
-     "positive": 35,
-     "neutral": 83,
+     "count": 164,
+     "score": -0.10244756097560977,
+     "positive": 36,
+     "neutral": 66,
      "negative": 62
     },
     "previous_week": {
-     "count": 147,
-     "score": -0.16662857142857143,
-     "positive": 27,
-     "neutral": 60,
+     "count": 163,
+     "score": -0.13644110429447853,
+     "positive": 28,
+     "neutral": 75,
      "negative": 60
     },
-    "trend": "improving",
+    "trend": "steady",
     "major_mood": {
-     "count": 20,
-     "score": -0.33842500000000003,
+     "count": 19,
+     "score": -0.36281052631578947,
      "positive": 0,
-     "neutral": 10,
+     "neutral": 9,
      "negative": 10
     },
     "daily": [
-     {
-      "date": "2026-12-02",
-      "count": 30,
-      "score": -0.30866666666666664
-     },
      {
       "date": "2026-12-03",
       "count": 31,
@@ -621,8 +608,8 @@
      },
      {
       "date": "2026-12-13",
-      "count": 8,
-      "score": -0.19575
+      "count": 9,
+      "score": -0.17426666666666668
      },
      {
       "date": "2026-12-14",
@@ -631,8 +618,13 @@
      },
      {
       "date": "2026-12-15",
-      "count": 41,
-      "score": 0.17352926829268292
+      "count": 49,
+      "score": 0.11047551020408164
+     },
+     {
+      "date": "2026-12-16",
+      "count": 4,
+      "score": -0.07514999999999998
      }
     ],
     "read": [
@@ -672,30 +664,22 @@
       "mood": "neutral"
      }
     ],
-    "major_count": 20,
+    "major_count": 19,
     "earnings": {
      "next": "2027-01-27",
      "next_time": "after the close",
-     "days_until": 43,
+     "days_until": 42,
      "last": {
       "date": "2026-10-28",
       "surprise": 3.59,
       "move": -0.0016384335253418758
      },
-     "typical_move": 0.06282860221973774,
+     "typical_move": 0.06282852816271164,
      "reports": 8,
      "beat_count": 8,
      "beat_of": 8
     },
-    "analysts": {
-     "days": 30,
-     "notes": 0,
-     "upgrades": 0,
-     "downgrades": 0,
-     "raised": 0,
-     "cut": 0,
-     "target_change": null
-    }
+    "analysts": null
    }
   },
   "NVDA": {
@@ -705,29 +689,29 @@
     "1 week": -0.05539843081764817,
     "1 month": -0.2549636988911581,
     "3 months": -0.4164227699668326,
-    "1 year": -0.31405895586015253
+    "1 year": -0.3140588977830505
    },
    "ytd": -0.3345452270948588,
    "high_1y": 238.86,
    "low_1y": 123.62,
    "off_high": -0.4824545315282269,
    "sma50": 182.37763259887694,
-   "sma200": 199.43070476531983,
-   "rsi_14": 31.122997574298566,
+   "sma200": 199.43070484161376,
+   "rsi_14": 31.122997574029014,
    "vol_now": 1.3685389686469414,
-   "vol_1y": 0.5349221881324632,
+   "vol_1y": 0.5349222444345031,
    "typical_day": 0.02062790784434554,
    "up_days_1y": 0.48412698412698413,
    "vs_market": {
     "3 months": -0.3395427521292227,
-    "1 year": -0.3369624218656695
+    "1 year": -0.3369622722195187
    },
-   "beta": 2.4529504957504087,
+   "beta": 2.4529512112741667,
    "models": {
     "up": {
      "model": "finbert",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.59038,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.5333333333333333,
      "recent_sessions": 120,
      "accuracy_live": 0.5636363636363636,
@@ -788,8 +772,8 @@
     },
     "beat": {
      "model": "beat_full",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.55649,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.5833333333333334,
      "recent_sessions": 120,
      "accuracy_live": 0.5454545454545454,
@@ -850,20 +834,20 @@
     }
    },
    "news": {
-    "count_7d": 582,
-    "mood_7d": -0.2222496563573883,
+    "count_7d": 618,
+    "mood_7d": -0.21685663430420712,
     "headlines": [
      {
-      "title": "Update: US Equity Indexes Drop as Financials Hit Bear Market Amid Hotter Core Producer Prices, Nvidia Weighs",
-      "published": "2026-12-15"
+      "title": "Nvidia\u2019s stock has officially shed 50% in less than 50 trading days: \u2018We think it will be hard for a while\u2019 - MarketWatch",
+      "published": "2026-12-16"
      },
      {
-      "title": "Nvidia stock sinks 2%, on pace for lowest close since May 2025 - Yahoo Finance",
-      "published": "2026-12-15"
+      "title": "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
+      "published": "2026-12-16"
      },
      {
-      "title": "TSMC Stocks Fall 1.21% as Nvidia China Shipment Report Hits Taiwan Chip Shares",
-      "published": "2026-12-15"
+      "title": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed - Yahoo Finance",
+      "published": "2026-12-16"
      }
     ]
    },
@@ -873,38 +857,33 @@
     "A typical day moves it about 2.1%. Lately it is choppier than its usual year (137% vs 53% annualised volatility).",
     "Over the past year it lagged the S&P 500 (SPY) by 34 percentage points.",
     "It sits 48% below its 1-year high of $238.86.",
-    "News mood over the last week: negative (582 headlines).",
-    "No call from the models for the next session."
+    "News mood over the last week: negative (618 headlines).",
+    "The models give 59% odds the next session closes above its open (a slight lean to rise). On this stock they were right 53.3% of the time over the last 120 sessions, a small but real edge."
    ],
    "press": {
     "week": {
-     "count": 368,
-     "score": -0.2780160326086957,
-     "positive": 46,
-     "neutral": 154,
-     "negative": 168
+     "count": 386,
+     "score": -0.27762253886010363,
+     "positive": 49,
+     "neutral": 159,
+     "negative": 178
     },
     "previous_week": {
-     "count": 471,
-     "score": -0.2846978768577495,
-     "positive": 38,
-     "neutral": 225,
-     "negative": 208
+     "count": 472,
+     "score": -0.3004271186440678,
+     "positive": 40,
+     "neutral": 218,
+     "negative": 214
     },
     "trend": "steady",
     "major_mood": {
-     "count": 140,
-     "score": -0.2829757142857143,
+     "count": 145,
+     "score": -0.2881393103448276,
      "positive": 13,
-     "neutral": 63,
-     "negative": 64
+     "neutral": 65,
+     "negative": 67
     },
     "daily": [
-     {
-      "date": "2026-12-02",
-      "count": 90,
-      "score": -0.21373333333333333
-     },
      {
       "date": "2026-12-03",
       "count": 102,
@@ -962,76 +941,73 @@
      },
      {
       "date": "2026-12-14",
-      "count": 48,
-      "score": -0.32384583333333333
+      "count": 49,
+      "score": -0.3354591836734694
      },
      {
       "date": "2026-12-15",
-      "count": 58,
-      "score": -0.26295862068965514
+      "count": 90,
+      "score": -0.3100677777777778
+     },
+     {
+      "date": "2026-12-16",
+      "count": 16,
+      "score": -0.19964374999999998
      }
     ],
     "read": [
      {
-      "title": "We still think fundamental backdrop for Nvidia is strong, says Humilis Investment's Brian Belski",
-      "outlet": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdUtVV3JDNm1XTVpxZm5NM054eWdzUXkyMXV6Qnc1TnU3NEktVUZ3aVhsbV9ZTHJwVWFnQ29PSWMzVGpQZENfTGMyMmhxa1ZOMmxnUlRqSkxLY1oyTjAzbmdfTUlIckZYQ05qYWpobVFQRXdkbkxQU3paNEo4aU00LXNwcXhuaUdhb3FyT1hodmljSk1jODg4Y0ZvNW52N2FKeVFaaTRnT1Jic191TEhDNnNiSFlHaVFCSFJGZXh6ZHpISXM2dXN2UWFuVVZXcThLMVhB?oc=5",
-      "published": "2026-12-15T19:11:19+00:00",
-      "mood": "positive"
-     },
-     {
-      "title": "Nvidia Stock Hits New Low On Relaxed Chip Financing",
-      "outlet": "Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM1BxSmc3NUFXS1R2eXEybG9TUVl5MjlRNkdVZXBDdUpObGRyUWRNMmlzRUVtTGRISlJCNEozM1VmNlZab3BoUTh3cUxBQVF3ZXlScFJfUlhXZmFkVV90THdna2ZYY3FxLUpYVE5uR0hMY3lPd3BXcVVCTE9LMHlNY3dVQ3Ntb0hIbmlabHhmbw?oc=5",
-      "published": "2026-12-15T17:31:00+00:00",
-      "mood": "negative"
-     },
-     {
-      "title": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
-      "outlet": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGJNQXl4Z1M1U3kwSU9TaWZCbm5RYXhlcXFuWnE5ejhJajNweS1qLU9qQklvUEE1VG9CTUJ1a3FleFNvOGgwdUtXazZDek9GdkpGRjVMcDdNcEhKSnl3M2FQNHdtX29ucW1yaVlnSmE4VnEyZXJPSUU0UnFlUXRQTTdTd1FuOERUNnZ6dElsZkhNR2kySk54dVRlS3E4cWIzMWRTRHlIYmEwbFlfZXNZVnNGTDd1Szk1UUh4VF9YMW9QY2s?oc=5",
-      "published": "2026-12-15T16:49:18+00:00",
-      "mood": "negative"
-     },
-     {
-      "title": "We\u2019re Pulling Our Nvidia Stock Pick. It\u2019s Time to Take Losses and Move On.",
+      "title": "Why Jensen Huang\u2019s Battle for Survival Is Hurting Nvidia Stock",
       "outlet": "Barron's",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy1oaUFfZUxRYVN5VWxSNWtwY3l4bnltc2RsRWY4MWRZV1NRX016eEZ5V0NCWFVpdlAwVkpMcm54S21zbHM0YUdkUHJEdzVlaVBCdDYybDNrSklBc3pmMU4tb29IU2xqWUt3T2ZsRC1Fb1JRYTZIZzNmZDhHc2o1am00eHBEYVJtc3ZYSg?oc=5",
-      "published": "2026-12-15T16:30:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFFDSmk3Sm4yOHBBeEM2MzltbHhmLVFCR2x5TnU0eU9tSkNTV1VYZml5Ni15WUhwS3lnZXh2ck9tRm1DOTBvLXZnakhOLU9fa19TeEJ4MDVJUHIyUHFRWFJ0eW10VjRUamZ1QTZGX1pQZ2FPcE5aa29teU9QVkV6NjhyMG9KUlpfQXEzb1o3TXd5Zw?oc=5",
+      "published": "2026-12-16T09:38:00+00:00",
       "mood": "negative"
      },
      {
-      "title": "Nvidia reportedly gives Amazon extra time to pay billions for chips \u2014 testing the AI boom",
-      "outlet": "MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeXFtR0ZMem1HdUx5d1NsbWpMVmFPQTJfcEJJTmFzb2tsdjdqYVU3TzNBVU5zcWtfd0xja19oUW16bmtMSjZuX2ZyNTFYTmNFZF9zNmpORmltOW9jLTk4aXhHaUMyR0hlNl90dmxlckRBbkJIdTJmQ1hza3NZWl9KaXlWQTdxN0piNHV2TnY5UThRM0l5YURRUUN5RGRrdUtKZFdFRVRPR0UtLVVrUUZMTDdzR3FRQnZEdHMxSjQ5X0d6N09DSWNFSEhJR01BUQ?oc=5",
-      "published": "2026-12-15T15:22:00+00:00",
-      "mood": "positive"
+      "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
+      "outlet": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CRENwcmRXeEZaNnZXSjFBZlJFcnhPYjVnMHUwa3pWY3ZZUW5pLUVlRUNBU0Vubmg3UzZTLVJONFp5SEd2ekY4bS1HQjVKR0N0Y3RWN1o3Zmt2bGxScXdRdm5VWGJKdXJpS3JWb05GVGpUWUYwMXQ0RkZFUDg2QQ?oc=5",
+      "published": "2026-12-16T07:02:19+00:00",
+      "mood": "negative"
+     },
+     {
+      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+      "outlet": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+      "published": "2026-12-16T05:50:35+00:00",
+      "mood": "neutral"
+     },
+     {
+      "title": "Trump says he spoke to China's Xi about Nvidia's Huang",
+      "outlet": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXBsSnZveWZtOFk3NzFlQ1NHbkFKWElER2VIZHE0MXgtRC01ZGtiaVdOLUc5NUZvTENiWTlSdDM0T2FlbklxTTNyaVpLbEhFSjk4VU40OXZoVnZsV0FqXzJrZjJnVmxIN1B1czVhUk9oV2dRSU9vRWhiT2ZnZVFOSE9Ha0VuVjN5ekdUOUNoT2NkNllzbm9RR2JsXzZzUQ?oc=5",
+      "published": "2026-12-16T05:04:06+00:00",
+      "mood": "neutral"
+     },
+     {
+      "title": "How Smuggling Nvidia Chips Into China Actually Works",
+      "outlet": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVcxU0VKWUtRUVVtck8teWRUVXRCcFhRSmd0bFhNM1o3SURHYlVqdFRYd1NUa2YtQlF5NHlKUFRmVFotYlkzdWpNcS1fQ1k1OEFTZHJLeHV0SjM0N29RYnFPV3pPbjY4dF9FbDAwd1Zqa3pYTklyYUlLbW95RUpadEJFRURnaHNSTi1lVEVJQzFqdU94RXlOc3JNRFE?oc=5",
+      "published": "2026-12-16T05:01:00+00:00",
+      "mood": "neutral"
      }
     ],
-    "major_count": 140,
+    "major_count": 145,
     "earnings": {
      "next": "2027-02-24",
      "next_time": "after the close",
-     "days_until": 71,
+     "days_until": 70,
      "last": {
       "date": "2026-11-17",
       "surprise": 8.28,
       "move": -0.0289463131474349
      },
-     "typical_move": 0.04315968471596962,
+     "typical_move": 0.043159713437773056,
      "reports": 8,
      "beat_count": 8,
      "beat_of": 8
     },
-    "analysts": {
-     "days": 30,
-     "notes": 0,
-     "upgrades": 0,
-     "downgrades": 0,
-     "raised": 0,
-     "cut": 0,
-     "target_change": null
-    }
+    "analysts": null
    }
   },
   "AMZN": {
@@ -1056,14 +1032,14 @@
    "up_days_1y": 0.49603174603174605,
    "vs_market": {
     "3 months": 0.09644366265756665,
-    "1 year": 0.07697494341745448
+    "1 year": 0.07697503498650327
    },
-   "beta": 1.23977914381481,
+   "beta": 1.2397799632205553,
    "models": {
     "up": {
      "model": "finbert",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.61284,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.5666666666666667,
      "recent_sessions": 120,
      "accuracy_live": 0.5818181818181818,
@@ -1124,8 +1100,8 @@
     },
     "beat": {
      "model": "beat_full",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.5763,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.5916666666666667,
      "recent_sessions": 120,
      "accuracy_live": 0.5454545454545454,
@@ -1186,20 +1162,20 @@
     }
    },
    "news": {
-    "count_7d": 558,
-    "mood_7d": -0.02136881720430107,
+    "count_7d": 580,
+    "mood_7d": -0.018249655172413785,
     "headlines": [
      {
-      "title": "Outdoor Equipped and Vertx mark two years of partnership with 169% year-over-year growth on Amazon in 2026",
+      "title": "Amazon doubles down on threat to move delivery operations out of NYC if Mamdani-backed bill passes",
       "published": "2026-12-15"
      },
      {
-      "title": "Amazon Stock Rises amid an Expansion for 30-Minute Deliveries to over 300 Cities and Towns - TipRanks",
+      "title": "EXCLUSIVE: Amazon to face new labor complaint over Chicago area delivery drivers, emails show - Reuters",
       "published": "2026-12-15"
      },
      {
-      "title": "AMZN Hovers Near Key Pivot as Targets Climb Toward $360 - TradingPedia",
-      "published": "2026-12-15"
+      "title": "Nvidia Shares Edge Higher Overnight - Apple (NASDAQ:AAPL), Amazon.com (NASDAQ:AMZN) - Benzinga",
+      "published": "2026-12-16"
      }
     ]
    },
@@ -1209,38 +1185,33 @@
     "A typical day moves it about 1.4%. Lately it is about as jumpy as its usual year (40% vs 35% annualised volatility).",
     "Over the past year it beat the S&P 500 (SPY) by 8 percentage points.",
     "It sits 11% below its 1-year high of $284.02.",
-    "News mood over the last week: mixed (558 headlines).",
-    "No call from the models for the next session."
+    "News mood over the last week: mixed (580 headlines).",
+    "The models give 61% odds the next session closes above its open (a slight lean to rise). On this stock they were right 56.7% of the time over the last 120 sessions, a meaningful edge, if it lasts."
    ],
    "press": {
     "week": {
-     "count": 147,
-     "score": 0.07501972789115646,
-     "positive": 35,
-     "neutral": 88,
-     "negative": 24
+     "count": 158,
+     "score": 0.08637341772151899,
+     "positive": 41,
+     "neutral": 91,
+     "negative": 26
     },
     "previous_week": {
-     "count": 178,
-     "score": 0.10364887640449438,
-     "positive": 52,
-     "neutral": 98,
-     "negative": 28
+     "count": 169,
+     "score": 0.10096331360946745,
+     "positive": 47,
+     "neutral": 97,
+     "negative": 25
     },
     "trend": "steady",
     "major_mood": {
-     "count": 22,
-     "score": 0.08052727272727273,
-     "positive": 3,
-     "neutral": 17,
-     "negative": 2
+     "count": 27,
+     "score": 0.07503703703703703,
+     "positive": 5,
+     "neutral": 19,
+     "negative": 3
     },
     "daily": [
-     {
-      "date": "2026-12-02",
-      "count": 43,
-      "score": 0.10463023255813954
-     },
      {
       "date": "2026-12-03",
       "count": 29,
@@ -1298,57 +1269,62 @@
      },
      {
       "date": "2026-12-14",
-      "count": 11,
-      "score": 0.2575181818181818
+      "count": 12,
+      "score": 0.238425
      },
      {
       "date": "2026-12-15",
-      "count": 33,
-      "score": 0.2332
+      "count": 43,
+      "score": 0.1928372093023256
+     },
+     {
+      "date": "2026-12-16",
+      "count": 9,
+      "score": 0.3950888888888889
      }
     ],
     "read": [
+     {
+      "title": "What Mamdani\u2019s Amazon Bill Means for America\u2019s Largest Company\u2014and Its Customers",
+      "outlet": "The Wall Street Journal",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZHhXSGQtNl9vNU84S2Q4OG9VTmI0VWlONGdqeTdObXVVbVFHU295ZkNOX1NjbFVSUXlnaWhYX2dSYVdqTlcxWXNJTzdyT0o3a3VGRHlEZ1JNQ2lFY1ZpUHlvSEpfQThMNEVRQmVHNGpLM3ZkM01CcGNnM1pfT0tRb19PZGRJYkk?oc=5",
+      "published": "2026-12-16T09:04:30+00:00",
+      "mood": "neutral"
+     },
+     {
+      "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
+      "outlet": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnBBWFd6c2dERmY3cXoyM3JiTFgxV3RSaVdoUTVnemd3Y21xM0R3YmN0S2ZMSm1Sb3pIa2JLN3FGWTh3ME1ENFFyZE5WZWhMd29EQm5vbnJ2VEFuUWY1WEExTkpoa2dIZDFMci1oaTllS3VoRDA2STFXMjNoV2hhdTdHYUtsLTh6UHNWV1FkbHVUcGh6X09fTENpUllsYjBVci1Od1NwZ3BLam53SDlaMlJzdy1KYVMySXhMaVpXdERTNlBHQll3eWlWV2lGX1RVSkRSWFhVMA?oc=5",
+      "published": "2026-12-16T07:16:48+00:00",
+      "mood": "positive"
+     },
+     {
+      "title": "EXCLUSIVE: Amazon to face new labor complaint over Chicago area delivery drivers, emails show",
+      "outlet": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ0U0b1U1dlRKY0xQT0lrRmZLb2RoNFlwSHpqV3dmTDYzLWhUbUZOTG44d0hEYl9veHVJZzZqXzJNVWpFUjdiemZka0M2NWVlVk5SakJjSktWOEtvWFVwdHNMWUNhak8tdjBsVWZFMmpfVGMwSGVnWmdjdmpnMk10aXJhdmxBTHJxWXJfQVl0aU16TjdnR1F4YmtwbVJiNS1RV2dpdFZ2OWpKTGNab1REbWo2U1dtRVV5VnV0ag?oc=5",
+      "published": "2026-12-15T22:33:23+00:00",
+      "mood": "negative"
+     },
+     {
+      "title": "Indigenous leader Chief Raoni\u2019s body returns to Amazon village for traditional burial",
+      "outlet": "Associated Press",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTng4MThkTGoxa0c4b3NNX1pLQUlCMjBmZGtCZ1h1ankwdnEwRU1vSlJLNVNIX2E1dS1UekNsZlA2QjdxazJpVVJ0bTZua3NpWVFSYndENGlreDV6b0Z0QnNacDVsZUJ5czYxcjVsWENoREw5aElJZGxyUU9QcndXRGZzazh0VHIwY1ZDTjV4ZllFbzdMTUtUc0RINzY3MjlNUllJOUtPWWk?oc=5",
+      "published": "2026-12-15T21:54:00+00:00",
+      "mood": "neutral"
+     },
      {
       "title": "Nvidia reportedly gives Amazon extra time to pay billions for chips \u2014 testing the AI boom",
       "outlet": "MarketWatch",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeXFtR0ZMem1HdUx5d1NsbWpMVmFPQTJfcEJJTmFzb2tsdjdqYVU3TzNBVU5zcWtfd0xja19oUW16bmtMSjZuX2ZyNTFYTmNFZF9zNmpORmltOW9jLTk4aXhHaUMyR0hlNl90dmxlckRBbkJIdTJmQ1hza3NZWl9KaXlWQTdxN0piNHV2TnY5UThRM0l5YURRUUN5RGRrdUtKZFdFRVRPR0UtLVVrUUZMTDdzR3FRQnZEdHMxSjQ5X0d6N09DSWNFSEhJR01BUQ?oc=5",
       "published": "2026-12-15T15:22:00+00:00",
       "mood": "positive"
-     },
-     {
-      "title": "The Amazon Alexa Veteran Leading Boston Dynamics Into the Humanoid Era",
-      "outlet": "Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMXA4U2c2eFRoazZ3Q2NxcVJKMlB3TXRwcjFlM1lYUEEtV25DZ3FHNUo4bnBkUlRoSWZZb3ZMd0xHblNwOVRuWEtUT3RQeWkxMzhkemRYNFZHcXo4OWVDek9SRXczR29wNW1FXzc5ZEJuUzg4bWtKVnR2ckF6NmxHOTdabjduWjNYZUxLU0ZOMlJjbHpCcmhQZmJXOUc0VkxyekFrc0lLcGo3a1F2UkE?oc=5",
-      "published": "2026-12-15T14:00:32+00:00",
-      "mood": "neutral"
-     },
-     {
-      "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
-      "outlet": "Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTmM2OUk5ZGtlZ2VZa0xrUnEyTm1BdFJMcDVCT1ExQks0V0szQy1UcWM2cDE5VWM2Umk2cnJaWDl3RlJOeG8xT01UWXUyU3BuZE10Ym5RRXJiVkRfYWgxV2lCNTdfU0ZFeE42V3dqdEpLZTRUSzhGOWdzU3h6MHhlelplZURWMmVKNGR6SDNsWUo1S1h5UXlqaG9XMmo2MDdJaGNWejJBX2tBSFpfeVpabw?oc=5",
-      "published": "2026-12-15T06:55:00+00:00",
-      "mood": "neutral"
-     },
-     {
-      "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
-      "outlet": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZWFmMmVRSFFHQVhoWVdwenplb2xZZUN0ZHdOcXZXbkxEWEdValdnQzBIZW41M1IzcnlTejk4STRHQWFHX2daZ09rNGFnNmVTcnZXRE0xdVpxV014WnZCekg0S2s5dzVlS2F5NS1EdUVVNnAtVmNnakhZSjZaN1ZRUEFtemJIYS1ZLVlSdnVBMC00RmhYUWRtN1ZqNDBXX3ZnUVo2QVZfXzBoNTR3OEN3cG9UNA?oc=5",
-      "published": "2026-12-15T05:49:44+00:00",
-      "mood": "neutral"
-     },
-     {
-      "title": "Nvidia gives Amazon \u2018buy now, pay later\u2019 deal on chips",
-      "outlet": "Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSGg1eUM0SFlpUlNkU241bkp6WW1nUHNFWUd2YUxhVGI0aUtSZ0dQYjFwWjlwSklZblczcDNBU3BRcmRaazBwd1VYRVh3eDItQ0t5R1I0VkhRaHprUmQ4ZU1faklUbTlXeG9TcER6YUl1LTlPZDdpOUNGeW1BV3JTUEY5ekc?oc=5",
-      "published": "2026-12-15T05:00:17+00:00",
-      "mood": "neutral"
      }
     ],
-    "major_count": 22,
+    "major_count": 27,
     "earnings": {
      "next": "2027-02-04",
      "next_time": "after the close",
-     "days_until": 51,
+     "days_until": 50,
      "last": {
       "date": "2026-10-29",
       "surprise": -3.47,
@@ -1359,15 +1335,7 @@
      "beat_count": 7,
      "beat_of": 8
     },
-    "analysts": {
-     "days": 30,
-     "notes": 0,
-     "upgrades": 0,
-     "downgrades": 0,
-     "raised": 0,
-     "cut": 0,
-     "target_change": null
-    }
+    "analysts": null
    }
   },
   "GOOGL": {
@@ -1385,21 +1353,21 @@
    "off_high": -0.33652923506917154,
    "sma50": 303.3222479248047,
    "sma200": 334.3346145629883,
-   "rsi_14": 36.10239898561654,
+   "rsi_14": 36.1023989856164,
    "vol_now": 0.4714218811271502,
    "vol_1y": 0.3455869397359161,
    "typical_day": 0.011670900649606741,
    "up_days_1y": 0.47619047619047616,
    "vs_market": {
     "3 months": -0.14975442740744194,
-    "1 year": -0.16730499807902088
+    "1 year": -0.1673049065099721
    },
-   "beta": 1.2571163312484808,
+   "beta": 1.2571176583958867,
    "models": {
     "up": {
      "model": "finbert",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.41323,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.55,
      "recent_sessions": 120,
      "accuracy_live": 0.5818181818181818,
@@ -1460,8 +1428,8 @@
     },
     "beat": {
      "model": "beat_full",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.52255,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.5166666666666667,
      "recent_sessions": 120,
      "accuracy_live": 0.5454545454545454,
@@ -1522,8 +1490,8 @@
     }
    },
    "news": {
-    "count_7d": 683,
-    "mood_7d": -0.09337086383601756,
+    "count_7d": 702,
+    "mood_7d": -0.0930588319088319,
     "headlines": [
      {
       "title": "Alphabet Has 53 Buy Ratings and No Sells. So Why Is the Stock Down 15% This Year? - 24/7 Wall St.",
@@ -1545,38 +1513,33 @@
     "A typical day moves it about 1.2%. Lately it is choppier than its usual year (47% vs 35% annualised volatility).",
     "Over the past year it lagged the S&P 500 (SPY) by 17 percentage points.",
     "It sits 34% below its 1-year high of $401.81.",
-    "News mood over the last week: negative (683 headlines).",
-    "No call from the models for the next session."
+    "News mood over the last week: negative (702 headlines).",
+    "The models give 41% odds the next session closes above its open (a slight lean to fall). On this stock they were right 55.0% of the time over the last 120 sessions, a small but real edge."
    ],
    "press": {
     "week": {
-     "count": 114,
-     "score": 0.0029535087719298274,
-     "positive": 36,
-     "neutral": 48,
-     "negative": 30
+     "count": 119,
+     "score": 0.020525210084033615,
+     "positive": 38,
+     "neutral": 52,
+     "negative": 29
     },
     "previous_week": {
-     "count": 122,
-     "score": -0.007345901639344259,
-     "positive": 30,
-     "neutral": 65,
+     "count": 124,
+     "score": 0.006263709677419356,
+     "positive": 31,
+     "neutral": 66,
      "negative": 27
     },
     "trend": "steady",
     "major_mood": {
-     "count": 23,
-     "score": 0.1880391304347826,
+     "count": 25,
+     "score": 0.16858399999999998,
      "positive": 9,
-     "neutral": 13,
+     "neutral": 15,
      "negative": 1
     },
     "daily": [
-     {
-      "date": "2026-12-02",
-      "count": 41,
-      "score": -0.019073170731707313
-     },
      {
       "date": "2026-12-03",
       "count": 27,
@@ -1634,22 +1597,41 @@
      },
      {
       "date": "2026-12-14",
-      "count": 11,
-      "score": 0.2934727272727273
+      "count": 13,
+      "score": 0.2514923076923077
      },
      {
       "date": "2026-12-15",
-      "count": 20,
-      "score": 0.153815
+      "count": 27,
+      "score": 0.15634814814814815
+     },
+     {
+      "date": "2026-12-16",
+      "count": 5,
+      "score": 0.38838
      }
     ],
     "read": [
+     {
+      "title": "Alphabet Has a Google Search Problem\u2014and a $278 Billion Cloud Answer",
+      "outlet": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRDVkX0Q1bk1BQ2N2d19HM2pKWGVLaUxja2g0cm1IWDd5V1ZFM2dFZnlqd0FNYjhtQVV2ZzhMVmg2bl90QVJ3VWw3RlkxRE9pOUpUZllFVDQxT3Jmdy1LYzNGa0NsTGR1MHJjc1UwOWdtNjd4ekVuRWdXSHVpWnMyU0RLVnpqUQ?oc=5",
+      "published": "2026-12-15T15:20:48+00:00",
+      "mood": "neutral"
+     },
      {
       "title": "New York Times signs expanded AI content deal with Google",
       "outlet": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0NWcGV4Sl8xLXhXb2Q1WVhHTU9HMHZLZ0FTWDRMWVpVcld6MEFSdjZ2dnZFbTdGdnZsWTJ0NlZxX3Z0amUxc25kLXU5XzBEMmdTcjNOZ1AxN21TMWdsNzBXWm5tNUxtMlZDVFlMVjJGZURPQUJCd3BpQXB0VjVtR2pmV2lVQ3EwMm5KbUNFSVB5RzlRbFphQ2daeUQwamRVY0kwRFVwVDFrVkxTaksw?oc=5",
       "published": "2026-12-15T14:13:45+00:00",
       "mood": "positive"
+     },
+     {
+      "title": "Amazon and Google have more of the complete stack than Oracle: Jefferies",
+      "outlet": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWd6c1Y3VmpYQ0EzZXNnbWpCeHUzeEVfckJxdzR1MDh2XzV2UWREM3JNejN6ejFGaUhEdGNWazI5R19KamppVXNnS3RVbkxXMkIzajVrSE54Um94UFVKc1E1em5wYzZ3OFFvQTVvYW9ad0NSNlZPY1BYZ3JlUGxmaDVEVVZnM0I0VWxkWGREZms3SGFYdjVLRFdheGpGMU5iMktaUWl0NEduNTJpV05V?oc=5",
+      "published": "2026-12-15T04:30:00+00:00",
+      "mood": "neutral"
      },
      {
       "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
@@ -1664,46 +1646,24 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWlZaVFNyTkJWNU9ZNWpBemo1UFVyY0tmWnY2OWtaQTZJckl0aTQ0UUo3VXF3MXRtekVUQ2FQNGVjLXI2WW9ZcDZQTVVQeWNTSE9iZ1ZQaklFRXRZb1p2ZDFGeGE2OEZPUENvSWpmZjVVUk5wWV81X2RwaU1YQWdrN0RfZ2ZZd2pFUmFremM1ZkJvQU1rZW1RWDNYdUd5Ml9uaFVTSQ?oc=5",
       "published": "2026-12-14T18:13:09+00:00",
       "mood": "neutral"
-     },
-     {
-      "title": "Google unveils new Gemini AI agent",
-      "outlet": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWTBZVHpDUkNOREd6M1ZlMnFRaWgyNzlmdk5DWHhJOGxfUGNhcFJSYU56bXZqRWhQOEVhc3dXcDB3VUJRYU9uN3RpZW9Hb0dFSkE3R0pUZmJHMkM1dE5tUFVXLXFCWHV5NWxOVUVPZEZDdHk2OGV5VUs1UTF2bDJQS0NFSQ?oc=5",
-      "published": "2026-12-14T17:31:00+00:00",
-      "mood": "neutral"
-     },
-     {
-      "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
-      "outlet": "Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR3JxNzNvVEc4Z2hGS2lUM1ZWSDNubTRoSVFveVd1YlJ3VF9GRXpBT3d2aGowTGVLS3M3b3JIdDJxSkJvRzBfZ1E4UDBScjBtWVRGQVNnTU0xdTF1OGp5bnFKRDNrQkRjckxhajFEZWU3LU9BZkJYSWpTVGM4SWx4QjlfcXBET0kzZUlxRUs0em9NYmJMM21IVU9OZFNyZkdqTUwtZlZBRjM0bHNJX0Iw?oc=5",
-      "published": "2026-12-14T17:00:00+00:00",
-      "mood": "positive"
      }
     ],
-    "major_count": 23,
+    "major_count": 25,
     "earnings": {
      "next": "2027-02-03",
      "next_time": "after the close",
-     "days_until": 50,
+     "days_until": 49,
      "last": {
       "date": "2026-10-28",
       "surprise": -29.54,
       "move": -0.1264119827907848
      },
-     "typical_move": 0.053480523700841,
+     "typical_move": 0.05348053214627729,
      "reports": 8,
      "beat_count": 7,
      "beat_of": 8
     },
-    "analysts": {
-     "days": 30,
-     "notes": 0,
-     "upgrades": 0,
-     "downgrades": 0,
-     "raised": 0,
-     "cut": 0,
-     "target_change": null
-    }
+    "analysts": null
    }
   },
   "META": {
@@ -1712,30 +1672,30 @@
    "returns": {
     "1 week": 0.013900854056335676,
     "1 month": 0.05778270307564903,
-    "3 months": -0.015032691482101068,
-    "1 year": 0.014051277274456764
+    "3 months": -0.015032781317184774,
+    "1 year": 0.014051182055772493
    },
-   "ytd": 0.001896853334995896,
+   "ytd": 0.0018966674354521373,
    "high_1y": 777.0,
    "low_1y": 524.42,
    "off_high": -0.15168168804138538,
    "sma50": 652.6331958007812,
-   "sma200": 626.4387493896485,
-   "rsi_14": 54.598232989147355,
+   "sma200": 626.4387496948242,
+   "rsi_14": 54.598232987384876,
    "vol_now": 0.5197329346556516,
-   "vol_1y": 0.433192898104919,
+   "vol_1y": 0.4331928213869308,
    "typical_day": 0.01859442583449311,
    "up_days_1y": 0.49603174603174605,
    "vs_market": {
-    "3 months": 0.061847326355508825,
-    "1 year": -0.008852188731060195
+    "3 months": 0.06184723652042512,
+    "1 year": -0.008852192380695678
    },
-   "beta": 1.3403447457948665,
+   "beta": 1.3403459086928968,
    "models": {
     "up": {
      "model": "finbert",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.47423,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.55,
      "recent_sessions": 120,
      "accuracy_live": 0.5636363636363636,
@@ -1796,8 +1756,8 @@
     },
     "beat": {
      "model": "beat_full",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.48234,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.525,
      "recent_sessions": 120,
      "accuracy_live": 0.5272727272727272,
@@ -1858,8 +1818,8 @@
     }
    },
    "news": {
-    "count_7d": 696,
-    "mood_7d": -0.11033045977011494,
+    "count_7d": 675,
+    "mood_7d": -0.12220207407407406,
     "headlines": [
      {
       "title": "Meta Platforms (NASDAQ:META) Stock Falls 4.1% on Analyst Downgrade - MarketBeat",
@@ -1881,38 +1841,33 @@
     "A typical day moves it about 1.9%. Lately it is about as jumpy as its usual year (52% vs 43% annualised volatility).",
     "Over the past year it lagged the S&P 500 (SPY) by 1 percentage points.",
     "It sits 15% below its 1-year high of $777.00.",
-    "News mood over the last week: negative (696 headlines).",
-    "No call from the models for the next session."
+    "News mood over the last week: negative (675 headlines).",
+    "The models give 47% odds the next session closes above its open (a slight lean to fall). On this stock they were right 55.0% of the time over the last 120 sessions, a small but real edge."
    ],
    "press": {
     "week": {
-     "count": 145,
-     "score": -0.07989448275862068,
-     "positive": 39,
-     "neutral": 57,
-     "negative": 49
+     "count": 140,
+     "score": -0.06917642857142857,
+     "positive": 38,
+     "neutral": 56,
+     "negative": 46
     },
     "previous_week": {
-     "count": 132,
-     "score": 0.0587280303030303,
+     "count": 136,
+     "score": 0.03939705882352941,
      "positive": 44,
-     "neutral": 58,
-     "negative": 30
+     "neutral": 59,
+     "negative": 33
     },
     "trend": "worsening",
     "major_mood": {
-     "count": 30,
-     "score": -0.3502,
+     "count": 28,
+     "score": -0.3724785714285714,
      "positive": 2,
-     "neutral": 12,
-     "negative": 16
+     "neutral": 11,
+     "negative": 15
     },
     "daily": [
-     {
-      "date": "2026-12-02",
-      "count": 22,
-      "score": 0.056277272727272724
-     },
      {
       "date": "2026-12-03",
       "count": 42,
@@ -1975,11 +1930,23 @@
      },
      {
       "date": "2026-12-15",
-      "count": 19,
-      "score": -0.04340526315789474
+      "count": 24,
+      "score": -0.03942083333333333
+     },
+     {
+      "date": "2026-12-16",
+      "count": 1,
+      "score": 0.0287
      }
     ],
     "read": [
+     {
+      "title": "Michigan sues Meta over allegedly profiting from scam advertisements",
+      "outlet": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVFJjTFdyOWc2eVB1WWF6Vjk0MDU1TEg3ZTBKaTRaV3FDY1NFaEF6b0V5YjVhOHlWRTRqYmFZOGJBU3lJUmRDakM5T2U5QktBT0JZX0UtV01IMFpuX0otMHpPcjc4YUNJcEtyeVZ1RmJabm9UYVZfNVJSWkNQTzMxNUxzVGN2SkZ2eE1kc05QM09yd0d5ZDJQZzhjVnVTQ0RXTllVM0l1c2VOR3VQUUhhZXh2cFpyZmZfUW9lcDNVVQ?oc=5",
+      "published": "2026-12-15T22:52:11+00:00",
+      "mood": "negative"
+     },
      {
       "title": "Meta Fined Nearly $300 Million in France Over Online Ad Practices",
       "outlet": "The Wall Street Journal",
@@ -2002,13 +1969,6 @@
       "mood": "negative"
      },
      {
-      "title": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
-      "outlet": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5",
-      "published": "2026-12-15T07:45:13+00:00",
-      "mood": "neutral"
-     },
-     {
       "title": "Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today\u2019s Market",
       "outlet": "Barron's",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MZUlXa05lZnFkc3lucEwxemc1SXljR255LWtPa0NEUXMtaURHZVhadkJVaHZnbWJrNlVEWVo0MHBQVnl4WHlmXzg3aVFpcmZMVERaWF9VcFNiOWZWdUVjXzJyUHI?oc=5",
@@ -2016,30 +1976,22 @@
       "mood": "neutral"
      }
     ],
-    "major_count": 30,
+    "major_count": 28,
     "earnings": {
      "next": "2027-01-27",
      "next_time": "after the close",
-     "days_until": 43,
+     "days_until": 42,
      "last": {
       "date": "2026-10-21",
       "surprise": -29.33,
       "move": -0.06977584450514596
      },
-     "typical_move": 0.07781908659680235,
+     "typical_move": 0.07781909076929006,
      "reports": 8,
-     "beat_count": 6,
+     "beat_count": 5,
      "beat_of": 8
     },
-    "analysts": {
-     "days": 30,
-     "notes": 0,
-     "upgrades": 0,
-     "downgrades": 0,
-     "raised": 0,
-     "cut": 0,
-     "target_change": null
-    }
+    "analysts": null
    }
   },
   "TSLA": {
@@ -2064,14 +2016,14 @@
    "up_days_1y": 0.49206349206349204,
    "vs_market": {
     "3 months": 0.09367855106302736,
-    "1 year": -0.2115852547238265
+    "1 year": -0.2115851631547777
    },
-   "beta": 2.039634030247734,
+   "beta": 2.039633715604906,
    "models": {
     "up": {
      "model": "finbert",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.66303,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.575,
      "recent_sessions": 120,
      "accuracy_live": 0.5454545454545454,
@@ -2132,8 +2084,8 @@
     },
     "beat": {
      "model": "beat_full",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.59333,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.575,
      "recent_sessions": 120,
      "accuracy_live": 0.5454545454545454,
@@ -2194,19 +2146,19 @@
     }
    },
    "news": {
-    "count_7d": 470,
-    "mood_7d": -0.09433702127659574,
+    "count_7d": 473,
+    "mood_7d": -0.07104608879492598,
     "headlines": [
      {
       "title": "Buying Tesla \u201cWould\u2019ve Cut Their Earnings per Share Next Year by 60%,\u201d per Jim Chanos. SpaceX Holders Got Lucky",
       "published": "2026-12-15"
      },
      {
-      "title": "Jim Cramer Says He\u2019d \u2018Much Rather Own SpaceX\u2019 Than Tesla. Today Tesla Is Rising 4% After EU States Voted to Approve Its Assisted Driving System",
+      "title": "Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there",
       "published": "2026-12-15"
      },
      {
-      "title": "Tesla wins key EU nod for assisted driving tech, a boost in EV battle - Reuters",
+      "title": "Tesla Stock (NASDAQ:TSLA) Gains amid New, Unexpected Cybertruck Win - TipRanks",
       "published": "2026-12-15"
      }
     ]
@@ -2217,38 +2169,33 @@
     "A typical day moves it about 1.6%. Lately it is choppier than its usual year (73% vs 49% annualised volatility).",
     "Over the past year it lagged the S&P 500 (SPY) by 21 percentage points.",
     "It sits 26% below its 1-year high of $489.88.",
-    "News mood over the last week: negative (470 headlines).",
-    "No call from the models for the next session."
+    "News mood over the last week: negative (473 headlines).",
+    "The models give 66% odds the next session closes above its open (a slight lean to rise). On this stock they were right 57.5% of the time over the last 120 sessions, a meaningful edge, if it lasts."
    ],
    "press": {
     "week": {
-     "count": 206,
-     "score": -0.04830970873786407,
-     "positive": 54,
-     "neutral": 86,
-     "negative": 66
+     "count": 196,
+     "score": -0.008793367346938774,
+     "positive": 58,
+     "neutral": 79,
+     "negative": 59
     },
     "previous_week": {
-     "count": 255,
-     "score": -0.22682745098039217,
-     "positive": 33,
-     "neutral": 118,
-     "negative": 104
+     "count": 273,
+     "score": -0.23276336996336996,
+     "positive": 34,
+     "neutral": 127,
+     "negative": 112
     },
     "trend": "improving",
     "major_mood": {
      "count": 14,
-     "score": 0.10011428571428573,
-     "positive": 5,
+     "score": 0.21346428571428572,
+     "positive": 6,
      "neutral": 6,
-     "negative": 3
+     "negative": 2
     },
     "daily": [
-     {
-      "date": "2026-12-02",
-      "count": 39,
-      "score": -0.0587025641025641
-     },
      {
       "date": "2026-12-03",
       "count": 51,
@@ -2306,18 +2253,30 @@
      },
      {
       "date": "2026-12-14",
-      "count": 20,
-      "score": 0.039694999999999994
+      "count": 21,
+      "score": 0.03844761904761904
      },
      {
       "date": "2026-12-15",
-      "count": 43,
-      "score": 0.3727767441860465
+      "count": 54,
+      "score": 0.3617074074074074
+     },
+     {
+      "date": "2026-12-16",
+      "count": 3,
+      "score": 0.3165
      }
     ],
     "read": [
      {
       "title": "A Former Tesla Executive Could Succeed Mary Barra at G.M.",
+      "outlet": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWdVT3k5YUNaMmhuVE1TVDMwOE5XcHc0M2tkcmUxdzJ1eFdoT0VoS3lPc3ZJQ2lqN1kyMm5FOGpxYVJfZnZHVnVKNEZGWWJOZWdMb3pqcWNBTkZQSElqQlZQbnkxeS11c3ZoQUVWYXc0a0FjZjdpQ2s5WDV2N1NydzNieXo2dUdSeHNObzhpaFpJVGZDRXhr?oc=5",
+      "published": "2026-12-15T17:20:36+00:00",
+      "mood": "neutral"
+     },
+     {
+      "title": "Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM",
       "outlet": "The New York Times",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWdVT3k5YUNaMmhuVE1TVDMwOE5XcHc0M2tkcmUxdzJ1eFdoT0VoS3lPc3ZJQ2lqN1kyMm5FOGpxYVJfZnZHVnVKNEZGWWJOZWdMb3pqcWNBTkZQSElqQlZQbnkxeS11c3ZoQUVWYXc0a0FjZjdpQ2s5WDV2N1NydzNieXo2dUdSeHNObzhpaFpJVGZDRXhr?oc=5",
       "published": "2026-12-15T17:20:36+00:00",
@@ -2343,20 +2302,13 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT2N5Q3JPamY4c3luS3hPNEdpRmdtamVINDNLb3ByREplMS1GNVczcGVjZlFFUXRmWHdCU0M4ZV9VVGtoN09Jbm1pNW1TT0s3amtuUzI1NzJVMjdRd1Faenl1X2dGR0VaYXV1d1VOOVB3RDVmY0c3M1FwSE44Z1JkTTRNYjRRVDFZM09xbDMwUWpNM3dOeTZHS2VMbVJOZ2hibXVTN2EyUEdnWjFa?oc=5",
       "published": "2026-12-15T12:19:00+00:00",
       "mood": "positive"
-     },
-     {
-      "title": "Tesla gets EU approval for \u2018hands-off\u2019 driving technology",
-      "outlet": "Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWlUyeExxbTNXZEh2LXNfSDhEZTRkWE1sTGpNYThPS3BkOXE3dGNIeVk3NDQ2ak94LUlGLUhPNXFfUEQxLWMzajRiN1F5eWFmMGhLS3JUS3pUZjg0TV9nRmpWRF9nSFZPcFlLUU9lN1lPNFk4cWI0WVI2aGp3VWVjZm9vTGY?oc=5",
-      "published": "2026-12-15T12:06:37+00:00",
-      "mood": "positive"
      }
     ],
     "major_count": 14,
     "earnings": {
      "next": "2027-01-27",
      "next_time": "after the close",
-     "days_until": 43,
+     "days_until": 42,
      "last": {
       "date": "2026-10-21",
       "surprise": 6.4,
@@ -2367,15 +2319,7 @@
      "beat_count": 3,
      "beat_of": 8
     },
-    "analysts": {
-     "days": 30,
-     "notes": 0,
-     "upgrades": 0,
-     "downgrades": 0,
-     "raised": 0,
-     "cut": 0,
-     "target_change": null
-    }
+    "analysts": null
    }
   },
   "JPM": {
@@ -2387,27 +2331,27 @@
     "3 months": -0.16151607744991014,
     "1 year": -0.05553564387846277
    },
-   "ytd": -0.06972222106917147,
+   "ytd": -0.06972231087304426,
    "high_1y": 363.37,
    "low_1y": 278.75,
    "off_high": -0.1906534038990776,
    "sma50": 329.18199829101565,
-   "sma200": 323.73899322509766,
-   "rsi_14": 25.398069370429383,
+   "sma200": 323.73899353027343,
+   "rsi_14": 25.39806937996049,
    "vol_now": 0.2383016320726885,
-   "vol_1y": 0.22584669022233658,
+   "vol_1y": 0.22584678981596384,
    "typical_day": 0.008516778364145217,
    "up_days_1y": 0.5277777777777778,
    "vs_market": {
     "3 months": -0.08463605961230025,
-    "1 year": -0.07843910988397973
+    "1 year": -0.07843901831493094
    },
-   "beta": 0.7651550600565183,
+   "beta": 0.7651546269018842,
    "models": {
     "up": {
      "model": "finbert",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.59013,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.475,
      "recent_sessions": 120,
      "accuracy_live": 0.5636363636363636,
@@ -2468,8 +2412,8 @@
     },
     "beat": {
      "model": "beat_full",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.61665,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.425,
      "recent_sessions": 120,
      "accuracy_live": 0.45454545454545453,
@@ -2530,8 +2474,8 @@
     }
    },
    "news": {
-    "count_7d": 474,
-    "mood_7d": -0.070692194092827,
+    "count_7d": 441,
+    "mood_7d": -0.0679045351473923,
     "headlines": [
      {
       "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh\u2019s Fed clouds the outlook - MarketWatch",
@@ -2542,8 +2486,8 @@
       "published": "2026-12-14"
      },
      {
-      "title": "Caterpillar Has Lost Half Its Value Since June. JPMorgan Cut Its Target, but Still Sees $880",
-      "published": "2026-12-11"
+      "title": "JPMorgan Stock Nears a Bear Market After Plunging 19% From Its August High - BeInCrypto",
+      "published": "2026-12-15"
      }
     ]
    },
@@ -2553,23 +2497,23 @@
     "A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (24% vs 23% annualised volatility).",
     "Over the past year it lagged the S&P 500 (SPY) by 8 percentage points.",
     "It sits 19% below its 1-year high of $363.37.",
-    "News mood over the last week: negative (474 headlines).",
-    "No call from the models for the next session."
+    "News mood over the last week: negative (441 headlines).",
+    "The models give 59% odds the next session closes above its open (a slight lean to rise). On this stock they were right 47.5% of the time over the last 120 sessions, which is no better than a coin flip."
    ],
    "press": {
     "week": {
-     "count": 112,
-     "score": -0.08905178571428572,
+     "count": 109,
+     "score": -0.09355412844036698,
      "positive": 23,
-     "neutral": 54,
+     "neutral": 51,
      "negative": 35
     },
     "previous_week": {
-     "count": 101,
-     "score": -0.09619009900990098,
+     "count": 107,
+     "score": -0.10526542056074766,
      "positive": 13,
-     "neutral": 63,
-     "negative": 25
+     "neutral": 67,
+     "negative": 27
     },
     "trend": "steady",
     "major_mood": {
@@ -2580,11 +2524,6 @@
      "negative": 4
     },
     "daily": [
-     {
-      "date": "2026-12-02",
-      "count": 26,
-      "score": 0.14743846153846155
-     },
      {
       "date": "2026-12-03",
       "count": 12,
@@ -2647,8 +2586,13 @@
      },
      {
       "date": "2026-12-15",
-      "count": 19,
-      "score": -0.10044736842105263
+      "count": 23,
+      "score": -0.16047391304347827
+     },
+     {
+      "date": "2026-12-16",
+      "count": 1,
+      "score": 0.0362
      }
     ],
     "read": [
@@ -2692,26 +2636,18 @@
     "earnings": {
      "next": "2027-01-14",
      "next_time": "before the open",
-     "days_until": 30,
+     "days_until": 29,
      "last": {
       "date": "2026-10-13",
       "surprise": -3.24,
       "move": -0.008585088908124261
      },
-     "typical_move": 0.021241804152680316,
+     "typical_move": 0.02124176650864748,
      "reports": 8,
      "beat_count": 6,
      "beat_of": 8
     },
-    "analysts": {
-     "days": 30,
-     "notes": 0,
-     "upgrades": 0,
-     "downgrades": 0,
-     "raised": 0,
-     "cut": 0,
-     "target_change": null
-    }
+    "analysts": null
    }
   },
   "XOM": {
@@ -2728,22 +2664,22 @@
    "low_1y": 111.72,
    "off_high": -0.1872654093059215,
    "sma50": 167.81979125976562,
-   "sma200": 155.84933418273926,
-   "rsi_14": 29.40348599623384,
+   "sma200": 155.84933403015137,
+   "rsi_14": 29.403485996025736,
    "vol_now": 0.2650920310779241,
-   "vol_1y": 0.2781535728619671,
+   "vol_1y": 0.27815365168527423,
    "typical_day": 0.008532322257720992,
    "up_days_1y": 0.5595238095238095,
    "vs_market": {
     "3 months": -0.024321546982557174,
-    "1 year": 0.2757202247422923
+    "1 year": 0.2757203163113411
    },
-   "beta": -0.4622508716641888,
+   "beta": -0.46225143949297864,
    "models": {
     "up": {
      "model": "finbert",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.54257,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.5416666666666666,
      "recent_sessions": 120,
      "accuracy_live": 0.5454545454545454,
@@ -2804,8 +2740,8 @@
     },
     "beat": {
      "model": "beat_full",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.5385,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.525,
      "recent_sessions": 120,
      "accuracy_live": 0.6,
@@ -2867,18 +2803,18 @@
    },
    "news": {
     "count_7d": 137,
-    "mood_7d": -0.12833211678832115,
+    "mood_7d": -0.13807518248175182,
     "headlines": [
+     {
+      "title": "ExxonMobil Holdings Corp (XOM) Shares Fall 3.0% -- What GF Score of 73 Tells Investors - GuruFocus",
+      "published": "2026-12-15"
+     },
      {
       "title": "ExxonMobil (NYSE:XOM) Shares Down 5.4% - Should You Sell? - MarketBeat",
       "published": "2026-12-11"
      },
      {
       "title": "Exxon Mobil Corp Stock (XOM) Opened Down by 4.47% on Dec 11: What Signal Does It Send? - TradingKey",
-      "published": "2026-12-11"
-     },
-     {
-      "title": "ExxonMobil Stock Slides As Crude Oil Selloff Weighs On Energy Sector - Benzinga",
       "published": "2026-12-11"
      }
     ]
@@ -2890,21 +2826,21 @@
     "Over the past year it beat the S&P 500 (SPY) by 28 percentage points.",
     "It sits 19% below its 1-year high of $186.08.",
     "News mood over the last week: negative (137 headlines).",
-    "No call from the models for the next session."
+    "The models give 54% odds the next session closes above its open (a slight lean to rise). On this stock they were right 54.2% of the time over the last 120 sessions, a small but real edge."
    ],
    "press": {
     "week": {
-     "count": 33,
-     "score": -0.11713939393939395,
+     "count": 32,
+     "score": -0.153703125,
      "positive": 7,
-     "neutral": 14,
-     "negative": 12
+     "neutral": 12,
+     "negative": 13
     },
     "previous_week": {
-     "count": 46,
-     "score": 0.2111782608695652,
-     "positive": 16,
-     "neutral": 24,
+     "count": 37,
+     "score": 0.09935945945945945,
+     "positive": 8,
+     "neutral": 23,
      "negative": 6
     },
     "trend": "worsening",
@@ -2916,11 +2852,6 @@
      "negative": 0
     },
     "daily": [
-     {
-      "date": "2026-12-02",
-      "count": 16,
-      "score": 0.2227125
-     },
      {
       "date": "2026-12-03",
       "count": 11,
@@ -2983,8 +2914,13 @@
      },
      {
       "date": "2026-12-15",
-      "count": 6,
-      "score": -0.039816666666666674
+      "count": 8,
+      "score": -0.1482375
+     },
+     {
+      "date": "2026-12-16",
+      "count": 0,
+      "score": null
      }
     ],
     "read": [
@@ -3000,26 +2936,18 @@
     "earnings": {
      "next": "2027-01-29",
      "next_time": "before the open",
-     "days_until": 45,
+     "days_until": 44,
      "last": {
       "date": "2026-10-30",
       "surprise": 4.91,
       "move": 0.02160512883365473
      },
-     "typical_move": 0.0122234654097087,
+     "typical_move": 0.012223501076148086,
      "reports": 8,
      "beat_count": 7,
      "beat_of": 8
     },
-    "analysts": {
-     "days": 30,
-     "notes": 0,
-     "upgrades": 0,
-     "downgrades": 0,
-     "raised": 0,
-     "cut": 0,
-     "target_change": null
-    }
+    "analysts": null
    }
   },
   "UNH": {
@@ -3036,22 +2964,22 @@
    "low_1y": 254.33,
    "off_high": -0.2113741448342885,
    "sma50": 379.64028198242187,
-   "sma200": 369.01655937194823,
-   "rsi_14": 35.55582553956235,
+   "sma200": 369.0165598297119,
+   "rsi_14": 35.555825519683424,
    "vol_now": 0.5093584435176545,
-   "vol_1y": 0.3637757691685366,
+   "vol_1y": 0.3637757348447094,
    "typical_day": 0.011142211127680102,
    "up_days_1y": 0.4801587301587302,
    "vs_market": {
     "3 months": -0.01334706708585387,
-    "1 year": 0.012860610338307765
+    "1 year": 0.012860701907356553
    },
-   "beta": 0.29408775027515915,
+   "beta": 0.2940890681402504,
    "models": {
     "up": {
      "model": "finbert",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.5104,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.48333333333333334,
      "recent_sessions": 120,
      "accuracy_live": 0.4,
@@ -3112,8 +3040,8 @@
     },
     "beat": {
      "model": "beat_full",
-     "p": null,
-     "for_session_after": null,
+     "p": 0.48684,
+     "for_session_after": "2026-12-14",
      "accuracy_recent": 0.6166666666666667,
      "recent_sessions": 120,
      "accuracy_live": 0.6181818181818182,
@@ -3174,12 +3102,12 @@
     }
    },
    "news": {
-    "count_7d": 133,
-    "mood_7d": -0.10836691729323306,
+    "count_7d": 171,
+    "mood_7d": -0.07154795321637426,
     "headlines": [
      {
-      "title": "UnitedHealth Group Inc Stock (UNH) Moved Down by 3.11% on Dec 10: What Investors Need To Know - TradingKey",
-      "published": "2026-12-10"
+      "title": "UnitedHealth expects double-digit earnings growth in 2027 - StockTitan",
+      "published": "2026-12-15"
      },
      {
       "title": "UnitedHealth Has Slumped Since July: Why Morgan Stanley Still Sees 55% Upside",
@@ -3197,38 +3125,33 @@
     "A typical day moves it about 1.1%. Lately it is choppier than its usual year (51% vs 36% annualised volatility).",
     "Over the past year it beat the S&P 500 (SPY) by 1 percentage points.",
     "It sits 21% below its 1-year high of $430.90.",
-    "News mood over the last week: negative (133 headlines).",
-    "No call from the models for the next session."
+    "News mood over the last week: negative (171 headlines).",
+    "The models give 51% odds the next session closes above its open (a slight lean to rise). On this stock they were right 48.3% of the time over the last 120 sessions, which is no better than a coin flip."
    ],
    "press": {
     "week": {
-     "count": 31,
-     "score": -0.15265806451612904,
-     "positive": 5,
-     "neutral": 14,
-     "negative": 12
+     "count": 44,
+     "score": -0.019906818181818182,
+     "positive": 11,
+     "neutral": 20,
+     "negative": 13
     },
     "previous_week": {
      "count": 54,
-     "score": 0.1758333333333333,
+     "score": 0.17612222222222224,
      "positive": 16,
      "neutral": 34,
      "negative": 4
     },
     "trend": "worsening",
     "major_mood": {
-     "count": 5,
-     "score": -0.17664,
-     "positive": 1,
-     "neutral": 2,
-     "negative": 2
+     "count": 8,
+     "score": -0.11086249999999999,
+     "positive": 2,
+     "neutral": 3,
+     "negative": 3
     },
     "daily": [
-     {
-      "date": "2026-12-02",
-      "count": 17,
-      "score": 0.2746647058823529
-     },
      {
       "date": "2026-12-03",
       "count": 14,
@@ -3286,16 +3209,42 @@
      },
      {
       "date": "2026-12-14",
-      "count": 5,
-      "score": -0.02516000000000001
+      "count": 6,
+      "score": -0.023566666666666677
      },
      {
       "date": "2026-12-15",
-      "count": 11,
-      "score": -0.2320909090909091
+      "count": 22,
+      "score": 0.020081818181818183
+     },
+     {
+      "date": "2026-12-16",
+      "count": 2,
+      "score": 0.42695000000000005
      }
     ],
     "read": [
+     {
+      "title": "UnitedHealth forecasts 2027 profit above estimates, revenue outlook falls short",
+      "outlet": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZGJKS0phQTZNblppbVI0T1VhVjJuYkJjNGJWazhnUDBqYU00X3JuQ19DMk8tQ25aeEFQM1hoTjR2R1ZWVUtDS0xQdUFFdEhQclU5d0NtS0lkdGNpZ0pIYjR5V3plb2x5clR2R1VHMWhzaHh4TV9BZnZ3cFJiQzVKMFRPZlFlMEczNlE3bVdZN2R2WUZQc0IzYUg2THNhbFFRN2ozelI4UTFkcURHVWt3NEwwM1k4eUhRcDdMX2NFZWROb2JfMGFTMDlaNA?oc=5",
+      "published": "2026-12-15T21:42:03+00:00",
+      "mood": "negative"
+     },
+     {
+      "title": "UnitedHealth\u2019s Initial 2027 Profit View Tops Estimates by a Hair",
+      "outlet": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOVBDV3MzbF9PY1NLeDVQZHdFQlBCZUxpSzFCSHdiajJ3MTJZV3pZeXNxbkRtQmNTUnVUeUJRRlhoNlJCVFVOUVNJRTZPOWlQOFpKMWVmQTFKRmViaTlJa3o0dm9kdlpNS2NDZHU2SXVQYnV5czNEVkdJaFdkNUhIaVhjMDJVOUpHMHJ0LWtzWWdZS1FHbGxVNEs5YTNBV2lvd2prTkI4SEVvbDVNQkYyemtwdlhNUQ?oc=5",
+      "published": "2026-12-15T21:34:56+00:00",
+      "mood": "positive"
+     },
+     {
+      "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+      "outlet": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LUC1xQVR2WW4wc3A1c2gtWWE4SnZtR0xzVHJuV0xrTnZsb2NSQ1Z6ZWY1dFJMMW5RaE94dk45bVhrTlNZYm1NblBUbnNKejgtUW1qTXVoQTRGbVJ6SFVaUHhsWkZGTWxQeHNRU1lBV1ZMOTAwWjRJV1lCUWvSAYIBQVVfeXFMTkowQUM0WXhLWU9CNmVFMTJWU0JpQ1k1S3JjUzNEdDgyazFTa3UzMThfRDFzZXkxSVJjVmtpamlDZmlua1V6d19lTFZNaHRoMS05bjcyamlDMmMwY1Q1VWxRUzZWTk5NQ1Y1UVFMcFNfS2ZaV0xuem9QSjZTSHl5elVOUQ?oc=5",
+      "published": "2026-12-15T21:21:39+00:00",
+      "mood": "neutral"
+     },
      {
       "title": "Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth",
       "outlet": "The New York Times",
@@ -3309,53 +3258,24 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU0d0Zi1DY1A5ZVFXQVpXYmZ1VHFXcGU4ckdmYlZvVjBMU2Z1amRMZ0RlazRzVjVjLWxFRVlwZkdKZVFkdmxuTHZYOERmMlkxX2tsQlNxQS10Z0ZxNE9xQjF5bVp4X0IxZTZDaGl4a244NGVqa2htOVp5cmhzeG1HRkR3cS03RU9qVm9uUHJhNk5xYkYzeWlnNVVsZ2FMLVRRa1RJNkQ5bGlYeFA5blBIOUt3OWdlSkVuM0E?oc=5",
       "published": "2026-12-15T17:11:00+00:00",
       "mood": "negative"
-     },
-     {
-      "title": "UnitedHealth Defeats DOJ\u2019s $2.1 Billion Medicare Fraud Case",
-      "outlet": "Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT0R1cmozQThValQxNEw5VVF1N1RpNkh5c0pwQWhoSzdJcGFNSDhhREltUUlRaENLTDFscENuX0NtOWhiRDRpZzNDRVkxWExzcWstOFBlYms4THk0eEVyeHJwb3FwU0RIeDUzZ0FlNm1HSzhkWF9MZFBPQjhkZ2gzc1NIUmVYQkZhMS1jWmtZc0xmZ0FPTm9tUVItVG50M0ZQdmN6OWxTT2hxWW0wUmc?oc=5",
-      "published": "2026-12-15T14:46:37+00:00",
-      "mood": "positive"
-     },
-     {
-      "title": "Final Trade: SPX, UNH, RSP, DG",
-      "outlet": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIaVRVSVZjcGJMa1hPZWlHcXpXSW5CVHNzLW0yVE15YmprS3pZSlZtVnF2cGRlU3ZGWXc4Qk5nc0w2M2QxUW54Z0hvRXpRYnlhcTJoZFI0MU1wRlFkVEtZTVd0ci1scEpCSW9uVV9BS2V2WXZvZUFPNA?oc=5",
-      "published": "2026-12-10T23:03:00+00:00",
-      "mood": "neutral"
-     },
-     {
-      "title": "UnitedHealth Bets on AI to Reshape Litigation",
-      "outlet": "The Wall Street Journal",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV00wTkhJazVRWEhwWE10cGhUdzNjX0xXT1RtSmZrcmRack8teTJ0d0tBWVRuX3VGczBnX0NjajNsbGJUUGplMFlfX3JDNDRBN0FMSEJjcmdEYUJCZmZWaUZ2amo5RjEzbXBmU0EwOXprb3RLaTZqbzZWNThhM0ljbFhWTE4wekxYSlB4cDJJUQ?oc=5",
-      "published": "2026-12-10T14:24:00+00:00",
-      "mood": "neutral"
      }
     ],
-    "major_count": 5,
+    "major_count": 8,
     "earnings": {
      "next": "2027-01-12",
      "next_time": "before the open",
-     "days_until": 28,
+     "days_until": 27,
      "last": {
       "date": "2026-10-13",
       "surprise": 13.26,
       "move": -0.00200772694524054
      },
-     "typical_move": 0.0804034675097859,
+     "typical_move": 0.08040346551488431,
      "reports": 8,
      "beat_count": 6,
      "beat_of": 8
     },
-    "analysts": {
-     "days": 30,
-     "notes": 0,
-     "upgrades": 0,
-     "downgrades": 0,
-     "raised": 0,
-     "cut": 0,
-     "target_change": null
-    }
+    "analysts": null
    }
   }
  },
@@ -3369,76 +3289,76 @@
    "AAPL": {
     "feature_date": "2026-12-14",
     "p_up": 0.5023904382470119,
-    "model_up": 0.5278951477545032,
+    "model_up": 0.528482901809234,
     "source": "usual odds",
     "p_beat": 0.4968127490039841,
-    "model_beat": 0.49794309209684384,
+    "model_beat": 0.49813805427613067,
     "week_from": "2026-12-15",
     "week_to": "2026-12-21",
     "context": {
-     "rsi": 36.299919016326605,
+     "rsi": 36.299919066473244,
      "state": "beaten down",
      "above_200d": true,
-     "range_low": -0.04244410380168311,
-     "median": 0.005999686478857735,
-     "range_high": 0.05155488519161136,
+     "range_low": -0.042444171614264274,
+     "median": 0.005999853247618647,
+     "range_high": 0.051554884692357326,
      "up_share_2y": 0.558,
      "similar_weeks": 67,
      "similar_up": 0.6268656716417911,
-     "similar_avg": 0.01325596337522917
+     "similar_avg": 0.013255968236742294
     }
    },
    "MSFT": {
     "feature_date": "2026-12-14",
     "p_up": 0.5023904382470119,
-    "model_up": 0.5378113854898391,
+    "model_up": 0.5377312328257928,
     "source": "usual odds",
     "p_beat": 0.4968127490039841,
-    "model_beat": 0.5129725681744001,
+    "model_beat": 0.5127635491031554,
     "week_from": "2026-12-15",
     "week_to": "2026-12-21",
     "context": {
-     "rsi": 29.124643362214428,
+     "rsi": 29.124643342542512,
      "state": "beaten down",
      "above_200d": false,
-     "range_low": -0.04487606782346375,
-     "median": 0.0007323748321432788,
-     "range_high": 0.03953936301097908,
-     "up_share_2y": 0.512,
+     "range_low": -0.04487621977881266,
+     "median": 0.0007323367307200401,
+     "range_high": 0.039539430290634704,
+     "up_share_2y": 0.514,
      "similar_weeks": 100,
      "similar_up": 0.55,
-     "similar_avg": 0.007767807489862143
+     "similar_avg": 0.007767803476760228
     }
    },
    "NVDA": {
     "feature_date": "2026-12-14",
     "p_up": 0.5023904382470119,
-    "model_up": 0.5382471767577457,
+    "model_up": 0.5375268128711539,
     "source": "usual odds",
     "p_beat": 0.4968127490039841,
-    "model_beat": 0.5392123684754924,
+    "model_beat": 0.5393408453767436,
     "week_from": "2026-12-15",
     "week_to": "2026-12-21",
     "context": {
-     "rsi": 31.122997574298566,
+     "rsi": 31.122997574029014,
      "state": "beaten down",
      "above_200d": false,
-     "range_low": -0.07407367504110308,
-     "median": 0.003819685359484626,
+     "range_low": -0.07407373854027101,
+     "median": 0.003819798389857354,
      "range_high": 0.0689915573021072,
      "up_share_2y": 0.518,
-     "similar_weeks": 49,
-     "similar_up": 0.4489795918367347,
-     "similar_avg": -0.0038835531284403466
+     "similar_weeks": 50,
+     "similar_up": 0.46,
+     "similar_avg": -0.000991170245897506
     }
    },
    "AMZN": {
     "feature_date": "2026-12-14",
     "p_up": 0.5023904382470119,
-    "model_up": 0.5359070971226413,
+    "model_up": 0.5354935023361151,
     "source": "usual odds",
     "p_beat": 0.4968127490039841,
-    "model_beat": 0.5046738196321761,
+    "model_beat": 0.5042885246152176,
     "week_from": "2026-12-15",
     "week_to": "2026-12-21",
     "context": {
@@ -3457,54 +3377,54 @@
    "GOOGL": {
     "feature_date": "2026-12-14",
     "p_up": 0.5023904382470119,
-    "model_up": 0.5371811055456746,
+    "model_up": 0.5369968320436165,
     "source": "usual odds",
     "p_beat": 0.4968127490039841,
-    "model_beat": 0.5129839017902624,
+    "model_beat": 0.5127327975314969,
     "week_from": "2026-12-15",
     "week_to": "2026-12-21",
     "context": {
-     "rsi": 36.10239898561654,
+     "rsi": 36.1023989856164,
      "state": "beaten down",
      "above_200d": false,
-     "range_low": -0.05089122164902588,
-     "median": 0.0040481097456094295,
-     "range_high": 0.055373088259664235,
+     "range_low": -0.050891206440919184,
+     "median": 0.004048061633722733,
+     "range_high": 0.05537307511080024,
      "up_share_2y": 0.536,
-     "similar_weeks": 79,
-     "similar_up": 0.5569620253164557,
-     "similar_avg": 0.006043977509458468
+     "similar_weeks": 80,
+     "similar_up": 0.5625,
+     "similar_avg": 0.006100444128191586
     }
    },
    "META": {
     "feature_date": "2026-12-14",
     "p_up": 0.5023904382470119,
-    "model_up": 0.5331835859459864,
+    "model_up": 0.5323069086793517,
     "source": "usual odds",
     "p_beat": 0.4968127490039841,
-    "model_beat": 0.5053554214521911,
+    "model_beat": 0.504686243042295,
     "week_from": "2026-12-15",
     "week_to": "2026-12-21",
     "context": {
-     "rsi": 54.598232989147355,
+     "rsi": 54.598232987384876,
      "state": "normal",
      "above_200d": true,
-     "range_low": -0.06081468894602459,
-     "median": 0.0002651153931285677,
+     "range_low": -0.060814702939833515,
+     "median": 0.00026507256653263145,
      "range_high": 0.07244706824586816,
      "up_share_2y": 0.504,
      "similar_weeks": 319,
      "similar_up": 0.5705329153605015,
-     "similar_avg": 0.0033840127482131165
+     "similar_avg": 0.003384012538978951
     }
    },
    "TSLA": {
     "feature_date": "2026-12-14",
     "p_up": 0.5023904382470119,
-    "model_up": 0.5397906523976344,
+    "model_up": 0.5392371540509459,
     "source": "usual odds",
     "p_beat": 0.4968127490039841,
-    "model_beat": 0.5173383294202547,
+    "model_beat": 0.5171750319889927,
     "week_from": "2026-12-15",
     "week_to": "2026-12-21",
     "context": {
@@ -3515,75 +3435,75 @@
      "median": 0.0002407037080267571,
      "range_high": 0.0807023072702494,
      "up_share_2y": 0.502,
-     "similar_weeks": 299,
-     "similar_up": 0.5752508361204013,
-     "similar_avg": 0.01116399689525871
+     "similar_weeks": 298,
+     "similar_up": 0.5771812080536913,
+     "similar_avg": 0.011417462497372825
     }
    },
    "JPM": {
     "feature_date": "2026-12-14",
     "p_up": 0.5023904382470119,
-    "model_up": 0.5325059598238634,
+    "model_up": 0.533182967502558,
     "source": "usual odds",
     "p_beat": 0.4968127490039841,
-    "model_beat": 0.5027059347321148,
+    "model_beat": 0.5029578008284679,
     "week_from": "2026-12-15",
     "week_to": "2026-12-21",
     "context": {
-     "rsi": 25.398069370429383,
+     "rsi": 25.39806937996049,
      "state": "beaten down",
      "above_200d": false,
-     "range_low": -0.03460390344021423,
-     "median": 0.004084674792655618,
+     "range_low": -0.034603809705620436,
+     "median": 0.004084709601340553,
      "range_high": 0.042628387284903015,
      "up_share_2y": 0.558,
      "similar_weeks": 40,
      "similar_up": 0.65,
-     "similar_avg": 0.014026228806029162
+     "similar_avg": 0.014026210666813043
     }
    },
    "XOM": {
     "feature_date": "2026-12-14",
     "p_up": 0.5023904382470119,
-    "model_up": 0.5363141170271155,
+    "model_up": 0.5364484330005191,
     "source": "usual odds",
     "p_beat": 0.4968127490039841,
-    "model_beat": 0.5083677473749726,
+    "model_beat": 0.508219504906835,
     "week_from": "2026-12-15",
     "week_to": "2026-12-21",
     "context": {
-     "rsi": 29.40348599623384,
+     "rsi": 29.403485996025736,
      "state": "beaten down",
      "above_200d": false,
      "range_low": -0.04279455007312154,
-     "median": 0.007258309882373193,
+     "median": 0.007258343379238474,
      "range_high": 0.04397625569610295,
      "up_share_2y": 0.57,
      "similar_weeks": 91,
      "similar_up": 0.7142857142857143,
-     "similar_avg": 0.011416244637236178
+     "similar_avg": 0.011416232541449809
     }
    },
    "UNH": {
     "feature_date": "2026-12-14",
     "p_up": 0.5023904382470119,
-    "model_up": 0.5365022501810364,
+    "model_up": 0.5368123945558836,
     "source": "usual odds",
     "p_beat": 0.4968127490039841,
-    "model_beat": 0.5124630420138778,
+    "model_beat": 0.5128199057541414,
     "week_from": "2026-12-15",
     "week_to": "2026-12-21",
     "context": {
-     "rsi": 35.55582553956235,
+     "rsi": 35.555825519683424,
      "state": "beaten down",
      "above_200d": false,
-     "range_low": -0.05695877570218205,
-     "median": 0.0007269223111251444,
-     "range_high": 0.05750068781881068,
+     "range_low": -0.056958698069989176,
+     "median": 0.0007268690740884765,
+     "range_high": 0.05750077646221881,
      "up_share_2y": 0.512,
      "similar_weeks": 197,
      "similar_up": 0.6192893401015228,
-     "similar_avg": 0.006677489982630949
+     "similar_avg": 0.006677488950469365
     }
    }
   },
@@ -3592,12 +3512,12 @@
     "weeks": 7990,
     "from": "2023-10-02",
     "usual": {
-     "accuracy": 0.5493116395494368,
-     "brier": 0.24748346370431112
+     "accuracy": 0.5495619524405507,
+     "brier": 0.24744166162853012
     },
     "model": {
-     "accuracy": 0.539549436795995,
-     "brier": 0.2482031039710643
+     "accuracy": 0.5403003754693366,
+     "brier": 0.24817537000173
     },
     "champion": "usual"
    },
@@ -3606,11 +3526,11 @@
     "from": "2023-10-02",
     "usual": {
      "accuracy": 0.5042553191489362,
-     "brier": 0.2503479271240085
+     "brier": 0.2503519438827407
     },
     "model": {
      "accuracy": 0.5053817271589487,
-     "brier": 0.25081855422125166
+     "brier": 0.25080672535404824
     },
     "champion": "usual"
    }
@@ -4081,6 +4001,6 @@
     ]
    }
   },
-  "late": true
+  "late": false
  }
 }

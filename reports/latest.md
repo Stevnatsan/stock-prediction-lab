@@ -1,10 +1,36 @@
 # Stock prediction lab: latest report
 
-Generated 2026-12-15 20:19 UTC.
+Generated 2026-12-16 09:51 UTC.
 
 ## Next-session calls
 
-No open calls right now. New ones are made after each US market close.
+| Rank | Stock | P(up) | Call | P(beats SPY) | vs the market | Headlines (24 h) | Mood: VADER | Mood: FinBERT |
+|---|---|---|---|---|---|---|---|---|
+| 1 | TSLA | **66.3%** | **Buy at open** | 59.3% | **Outperform** | 76 | positive (+0.21) | positive (+0.24) |
+| 2 | AMZN | **61.3%** | **Buy at open** | 57.6% | – | 92 | positive (+0.19) | positive (+0.09) |
+| 3 | AAPL | **59.8%** | **Buy at open** | 61.1% | **Outperform** | 73 | positive (+0.10) | neutral (+0.01) |
+| 4 | NVDA | **59.0%** | Stay out | 55.6% | – | 119 | neutral (+0.03) | negative (-0.25) |
+| 5 | JPM | **59.0%** | Stay out | 61.7% | **Outperform** | 46 | neutral (-0.00) | negative (-0.11) |
+| 6 | XOM | **54.3%** | Stay out | 53.8% | – | 13 | positive (+0.12) | negative (-0.15) |
+| 7 | UNH | **51.0%** | Stay out | 48.7% | – | 21 | positive (+0.12) | positive (+0.15) |
+| 8 | META | **47.4%** | Stay out | 48.2% | – | 59 | positive (+0.16) | neutral (-0.03) |
+| 9 | MSFT | **42.0%** | Stay out | 41.1% | – | 101 | positive (+0.11) | positive (+0.06) |
+| 10 | GOOGL | **41.3%** | Stay out | 52.3% | – | 79 | positive (+0.13) | positive (+0.08) |
+
+Every model's probability:
+
+| Stock | P(up): logistic, price only | P(up): logistic, all sources (VADER) | P(up): logistic, all sources (FinBERT) | P(beats SPY): logistic, all sources (VADER) | P(up): gradient boosting | P(beats SPY): gradient boosting | P(up): ensemble | P(beats SPY): ensemble |
+|---|---|---|---|---|---|---|---|---|
+| AAPL | 55.4% | 59.8% | 59.8% | 61.1% | 57.6% | 49.7% | 58.7% | 55.4% |
+| AMZN | 54.3% | 62.4% | 61.3% | 57.6% | 55.2% | 50.0% | 58.8% | 53.8% |
+| GOOGL | 35.7% | 38.7% | 41.3% | 52.3% | 55.2% | 50.0% | 46.9% | 51.1% |
+| JPM | 45.2% | 59.2% | 59.0% | 61.7% | 52.8% | 49.7% | 56.0% | 55.7% |
+| META | 46.4% | 45.4% | 47.4% | 48.2% | 52.6% | 49.7% | 49.0% | 49.0% |
+| MSFT | 48.4% | 42.5% | 42.0% | 41.1% | 56.4% | 49.7% | 49.4% | 45.4% |
+| NVDA | 46.9% | 59.6% | 59.0% | 55.6% | 54.7% | 50.5% | 57.1% | 53.1% |
+| TSLA | 57.7% | 67.4% | 66.3% | 59.3% | 53.9% | 49.7% | 60.7% | 54.5% |
+| UNH | 50.4% | 50.3% | 51.0% | 48.7% | 55.2% | 50.0% | 52.8% | 49.3% |
+| XOM | 52.1% | 53.7% | 54.3% | 53.8% | 55.5% | 50.0% | 54.6% | 51.9% |
 
 ## Accuracy: up or down?
 
@@ -79,7 +105,7 @@ Every headline is scored by both. Two ways to compare them: the live accuracy of
 | VADER | 456 | 46.5% | -0.3% | -1.0% | -0.057 |
 | FinBERT | 364 | 49.5% | -0.2% | -0.3% | +0.013 |
 
-The two scorers agree on the direction of the mood on 60% of 550 stock-days with headlines.
+The two scorers agree on the direction of the mood on 60% of 560 stock-days with headlines.
 
 ## Per stock: up or down?
 
@@ -150,33 +176,35 @@ No paper orders yet. Connect an Alpaca paper account (see the README) and the ch
 | Source | Calls ok | Failed | Items | Note |
 |---|---|---|---|---|
 | alpaca | 0 | 0 | 0 | skipped: set ALPACA_API_KEY and ALPACA_SECRET_KEY to enable |
-| analysts | 10 | 0 | 7762 |  |
+| analysts | 0 | 10 | 0 | ValueError: no analyst actions returned |
 | earnings | 10 | 0 | 500 |  |
-| finbert | 10 | 0 | 522 |  |
+| finbert | 10 | 0 | 511 |  |
 | finnhub | 0 | 0 | 0 | skipped: set FINNHUB_API_KEY to enable |
 | fred | 0 | 1 | 0 | ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20) |
-| google_news | 10 | 0 | 1002 |  |
-| macro_yahoo | 1 | 0 | 1090 |  |
-| major_news | 10 | 0 | 1000 |  |
-| prices | 11 | 0 | 11957 |  |
+| google_news | 9 | 1 | 905 | HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=META+stock&hl=en-US&gl=US&ceid=US:en |
+| macro_yahoo | 1 | 0 | 1089 |  |
+| major_news | 10 | 0 | 900 |  |
+| options | 0 | 10 | 0 | ValueError: no option expiry at least a week out |
+| prices | 11 | 0 | 11935 |  |
 | reddit | 0 | 0 | 0 | skipped: set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to enable |
 | sec_filings | 0 | 0 | 0 | skipped: set SEC_USER_AGENT to enable |
-| yahoo_rss | 10 | 0 | 180 |  |
+| stocktwits | 10 | 0 | 300 |  |
+| yahoo_rss | 10 | 0 | 177 |  |
 
 ## This run, per stock
 
 | Stock | Status | Data through | History replayed | Scored today | Headlines (24 h) |
 |---|---|---|---|---|---|
-| AAPL | ok | 2026-12-14 | 0 | 0 | 0 |
-| MSFT | ok | 2026-12-14 | 0 | 0 | 0 |
-| NVDA | ok | 2026-12-14 | 0 | 0 | 0 |
-| AMZN | ok | 2026-12-14 | 0 | 0 | 0 |
-| GOOGL | ok | 2026-12-14 | 0 | 0 | 0 |
-| META | ok | 2026-12-14 | 0 | 0 | 0 |
-| TSLA | ok | 2026-12-14 | 0 | 0 | 0 |
-| JPM | ok | 2026-12-14 | 0 | 0 | 0 |
-| XOM | ok | 2026-12-14 | 0 | 0 | 0 |
-| UNH | ok | 2026-12-14 | 0 | 0 | 0 |
+| AAPL | ok | 2026-12-14 | 0 | 0 | 73 |
+| MSFT | ok | 2026-12-14 | 0 | 0 | 101 |
+| NVDA | ok | 2026-12-14 | 0 | 0 | 119 |
+| AMZN | ok | 2026-12-14 | 0 | 0 | 92 |
+| GOOGL | ok | 2026-12-14 | 0 | 0 | 79 |
+| META | ok | 2026-12-14 | 0 | 0 | 59 |
+| TSLA | ok | 2026-12-14 | 0 | 0 | 76 |
+| JPM | ok | 2026-12-14 | 0 | 0 | 46 |
+| XOM | ok | 2026-12-14 | 0 | 0 | 13 |
+| UNH | ok | 2026-12-14 | 0 | 0 | 21 |
 
 ---
 

@@ -7,13 +7,24 @@
 ## Live scoreboard
 
 <!-- scoreboard:start -->
-**Updated:** 2026-12-15 20:19 UTC
+**Updated:** 2026-12-16 09:51 UTC · predictions made after the close of 2026-12-14
 
 ### Next-session calls
 
 Two questions for every stock: will it close above its opening price, and will it beat the market (SPY) over the same session? Each is answered by its **champion**, the model most accurate over the last 120 sessions (now: logistic, all sources (FinBERT) and logistic, all sources (VADER)). **Buy at open** marks the (up to) 3 highest-rated stocks with P(up) ≥ 52%: the paper-trading strategy, sent to Alpaca when connected. **Outperform** marks the top 3 with P(beats SPY) ≥ 52%.
 
-No open calls right now. New ones are made after each US market close.
+| Rank | Stock | P(up) | Call | P(beats SPY) | vs the market | Headlines (24 h) | Mood: VADER | Mood: FinBERT |
+|---|---|---|---|---|---|---|---|---|
+| 1 | TSLA | **66.3%** | **Buy at open** | 59.3% | **Outperform** | 76 | positive (+0.21) | positive (+0.24) |
+| 2 | AMZN | **61.3%** | **Buy at open** | 57.6% | – | 92 | positive (+0.19) | positive (+0.09) |
+| 3 | AAPL | **59.8%** | **Buy at open** | 61.1% | **Outperform** | 73 | positive (+0.10) | neutral (+0.01) |
+| 4 | NVDA | **59.0%** | Stay out | 55.6% | – | 119 | neutral (+0.03) | negative (-0.25) |
+| 5 | JPM | **59.0%** | Stay out | 61.7% | **Outperform** | 46 | neutral (-0.00) | negative (-0.11) |
+| 6 | XOM | **54.3%** | Stay out | 53.8% | – | 13 | positive (+0.12) | negative (-0.15) |
+| 7 | UNH | **51.0%** | Stay out | 48.7% | – | 21 | positive (+0.12) | positive (+0.15) |
+| 8 | META | **47.4%** | Stay out | 48.2% | – | 59 | positive (+0.16) | neutral (-0.03) |
+| 9 | MSFT | **42.0%** | Stay out | 41.1% | – | 101 | positive (+0.11) | positive (+0.06) |
+| 10 | GOOGL | **41.3%** | Stay out | 52.3% | – | 79 | positive (+0.13) | positive (+0.08) |
 
 ### Which model is winning?
 
