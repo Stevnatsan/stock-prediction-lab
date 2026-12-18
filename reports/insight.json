@@ -1,134 +1,129 @@
 {
- "generated": "2026-12-17T07:17:10+00:00",
+ "generated": "2026-12-18T01:30:42+00:00",
  "market": {
-  "as_of": "2026-12-16",
-  "close": 696.15,
+  "as_of": "2026-12-17",
+  "close": 719.09,
   "returns": {
-   "1 week": -0.03946184972188682,
-   "1 month": -0.05919317125534951,
-   "3 months": -0.08486925290342051,
-   "1 year": 0.03368531390641527
+   "1 week": 0.022160663618292498,
+   "1 month": -0.01822671555545663,
+   "3 months": -0.05592823254787904,
+   "1 year": 0.07067337738503188
   },
-  "ytd": 0.02884127242425305,
+  "ytd": 0.0627443399722245,
   "high_1y": 779.09,
   "low_1y": 628.78,
-  "off_high": -0.10645753325346141,
-  "sma50": 744.0907946777344,
-  "sma200": 733.4676443481445,
-  "rsi_14": 36.124861079079054,
-  "vol_now": 0.27823251900910023,
-  "vol_1y": 0.15464601303802403,
+  "off_high": -0.0770129226813101,
+  "sma50": 742.9281958007813,
+  "sma200": 733.6639950561523,
+  "rsi_14": 47.97329084944406,
+  "vol_now": 0.30515030259386833,
+  "vol_1y": 0.15805135895838385,
   "typical_day": 0.005466730739589254,
-  "up_days_1y": 0.5,
+  "up_days_1y": 0.503968253968254,
   "summary": [
    "Long-term trend is down (below the 200-day average), with some recent recovery.",
-   "A typical day moves it about 0.5%. Lately it is choppier than its usual year (28% vs 15% annualised volatility)."
+   "A typical day moves it about 0.5%. Lately it is choppier than its usual year (31% vs 16% annualised volatility)."
   ]
  },
  "stocks": {
   "AAPL": {
-   "as_of": "2026-12-16",
-   "close": 326.57,
+   "as_of": "2026-12-17",
+   "close": 328.7,
    "returns": {
-    "1 week": -0.0729553538222516,
-    "1 month": -0.07429557102378526,
-    "3 months": -0.030213245230928054,
-    "1 year": 0.19553365472542117
+    "1 week": -0.03728430642248315,
+    "1 month": -0.06595433836363307,
+    "3 months": -0.021361455104491278,
+    "1 year": 0.2011405147594354
    },
-   "ytd": 0.20542840342533486,
+   "ytd": 0.2132906330471378,
    "high_1y": 358.54,
    "low_1y": 245.84,
-   "off_high": -0.08916717927923401,
-   "sma50": 345.5687060546875,
-   "sma200": 309.53453033447266,
-   "rsi_14": 32.43410601733777,
-   "vol_now": 0.2018548798994616,
-   "vol_1y": 0.2520923919208354,
+   "off_high": -0.08322640605435239,
+   "sma50": 345.41441833496094,
+   "sma200": 309.86876502990725,
+   "rsi_14": 35.19059418279119,
+   "vol_now": 0.2043162879489785,
+   "vol_1y": 0.25215474285425893,
    "typical_day": 0.009608458621397642,
    "up_days_1y": 0.5079365079365079,
    "vs_market": {
-    "3 months": 0.05465600767249246,
-    "1 year": 0.1618483408190059
+    "3 months": 0.034566777443387764,
+    "1 year": 0.13046713737440352
    },
-   "beta": 0.5839358714185248,
+   "beta": 0.5666255316736408,
    "models": {
     "up": {
-     "model": "ensemble",
-     "p": 0.53574,
-     "for_session_after": "2026-12-16",
-     "accuracy_recent": 0.48333333333333334,
+     "model": "finbert",
+     "p": 0.64601,
+     "for_session_after": "2026-12-17",
+     "accuracy_recent": 0.5,
      "recent_sessions": 120,
-     "accuracy_live": 0.4642857142857143,
-     "live_sessions": 56,
-     "base_rate": 0.5415860735009671,
+     "accuracy_live": 0.49122807017543857,
+     "live_sessions": 57,
+     "base_rate": 0.5420475319926874,
      "last_calls": [
       {
-       "date": "2026-11-30",
-       "p": 0.43633,
-       "right": false
-      },
-      {
        "date": "2026-12-02",
-       "p": 0.51405,
+       "p": 0.52491,
        "right": false
       },
       {
        "date": "2026-12-03",
-       "p": 0.52814,
-       "right": false
-      },
-      {
-       "date": "2026-12-04",
-       "p": 0.52815,
+       "p": 0.48562,
        "right": true
       },
       {
+       "date": "2026-12-04",
+       "p": 0.48922,
+       "right": false
+      },
+      {
        "date": "2026-12-07",
-       "p": 0.56011,
+       "p": 0.56223,
        "right": true
       },
       {
        "date": "2026-12-08",
-       "p": 0.57279,
+       "p": 0.61637,
        "right": false
       },
       {
        "date": "2026-12-09",
-       "p": 0.63989,
+       "p": 0.62092,
        "right": false
       },
       {
        "date": "2026-12-10",
-       "p": 0.53426,
+       "p": 0.54813,
        "right": false
       },
       {
        "date": "2026-12-11",
-       "p": 0.58341,
+       "p": 0.66636,
        "right": false
       },
       {
        "date": "2026-12-14",
-       "p": 0.58706,
+       "p": 0.59843,
        "right": false
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.59008,
+       "right": true
       }
      ]
     },
     "beat": {
      "model": "beat_full",
-     "p": 0.59703,
-     "for_session_after": "2026-12-16",
-     "accuracy_recent": 0.575,
+     "p": 0.45091,
+     "for_session_after": "2026-12-17",
+     "accuracy_recent": 0.5666666666666667,
      "recent_sessions": 120,
-     "accuracy_live": 0.5892857142857143,
-     "live_sessions": 56,
-     "base_rate": 0.5333943275388838,
+     "accuracy_live": 0.5789473684210527,
+     "live_sessions": 57,
+     "base_rate": 0.5329067641681902,
      "last_calls": [
-      {
-       "date": "2026-11-30",
-       "p": 0.42026,
-       "right": true
-      },
       {
        "date": "2026-12-02",
        "p": 0.52978,
@@ -173,13 +168,18 @@
        "date": "2026-12-14",
        "p": 0.61092,
        "right": true
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.59703,
+       "right": false
       }
      ]
     }
    },
    "news": {
-    "count_7d": 615,
-    "mood_7d": -0.0027666666666666655,
+    "count_7d": 557,
+    "mood_7d": 1.2387791741472004e-05,
     "headlines": [
      {
       "title": "iPhone 18 shoppers have a Jan. 8 problem with Apple",
@@ -197,33 +197,33 @@
    },
    "summary": [
     "Long-term uptrend, but the last couple of months have been mixed (the price and its 50-day average disagree).",
-    "Neither overbought nor oversold (RSI 32, normal range 30 to 70).",
+    "Neither overbought nor oversold (RSI 35, normal range 30 to 70).",
     "A typical day moves it about 1.0%. Lately it is about as jumpy as its usual year (20% vs 25% annualised volatility).",
-    "Over the past year it beat the S&P 500 (SPY) by 16 percentage points.",
-    "It is close to its 1-year high of $358.54 (-8.9%).",
-    "News mood over the last week: mixed (615 headlines).",
-    "The models give 54% odds the next session closes above its open (a slight lean to rise). On this stock they were right 48.3% of the time over the last 120 sessions, which is no better than a coin flip."
+    "Over the past year it beat the S&P 500 (SPY) by 13 percentage points.",
+    "It is close to its 1-year high of $358.54 (-8.3%).",
+    "News mood over the last week: mixed (557 headlines).",
+    "The models give 65% odds the next session closes above its open (a slight lean to rise). On this stock they were right 50.0% of the time over the last 120 sessions, which is no better than a coin flip."
    ],
    "press": {
     "week": {
-     "count": 230,
-     "score": 0.010075652173913043,
-     "positive": 37,
-     "neutral": 158,
-     "negative": 35
+     "count": 208,
+     "score": 0.0189375,
+     "positive": 35,
+     "neutral": 141,
+     "negative": 32
     },
     "previous_week": {
-     "count": 279,
-     "score": -0.011734050179211471,
+     "count": 280,
+     "score": -0.0018503571428571432,
      "positive": 25,
-     "neutral": 230,
-     "negative": 24
+     "neutral": 235,
+     "negative": 20
     },
     "trend": "steady",
     "major_mood": {
-     "count": 24,
-     "score": -0.05709999999999999,
-     "positive": 4,
+     "count": 25,
+     "score": -0.024331999999999993,
+     "positive": 5,
      "neutral": 13,
      "negative": 7
     },
@@ -290,16 +290,23 @@
      },
      {
       "date": "2026-12-16",
-      "count": 76,
-      "score": 0.03770263157894737
+      "count": 78,
+      "score": 0.046334615384615384
      },
      {
       "date": "2026-12-17",
-      "count": 1,
-      "score": 0.9083
+      "count": 3,
+      "score": 0.5901333333333333
      }
     ],
     "read": [
+     {
+      "title": "Apple and Micron deepen ties with $8.5 billion memory deal",
+      "outlet": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzZyVUw5d2ZoSE92QkJsZm0tci1ZcXRXSkpieThQZXhrdFZaNW5nRDdmUmlySUk4RTdwZlIxeGswNG1SVE5oUy1NR1M5bkg2VmdGUW5UMEdyVVB2NjlnRjZHVHFNRk1zb0hacVd4UVZzaGM1dVFGSE44VEpwLUgyNHJTTGdpd0dfcjVSYjJyajN5MDdCdFFXUDhvT2lvQnFjb1dNZmZtYld0Zw?oc=5",
+      "published": "2026-12-16T22:00:46+00:00",
+      "mood": "positive"
+     },
      {
       "title": "Micron Stock Jumps On $8.5 Billion Apple Supply Deal",
       "outlet": "Investor's Business Daily",
@@ -327,16 +334,9 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTE9MR1dLNUFDN2xOWlVQMTRMdld6a25TcTZjaDRldkhJWGxCaDBGcWpaeEloc0tsbnVURDA1VXVNVnhMb2xfQ3VLQVIzMmVQamxYbkttTk5yWmRRTk5KMjdHWXNvMVpSWTBtTnotOVF3UVR6elhnLUl6TmlOTmRON1FsaTlJSG9nQjk0SEExQmZrUEt2OWFlcjdncHh0dHdVdFpRblpyV2ZvaGVyZWl6TkJ0N3NWdw?oc=5",
       "published": "2026-12-16T16:33:51+00:00",
       "mood": "positive"
-     },
-     {
-      "title": "Apple and Micron Enter $8.5 Billion Partnership for Memory Product",
-      "outlet": "Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHV6Z2o2Qlk1SHZtSnpTbTAwQlhROXJxNU01ejdGYmVGSmFLbGlpZDhRbVJEVWFDWkpheUdGa0daRTJuMmFmR2I3cUN6NkRDbkt2UDRZeFRpNno5NDhpWlJta0FaNXI5Sm8yc1hqclBwRFBQNUtIa2JoTlNJNUVLMmtpSFlFVEVIdWYzMWp5Y29ZbEhaa3RYalVfUXpFd0V0RzMxNjZ2MGYzamNw?oc=5",
-      "published": "2026-12-16T15:17:10+00:00",
-      "mood": "positive"
      }
     ],
-    "major_count": 24,
+    "major_count": 25,
     "earnings": {
      "next": "2027-01-28",
      "next_time": "after the close",
@@ -346,7 +346,7 @@
       "surprise": 5.8,
       "move": -0.018976131496446058
      },
-     "typical_move": 0.02530090241647137,
+     "typical_move": 0.025300921060289264,
      "reports": 8,
      "beat_count": 8,
      "beat_of": 8
@@ -363,108 +363,103 @@
    }
   },
   "MSFT": {
-   "as_of": "2026-12-16",
-   "close": 422.29,
+   "as_of": "2026-12-17",
+   "close": 439.51,
    "returns": {
-    "1 week": -0.07774794156812714,
-    "1 month": -0.18317768318677363,
-    "3 months": -0.14996328051932495,
-    "1 year": -0.10326008557057131
+    "1 week": -0.004732781496838867,
+    "1 month": -0.1301377967273134,
+    "3 months": -0.10818777673175417,
+    "1 year": -0.06976901607864083
    },
-   "ytd": -0.1195772550399905,
+   "ytd": -0.0836757280892435,
    "high_1y": 554.73,
    "low_1y": 351.49,
-   "off_high": -0.23874455778458237,
-   "sma50": 504.42001953125,
-   "sma200": 447.54813110351563,
-   "rsi_14": 27.825186272607212,
-   "vol_now": 0.3311139032282979,
-   "vol_1y": 0.34817080065200573,
-   "typical_day": 0.01298063748788747,
+   "off_high": -0.20770233708562424,
+   "sma50": 502.63544799804686,
+   "sma200": 447.73174865722655,
+   "rsi_14": 37.317924069119584,
+   "vol_now": 0.3729291090636916,
+   "vol_1y": 0.35055744099813707,
+   "typical_day": 0.013480617073504286,
    "up_days_1y": 0.48412698412698413,
    "vs_market": {
-    "3 months": -0.06509402761590444,
-    "1 year": -0.13694539947698658
+    "3 months": -0.05225954418387513,
+    "1 year": -0.1404423934636727
    },
-   "beta": 0.9460486590240668,
+   "beta": 0.9598894875206478,
    "models": {
     "up": {
-     "model": "ensemble",
-     "p": 0.39083,
-     "for_session_after": "2026-12-16",
-     "accuracy_recent": 0.5166666666666667,
+     "model": "finbert",
+     "p": 0.32115,
+     "for_session_after": "2026-12-17",
+     "accuracy_recent": 0.5,
      "recent_sessions": 120,
-     "accuracy_live": 0.44642857142857145,
-     "live_sessions": 56,
-     "base_rate": 0.5145067698259188,
+     "accuracy_live": 0.49122807017543857,
+     "live_sessions": 57,
+     "base_rate": 0.5146252285191956,
      "last_calls": [
       {
-       "date": "2026-11-30",
-       "p": 0.50928,
-       "right": false
-      },
-      {
        "date": "2026-12-02",
-       "p": 0.49691,
+       "p": 0.47593,
        "right": true
       },
       {
        "date": "2026-12-03",
-       "p": 0.51246,
-       "right": false
+       "p": 0.4601,
+       "right": true
       },
       {
        "date": "2026-12-04",
-       "p": 0.4723,
+       "p": 0.39823,
        "right": false
       },
       {
        "date": "2026-12-07",
-       "p": 0.45485,
+       "p": 0.36934,
        "right": false
       },
       {
        "date": "2026-12-08",
-       "p": 0.40753,
+       "p": 0.30022,
        "right": true
       },
       {
        "date": "2026-12-09",
-       "p": 0.60484,
+       "p": 0.53933,
        "right": false
       },
       {
        "date": "2026-12-10",
-       "p": 0.48769,
+       "p": 0.45851,
        "right": false
       },
       {
        "date": "2026-12-11",
-       "p": 0.44371,
+       "p": 0.41174,
        "right": true
       },
       {
        "date": "2026-12-14",
-       "p": 0.49408,
+       "p": 0.42026,
        "right": true
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.35934,
+       "right": false
       }
      ]
     },
     "beat": {
      "model": "beat_full",
-     "p": 0.35524,
-     "for_session_after": "2026-12-16",
+     "p": 0.23253,
+     "for_session_after": "2026-12-17",
      "accuracy_recent": 0.49166666666666664,
      "recent_sessions": 120,
-     "accuracy_live": 0.5357142857142857,
-     "live_sessions": 56,
-     "base_rate": 0.484903934126258,
+     "accuracy_live": 0.543859649122807,
+     "live_sessions": 57,
+     "base_rate": 0.4844606946983547,
      "last_calls": [
-      {
-       "date": "2026-11-30",
-       "p": 0.41414,
-       "right": true
-      },
       {
        "date": "2026-12-02",
        "p": 0.44716,
@@ -509,58 +504,63 @@
        "date": "2026-12-14",
        "p": 0.41103,
        "right": true
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.35524,
+       "right": true
       }
      ]
     }
    },
    "news": {
-    "count_7d": 647,
-    "mood_7d": -0.12397063369397218,
+    "count_7d": 662,
+    "mood_7d": -0.10825649546827792,
     "headlines": [
      {
-      "title": "Microsoft Issued An Emergency Fix After NASA Cyberattack. Its Shares Still Extend Losses.",
-      "published": "2026-12-15"
+      "title": "Market Chatter: Microsoft Omits Copilot Paid Seat Count Amid Slowing Growth",
+      "published": "2026-12-17"
      },
      {
       "title": "Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next.",
       "published": "2026-12-16"
      },
      {
-      "title": "Microsoft Stock Suffers Second Deep Correction of the Year as AI Competition Adds New Variables - NAI500",
+      "title": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks - The Globe and Mail",
       "published": "2026-12-16"
      }
     ]
    },
    "summary": [
     "Long-term trend is down (below the 200-day average), with some recent recovery.",
-    "Beaten down: RSI 28 (below 30 often means it sold off fast and may bounce).",
-    "A typical day moves it about 1.3%. Lately it is about as jumpy as its usual year (33% vs 35% annualised volatility).",
+    "Neither overbought nor oversold (RSI 37, normal range 30 to 70).",
+    "A typical day moves it about 1.3%. Lately it is about as jumpy as its usual year (37% vs 35% annualised volatility).",
     "Over the past year it lagged the S&P 500 (SPY) by 14 percentage points.",
-    "It sits 24% below its 1-year high of $554.73.",
-    "News mood over the last week: negative (647 headlines).",
-    "The models give 39% odds the next session closes above its open (a slight lean to fall). On this stock they were right 51.7% of the time over the last 120 sessions, which is no better than a coin flip."
+    "It sits 21% below its 1-year high of $554.73.",
+    "News mood over the last week: negative (662 headlines).",
+    "The models give 32% odds the next session closes above its open (a slight lean to fall). On this stock they were right 50.0% of the time over the last 120 sessions, which is no better than a coin flip."
    ],
    "press": {
     "week": {
-     "count": 158,
-     "score": -0.06645189873417721,
-     "positive": 38,
-     "neutral": 66,
-     "negative": 54
+     "count": 160,
+     "score": -0.015324999999999997,
+     "positive": 43,
+     "neutral": 70,
+     "negative": 47
     },
     "previous_week": {
-     "count": 163,
-     "score": -0.1344073619631902,
-     "positive": 25,
-     "neutral": 82,
-     "negative": 56
+     "count": 150,
+     "score": -0.17851066666666668,
+     "positive": 20,
+     "neutral": 73,
+     "negative": 57
     },
     "trend": "improving",
     "major_mood": {
-     "count": 19,
-     "score": -0.2839631578947368,
-     "positive": 1,
-     "neutral": 10,
+     "count": 21,
+     "score": -0.23526190476190476,
+     "positive": 2,
+     "neutral": 11,
      "negative": 8
     },
     "daily": [
@@ -631,11 +631,25 @@
      },
      {
       "date": "2026-12-17",
-      "count": 0,
-      "score": null
+      "count": 18,
+      "score": 0.21515555555555554
      }
     ],
     "read": [
+     {
+      "title": "Microsoft Stock Is Morgan Stanley\u2019s Top Software Pick for 2027 and It\u2019s a Bold Choice",
+      "outlet": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX29mTTZKREtHbGt1ekFaRnhBeDFNbU1aZWc4SjNpVi1mWWRqNUJSSUU1UkZuemFFdThaSjNHRl9CejYwd3NOcVREWWhRQmk3d1YzbnFLSVVlVi1YbUVNczAtSVJHbVBFVTY1OXVKWjFscW9rSHN3Qkl2bFZPLUR6dE9XOEVfWVA5R0hqWko2TlpXeC1Q?oc=5",
+      "published": "2026-12-17T15:13:00+00:00",
+      "mood": "positive"
+     },
+     {
+      "title": "Broadcom, Cisco, and Microsoft Are Among This AI Analyst\u2019s Top Stock Picks",
+      "outlet": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlVzOWFETnRleDVMWm1hVEQ4MVV6YWFveG5xczdhYkZGT3k0UWlYR2gyUkJUOWRpclE4WElTSmMwcnVVdGJrR0RJUjBxUlpRVDVXZVlEUS05cjc5eThheXBqcVA5TmlLMGdCYjgxRGN4NE5MdGpuM21BdlZzVXd4UWFEWnlPNHlGbUY4cDZqbw?oc=5",
+      "published": "2026-12-17T10:45:00+00:00",
+      "mood": "neutral"
+     },
      {
       "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
       "outlet": "Reuters",
@@ -656,23 +670,9 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTdBSjZLS3Y0c0Q2UzJYUEcyLXNwcW5Vbk96aFRGRDJPNFdLaWZBcThxY0c5UFkzcVY2S3IxZTRBN09jWW1LdkZlQXY0M0pxVU5fMGNyRVVYSGlUNnh0dWF6ZmRKY3kwY2tkTF9VUGc2MzdkT180eVlGSUZPWHpleGtGZ1hFbE0tTXNWNEtkNV91LWVTemNUUC05emwxZVhSSXpVQ2R4ZmM3V0x2Si1wQg?oc=5",
       "published": "2026-12-16T19:33:49+00:00",
       "mood": "positive"
-     },
-     {
-      "title": "JPMorgan adds Microsoft to favorite stocks list, saying it is cheap",
-      "outlet": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM3BxQjNRaEowOGJ6bk4xV2p1N3JqeEh5TWF5dkVGaG5aeW1qTTl5WWJ1SzF5eU43ZnpyRExSeVBOVXhfZ2M4UnFBMzVUb1UyMFBfNUdab1BYcW45d1lDWkR0S0xIVlkwTjdGSE1IYWJBbkY1TkhuU25mMFBXeVJZeDJSTm5lUDI5ckphMGV3ZXAxM0VoSlBiMVdqYUNnQ2RhZHlZ?oc=5",
-      "published": "2026-12-15T17:15:13+00:00",
-      "mood": "neutral"
-     },
-     {
-      "title": "Microsoft Stock Called Oversold After Service Outages",
-      "outlet": "Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPODdRWi1nd3VHMV9WM1JsckFuWVRjNkFnMjQ1N2ZVVE5nUXFpb2RqM05hWDU4TjdzT3VZaF9Hb3RLeFp3ekJITlR5MTBnQ1VSWDFHZ3lfUk5aQ25vVHdnYkJfM1gxNjl2RGFPMTQzS01iZmUtak43cENFTnQ1amlvcWo2THJObGd5NlBDdl90NkJPcmI3ZWdtcXVpSWQ?oc=5",
-      "published": "2026-12-15T15:47:00+00:00",
-      "mood": "negative"
      }
     ],
-    "major_count": 19,
+    "major_count": 21,
     "earnings": {
      "next": "2027-01-27",
      "next_time": "after the close",
@@ -682,7 +682,7 @@
       "surprise": 3.59,
       "move": -0.0016384335253418758
      },
-     "typical_move": 0.06282858846693305,
+     "typical_move": 0.06282857983492435,
      "reports": 8,
      "beat_count": 8,
      "beat_of": 8
@@ -699,108 +699,103 @@
    }
   },
   "NVDA": {
-   "as_of": "2026-12-16",
-   "close": 123.28,
+   "as_of": "2026-12-17",
+   "close": 137.97,
    "returns": {
-    "1 week": -0.0718265925225734,
-    "1 month": -0.20919022651873032,
-    "3 months": -0.4370519006491762,
-    "1 year": -0.297941071658381
+    "1 week": 0.09874971375340391,
+    "1 month": -0.11108635899303276,
+    "3 months": -0.3782763392599908,
+    "1 year": -0.22060616174392478
    },
-   "ytd": -0.3363754912738721,
+   "ytd": -0.25729828305504476,
    "high_1y": 238.86,
    "low_1y": 119.22,
-   "off_high": -0.4838779865405326,
-   "sma50": 177.68009231567382,
-   "sma200": 198.8376723098755,
-   "rsi_14": 33.01780981868431,
-   "vol_now": 1.375953820043784,
-   "vol_1y": 0.5361879923224389,
-   "typical_day": 0.021976080860395597,
+   "off_high": -0.42237706414551746,
+   "sma50": 175.6976710510254,
+   "sma200": 198.6159157180786,
+   "rsi_14": 44.022360581709954,
+   "vol_now": 1.4451226742383063,
+   "vol_1y": 0.5493908234077147,
+   "typical_day": 0.022853927358222448,
    "up_days_1y": 0.48412698412698413,
    "vs_market": {
-    "3 months": -0.3521826477457557,
-    "1 year": -0.3316263855647963
+    "3 months": -0.3223481067121118,
+    "1 year": -0.29127953912895665
    },
-   "beta": 2.457019052165624,
+   "beta": 2.510797467652643,
    "models": {
     "up": {
-     "model": "ensemble",
-     "p": 0.46874,
-     "for_session_after": "2026-12-16",
-     "accuracy_recent": 0.575,
+     "model": "finbert",
+     "p": 0.51521,
+     "for_session_after": "2026-12-17",
+     "accuracy_recent": 0.5333333333333333,
      "recent_sessions": 120,
-     "accuracy_live": 0.5714285714285714,
-     "live_sessions": 56,
-     "base_rate": 0.5193423597678917,
+     "accuracy_live": 0.5614035087719298,
+     "live_sessions": 57,
+     "base_rate": 0.5191956124314442,
      "last_calls": [
       {
-       "date": "2026-11-30",
-       "p": 0.49771,
-       "right": true
-      },
-      {
        "date": "2026-12-02",
-       "p": 0.40365,
+       "p": 0.2995,
        "right": false
       },
       {
        "date": "2026-12-03",
-       "p": 0.46303,
+       "p": 0.38176,
        "right": true
       },
       {
        "date": "2026-12-04",
-       "p": 0.42178,
+       "p": 0.23066,
        "right": false
       },
       {
        "date": "2026-12-07",
-       "p": 0.48276,
+       "p": 0.40472,
        "right": true
       },
       {
        "date": "2026-12-08",
-       "p": 0.47008,
+       "p": 0.42108,
        "right": false
       },
       {
        "date": "2026-12-09",
-       "p": 0.55747,
-       "right": false
+       "p": 0.49669,
+       "right": true
       },
       {
        "date": "2026-12-10",
-       "p": 0.46066,
+       "p": 0.4031,
        "right": false
       },
       {
        "date": "2026-12-11",
-       "p": 0.47338,
+       "p": 0.48945,
        "right": true
       },
       {
        "date": "2026-12-14",
-       "p": 0.57142,
+       "p": 0.59038,
        "right": false
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.52808,
+       "right": true
       }
      ]
     },
     "beat": {
      "model": "beat_full",
-     "p": 0.49038,
-     "for_session_after": "2026-12-16",
-     "accuracy_recent": 0.575,
+     "p": 0.44199,
+     "for_session_after": "2026-12-17",
+     "accuracy_recent": 0.5666666666666667,
      "recent_sessions": 120,
-     "accuracy_live": 0.5357142857142857,
-     "live_sessions": 56,
-     "base_rate": 0.5132662397072278,
+     "accuracy_live": 0.5263157894736842,
+     "live_sessions": 57,
+     "base_rate": 0.5137111517367459,
      "last_calls": [
-      {
-       "date": "2026-11-30",
-       "p": 0.36754,
-       "right": true
-      },
       {
        "date": "2026-12-02",
        "p": 0.2669,
@@ -845,59 +840,64 @@
        "date": "2026-12-14",
        "p": 0.55649,
        "right": false
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.49038,
+       "right": false
       }
      ]
     }
    },
    "news": {
-    "count_7d": 677,
-    "mood_7d": -0.1929293943870015,
+    "count_7d": 676,
+    "mood_7d": -0.170171449704142,
     "headlines": [
      {
-      "title": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
+      "title": "NVIDIA Executive Sees Robotics Training Budgets Rising as Much as 10-Fold in a Year",
       "published": "2026-12-17"
      },
      {
-      "title": "Nvidia Is Down Nearly 50% From Its High. History Says a $10,000 Investment Made Now Could Be Worth This Much by 2027.",
+      "title": "Nvidia\u2019s stock books its biggest gain since the day of Jensen Huang\u2019s return as CEO - MarketWatch",
       "published": "2026-12-17"
      },
      {
-      "title": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027. - The Globe and Mail",
+      "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says - Reuters",
       "published": "2026-12-17"
      }
     ]
    },
    "summary": [
     "Downtrend: the price is below its 50-day and 200-day averages, and the shorter one is below the longer one.",
-    "Neither overbought nor oversold (RSI 33, normal range 30 to 70).",
-    "A typical day moves it about 2.2%. Lately it is choppier than its usual year (138% vs 54% annualised volatility).",
-    "Over the past year it lagged the S&P 500 (SPY) by 33 percentage points.",
-    "It sits 48% below its 1-year high of $238.86.",
-    "News mood over the last week: negative (677 headlines).",
-    "The models give 47% odds the next session closes above its open (a slight lean to fall). On this stock they were right 57.5% of the time over the last 120 sessions, a meaningful edge, if it lasts."
+    "Neither overbought nor oversold (RSI 44, normal range 30 to 70).",
+    "A typical day moves it about 2.3%. Lately it is choppier than its usual year (145% vs 55% annualised volatility).",
+    "Over the past year it lagged the S&P 500 (SPY) by 29 percentage points.",
+    "It sits 42% below its 1-year high of $238.86.",
+    "News mood over the last week: negative (676 headlines).",
+    "The models give 52% odds the next session closes above its open (a slight lean to rise). On this stock they were right 53.3% of the time over the last 120 sessions, a small but real edge."
    ],
    "press": {
     "week": {
      "count": 409,
-     "score": -0.24245550122249387,
-     "positive": 60,
-     "neutral": 171,
-     "negative": 178
+     "score": -0.2009085574572127,
+     "positive": 66,
+     "neutral": 179,
+     "negative": 164
     },
     "previous_week": {
-     "count": 454,
-     "score": -0.3221447136563877,
-     "positive": 42,
-     "neutral": 192,
-     "negative": 220
+     "count": 425,
+     "score": -0.3394357647058823,
+     "positive": 38,
+     "neutral": 170,
+     "negative": 217
     },
     "trend": "improving",
     "major_mood": {
-     "count": 147,
-     "score": -0.20347074829931971,
-     "positive": 21,
-     "neutral": 69,
-     "negative": 57
+     "count": 151,
+     "score": -0.14160927152317881,
+     "positive": 24,
+     "neutral": 74,
+     "negative": 53
     },
     "daily": [
      {
@@ -962,53 +962,53 @@
      },
      {
       "date": "2026-12-16",
-      "count": 95,
-      "score": -0.1435294736842105
+      "count": 97,
+      "score": -0.14127113402061856
      },
      {
       "date": "2026-12-17",
-      "count": 7,
-      "score": -0.2572
+      "count": 70,
+      "score": -0.0292
      }
     ],
     "read": [
      {
-      "title": "Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate",
-      "outlet": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONUJ4QXBDRXlxUWllXzBYX21FempTWmM5SkFPYXB2amFHTGhzVXhJdHN5eFVmRGlEV3RVVTl1UVowNUFZYjFlY21rOHBwOG10X0JjZVBoTTJaNWc5a2p2SUx5dEphSnc2NXFxX2tpUGhaV3p6S1ZuWjc5U0NHUVFhaUVyMF90djdDbVJTdGZNaDlNT2JVVW52VWVBZFNXZ1hjUU41TlotV2JjcVpMV05CdU9ZaXRuazdhR1F2eFRtdWJXOWtrMGpPRUJB?oc=5",
-      "published": "2026-12-17T05:20:37+00:00",
-      "mood": "neutral"
+      "title": "Lutnick Says Nvidia Risks Penalties, Huang Affair Merits Probe",
+      "outlet": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNUxBUW05M2hmbHlrSldDdUxYZHg5OXg4N1RoUVdPci1MQjRmWGZIaTV5V1dDMmNTdmRCSnpVYmstWnZLQW8yWkJfbWhGTFZoSDZGWl94V3VjZ0IxdGdlVjBZN3ozLUJUS0FYNW14cDdYbEVwTGNkWFhHRU91dThsNklxdnF5bzJGSnpoOElSeVhjSEJZZ3BXYmlzWHViSVJFWkpEODVRUGVWSHNfRko1Uzdn?oc=5",
+      "published": "2026-12-17T23:54:56+00:00",
+      "mood": "negative"
      },
      {
-      "title": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
-      "outlet": "CNN",
-      "link": "https://www.cnn.com/business/video/commerce-secretary-howard-lutnick-nvidia-scandal?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
-      "published": "2026-12-17T01:12:35+00:00",
-      "mood": "neutral"
-     },
-     {
-      "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
+      "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
       "outlet": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
-      "published": "2026-12-16T22:58:44+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR?oc=5",
+      "published": "2026-12-17T23:36:09+00:00",
       "mood": "positive"
      },
      {
-      "title": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
-      "outlet": "Barron's",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVlvcUNoaTI4dU5hSVVQaG5YZTgzMm9Gd0RESW9fRGF4ZTVoY0FwNDlEbEhpMlFZSDVyQjhYRlNUdEhMa3BUTElLMkJtckI5WDM1M2JnZ1o2RHE2S0Q2R1g1VTdnNGp3b3B0NFhvMnNURGJkY1RqWDlrQ3BaZExUOHZPVTM?oc=5",
-      "published": "2026-12-16T22:51:27+00:00",
+      "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+      "outlet": "The Wall Street Journal",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5",
+      "published": "2026-12-17T23:21:00+00:00",
       "mood": "neutral"
      },
      {
-      "title": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting",
-      "outlet": "MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3NiMzdleV9vSEYzWjBOd19RNkxzZy1NQ0ViMEFNaGZXMnJaUDlEc0hxVk11Yk1veVRySTFCMU9mRk1QdXBOSUFMTnROQkxMczE2eFZWcHZ0dlZSa1hiOWlCdENCdFNmVXVONlEyeUFwWGVTZ2o4STdFWGdvUGkyYVRxY1NSWFB2WHY5djFrLWZTSVNUT2xPSTU5QU5SN1drQXdsRTFnSEg?oc=5",
-      "published": "2026-12-16T22:46:00+00:00",
-      "mood": "positive"
+      "title": "Watch Live: Lutnick Testifies Before Senators on Nvidia Chips and China",
+      "outlet": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXBDS1NQXy1GRGQzM3FaNzdxZkhJQ1Fqa3lSUXR1dzc0SThYa252OTdoTWFWd3VNbnYxMEQ3Wl9BVldWRmFxR3M1NlZsVi0tSTF0c0hoNHpHdVY5ZWlObkFJVFB2Wk1HdGFQOXR3aDk2RDFSalh4bTA5TVZPTDY3YjJENGdiQkE4VkhlNmdHQ3BCQQ?oc=5",
+      "published": "2026-12-17T23:13:23+00:00",
+      "mood": "neutral"
+     },
+     {
+      "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+      "outlet": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTkxTVUZDSWY1UzhSMDk4VDBCSnZTdncxLTlXdWZ0anU3NXB2R2JsV2JEZ2lEbG5ZQTE1YjRDdUtQMTlqbUhOYlZtUkxHcXM4Q0NRdF9FdEMtT1oxMkdMVC1QM2NOM250NHJNcmdwZTJzRVdScXZLeW9FVUJWQlMzVGNudnJpZXJqT1pSQnJIc2NhMVNo?oc=5",
+      "published": "2026-12-17T23:09:06+00:00",
+      "mood": "negative"
      }
     ],
-    "major_count": 147,
+    "major_count": 151,
     "earnings": {
      "next": "2027-02-24",
      "next_time": "after the close",
@@ -1018,7 +1018,7 @@
       "surprise": 8.28,
       "move": -0.0289463131474349
      },
-     "typical_move": 0.04315972679093595,
+     "typical_move": 0.04315970843570592,
      "reports": 8,
      "beat_count": 8,
      "beat_of": 8
@@ -1035,108 +1035,103 @@
    }
   },
   "AMZN": {
-   "as_of": "2026-12-16",
-   "close": 250.29,
+   "as_of": "2026-12-17",
+   "close": 259.6,
    "returns": {
-    "1 week": -0.028188681230580714,
-    "1 month": -0.0289428000538009,
-    "3 months": -0.0035829815937176157,
-    "1 year": 0.12469668750425544
+    "1 week": 0.03885712408493225,
+    "1 month": 0.006630700523280186,
+    "3 months": 0.023215479223455127,
+    "1 year": 0.1664270711324496
    },
-   "ytd": 0.08435137918770508,
+   "ytd": 0.12468589318980206,
    "high_1y": 284.02,
    "low_1y": 198.79,
-   "off_high": -0.11875923185785142,
-   "sma50": 256.3959991455078,
-   "sma200": 249.26699981689453,
-   "rsi_14": 45.053093307232785,
-   "vol_now": 0.38080529951626285,
-   "vol_1y": 0.3476680781327012,
+   "off_high": -0.0859798037277607,
+   "sma50": 256.38959899902346,
+   "sma200": 249.48089981079102,
+   "rsi_14": 53.44547771311043,
+   "vol_now": 0.37944986173636575,
+   "vol_1y": 0.3495775912873237,
    "typical_day": 0.014137057041996082,
    "up_days_1y": 0.49603174603174605,
    "vs_market": {
-    "3 months": 0.0812862713097029,
-    "1 year": 0.09101137359784017
+    "3 months": 0.07914371177133417,
+    "1 year": 0.09575369374741771
    },
-   "beta": 1.2259108772421454,
+   "beta": 1.2214440353359666,
    "models": {
     "up": {
-     "model": "ensemble",
-     "p": 0.51233,
-     "for_session_after": "2026-12-16",
-     "accuracy_recent": 0.49166666666666664,
+     "model": "finbert",
+     "p": 0.51785,
+     "for_session_after": "2026-12-17",
+     "accuracy_recent": 0.575,
      "recent_sessions": 120,
-     "accuracy_live": 0.4642857142857143,
-     "live_sessions": 56,
-     "base_rate": 0.5067698259187621,
+     "accuracy_live": 0.5789473684210527,
+     "live_sessions": 57,
+     "base_rate": 0.506398537477148,
      "last_calls": [
       {
-       "date": "2026-11-30",
-       "p": 0.5149,
-       "right": true
-      },
-      {
        "date": "2026-12-02",
-       "p": 0.51239,
+       "p": 0.52825,
        "right": true
       },
       {
        "date": "2026-12-03",
-       "p": 0.57258,
+       "p": 0.60163,
        "right": false
       },
       {
        "date": "2026-12-04",
-       "p": 0.5252,
+       "p": 0.52293,
        "right": false
       },
       {
        "date": "2026-12-07",
-       "p": 0.52781,
-       "right": true
+       "p": 0.48047,
+       "right": false
       },
       {
        "date": "2026-12-08",
-       "p": 0.50415,
-       "right": false
+       "p": 0.46627,
+       "right": true
       },
       {
        "date": "2026-12-09",
-       "p": 0.56012,
-       "right": false
+       "p": 0.49549,
+       "right": true
       },
       {
        "date": "2026-12-10",
-       "p": 0.52646,
+       "p": 0.55316,
        "right": true
       },
       {
        "date": "2026-12-11",
-       "p": 0.5051,
+       "p": 0.53655,
        "right": true
       },
       {
        "date": "2026-12-14",
-       "p": 0.58781,
+       "p": 0.61284,
        "right": false
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.551,
+       "right": true
       }
      ]
     },
     "beat": {
      "model": "beat_full",
-     "p": 0.4786,
-     "for_session_after": "2026-12-16",
-     "accuracy_recent": 0.5833333333333334,
+     "p": 0.44004,
+     "for_session_after": "2026-12-17",
+     "accuracy_recent": 0.5916666666666667,
      "recent_sessions": 120,
-     "accuracy_live": 0.5357142857142857,
-     "live_sessions": 56,
-     "base_rate": 0.4794144556267155,
+     "accuracy_live": 0.543859649122807,
+     "live_sessions": 57,
+     "base_rate": 0.4789762340036563,
      "last_calls": [
-      {
-       "date": "2026-11-30",
-       "p": 0.49032,
-       "right": false
-      },
       {
        "date": "2026-12-02",
        "p": 0.48365,
@@ -1181,59 +1176,64 @@
        "date": "2026-12-14",
        "p": 0.5763,
        "right": false
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.4786,
+       "right": true
       }
      ]
     }
    },
    "news": {
-    "count_7d": 629,
-    "mood_7d": -0.026457551669316376,
+    "count_7d": 605,
+    "mood_7d": -0.01241619834710744,
     "headlines": [
      {
-      "title": "Amazon Stocks Fall 1.31% as AWS Locks In AI Laser Supply With STMicroelectronics Warrants",
-      "published": "2026-12-16"
+      "title": "Amazon doubles down on threat to move delivery operations out of NYC if Mamdani-backed bill passes - Yahoo Finance",
+      "published": "2026-12-17"
      },
      {
-      "title": "Bernstein Flags Sharp AWS Usage Decline; Expects Amazon (AMZN) Weakest Quarter Yet - GuruFocus",
-      "published": "2026-12-16"
+      "title": "Amazon Stock Rises as CEO Eyes $1 Trillion in AWS Revenue - Stocks Down Under",
+      "published": "2026-12-17"
      },
      {
-      "title": "Amazon Web Services seeing weak web metrics, Bernstein says (AMZN) - Seeking Alpha",
-      "published": "2026-12-16"
+      "title": "Amazon faces new NYC delivery curbs as lawmakers pass Mamdani-backed bill",
+      "published": "2026-12-17"
      }
     ]
    },
    "summary": [
-    "Long-term uptrend, but the last couple of months have been mixed (the price and its 50-day average disagree).",
-    "Neither overbought nor oversold (RSI 45, normal range 30 to 70).",
+    "Uptrend: the price is above its 50-day and 200-day averages, and the shorter one is above the longer one.",
+    "Neither overbought nor oversold (RSI 53, normal range 30 to 70).",
     "A typical day moves it about 1.4%. Lately it is about as jumpy as its usual year (38% vs 35% annualised volatility).",
-    "Over the past year it beat the S&P 500 (SPY) by 9 percentage points.",
-    "It sits 12% below its 1-year high of $284.02.",
-    "News mood over the last week: mixed (629 headlines).",
-    "The models give 51% odds the next session closes above its open (a slight lean to rise). On this stock they were right 49.2% of the time over the last 120 sessions, which is no better than a coin flip."
+    "Over the past year it beat the S&P 500 (SPY) by 10 percentage points.",
+    "It is close to its 1-year high of $284.02 (-8.6%).",
+    "News mood over the last week: mixed (605 headlines).",
+    "The models give 52% odds the next session closes above its open (a slight lean to rise). On this stock they were right 57.5% of the time over the last 120 sessions, a meaningful edge, if it lasts."
    ],
    "press": {
     "week": {
-     "count": 162,
-     "score": 0.05490123456790123,
-     "positive": 40,
-     "neutral": 91,
-     "negative": 31
+     "count": 170,
+     "score": 0.06928764705882354,
+     "positive": 49,
+     "neutral": 88,
+     "negative": 33
     },
     "previous_week": {
-     "count": 152,
-     "score": 0.0814578947368421,
+     "count": 159,
+     "score": 0.061000628930817605,
      "positive": 38,
-     "neutral": 92,
-     "negative": 22
+     "neutral": 95,
+     "negative": 26
     },
     "trend": "steady",
     "major_mood": {
-     "count": 24,
-     "score": 0.030095833333333332,
-     "positive": 4,
-     "neutral": 17,
-     "negative": 3
+     "count": 32,
+     "score": -0.003893749999999999,
+     "positive": 7,
+     "neutral": 19,
+     "negative": 6
     },
     "daily": [
      {
@@ -1303,48 +1303,48 @@
      },
      {
       "date": "2026-12-17",
-      "count": 2,
-      "score": -0.8573
+      "count": 42,
+      "score": -0.03415238095238095
      }
     ],
     "read": [
      {
-      "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+      "title": "New York City approves safety bill regulating Amazon package deliveries",
       "outlet": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5",
-      "published": "2026-12-17T01:36:33+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTjA1ZE8xVjNOR252czJueE91Sk42WWdsVzlHNWQteGdQaXdHNXAyaC1jWmpfd2ZpOUNfRzNyRFducmY1MTlwTjlHVDZ3SXRkd1VrUng4LXIyb2VxeGs0bU9hai1DeGNZNk5hMGJzNXFvMnBvXzQxNURwb01rMVVEdmxHeFplYmhxNXh1UkRWN3lNNDhyYnZPR0l2ZmFSdlRxdHJhNTdFQ29zcHNFLXJHTW9CR296czlVV0pZUGt5UUZhQQ?oc=5",
+      "published": "2026-12-17T22:23:25+00:00",
       "mood": "neutral"
      },
      {
-      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-      "outlet": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4WEl5MWhzWWFwckRDMERfSDFGelgtNWJXbzNBQ3diSDlhSGtRRkcyRmtWZXdFbWhKRi1kaS1OR0xUNzBkeW4yUUZjTmxYWjgtSzRGakxaRG9PaUxhZmRCZkxudFFZNjV3WWlESmN0OHhRWmdVN2fSAXtBVV95cUxPSjJWOGpPdXQyc2NwY2RuSVVqbnlZYkNqVTZSS2hWeGpsVE82NENmVnJRc05CTU5sb1V5X3hCZlZoMzB0LVVCckRiU2w4VExFYlNBclZVTVBRNTA3LXlnV0FrYmZnQWowZkljWGRsWG90RmswYkJ3aTZJejg?oc=5",
-      "published": "2026-12-17T01:22:00+00:00",
-      "mood": "neutral"
-     },
-     {
-      "title": "NYC safety bill could disrupt Amazon's low-cost delivery model",
-      "outlet": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTjVtMVFQSlM4UjVFRVJoWjRjLXhFSVFpd0VqeUdSb2RJY0ZVOGxmSUJvV3N6V1ppc1hlbjlHZFY2X0NudlpoWHlHQUd6R3ByQTVjQ0phRnpXYU9OM2hZMC1sM3RpMnpVZXJGdW1meThwSEEzZTBVN29sUUJfYWxXYVNuVmUzOVl5Nm1HRVYzZUxXNGVYLWdRYWJvUmpMOHc3UFhRWFZTTVprVXg0bkFXWjJNYXI?oc=5",
-      "published": "2026-12-17T00:53:28+00:00",
-      "mood": "negative"
-     },
-     {
-      "title": "Opinion | New York City Wants to Crack Down on Amazon. This Could Be Seismic.",
-      "outlet": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa004QWEzSmNMc09nMTByOGR4QzVpc2xrVVVfMnhwMVh2VW51dVBPM0x0bzdNVGVzT0Jac1VCdmkzS3d1dU50NVFYelY2aU9QektNV3ROOG40ak1zT2h2NVVOM2VUYndmbGw3Q0ZVOUNWdW1QLVFjXy1kYk5MdUtzTzBRTQ?oc=5",
-      "published": "2026-12-16T16:00:06+00:00",
-      "mood": "negative"
-     },
-     {
-      "title": "What Mamdani\u2019s Amazon Bill Means for America\u2019s Largest Company\u2014and Its Customers",
+      "title": "NYC Council Passes Law That Changes How Amazon Delivers Packages",
       "outlet": "The Wall Street Journal",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZHhXSGQtNl9vNU84S2Q4OG9VTmI0VWlONGdqeTdObXVVbVFHU295ZkNOX1NjbFVSUXlnaWhYX2dSYVdqTlcxWXNJTzdyT0o3a3VGRHlEZ1JNQ2lFY1ZpUHlvSEpfQThMNEVRQmVHNGpLM3ZkM01CcGNnM1pfT0tRb19PZGRJYkk?oc=5",
-      "published": "2026-12-16T09:04:30+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYjVHMnJBck5PXzZfTDZQZUdDUGVIRGI4SnhiczgwWkt2eklsVlB3Zi1ycFZWd1BqYUJZOGQ2aUJMaVdfNDJOaFMtZzFhRGo4N1QwM2JGT3F1clJ5MDMzendHRzBEMXBVU20xZGllUGpxWmo2Y2lmUUg1ZEpEdmNGM3UzZTlRWDZ4UEhDNzZHc25JQkZWblZRVkNCMzBYRThvSUFxbkVSMDhUU3F3UHc?oc=5",
+      "published": "2026-12-17T22:19:00+00:00",
+      "mood": "neutral"
+     },
+     {
+      "title": "NYC Approves Bill Aimed at Regulating Amazon Deliveries",
+      "outlet": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNHdLcGlHMENQdDRNZkVReUJZZDd4UHZJTC1XV3AzdkdrRG1iSW9oV09KekM2aWhXczVYQWd2dnBWRERDTnZwRkxabHFBYUR6YU9LRmxyME92Tl8yWlptM2dNUUZHZDVITDFuV29kMHo2OFFPVWNxdUp4Zld3ajhULTVMOTNQM00zWnVPMUl0dUVIUQ?oc=5",
+      "published": "2026-12-17T21:55:34+00:00",
+      "mood": "positive"
+     },
+     {
+      "title": "New York City moves to regulate Amazon deliveries as company threatens new fees",
+      "outlet": "Associated Press",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeVFYbE0tVHM1Y0lhZUgzMUlUcER0eW9nMF9fWHhEUjdRWDgydlQ2ci1KZEl3Y0YwX1cwWkRyZ1JGRldsUlc3LTdhbEVETlVQX2cyUE9lT1Bxa0NVZHBCQk8wekZwclZOaDRCRE91Z2xBT2ZKS0ZtV0kwSUxFTGRoSmFqN1NIRS1hWGFsYkNGZ2VBUHRGLUlwdTJEUQ?oc=5",
+      "published": "2026-12-17T21:27:00+00:00",
+      "mood": "negative"
+     },
+     {
+      "title": "New York passes bill targeting Amazon delivery model",
+      "outlet": "Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNckxGQTE1Rm1ZT2RxVjZNUjduNXd6T2hzM2VjNlpNejJMVEJSeHIwWTVGWjk0OWs2dW82N1BPTVlNTXVMb200ZHJXcEJRejlsallDczdnaVA4Ykpsb3pKXzNja0paNUJGWkhjd0t6ckUxb3M4VnRYbDhYRDBFeTloRE5zYks?oc=5",
+      "published": "2026-12-17T21:25:11+00:00",
       "mood": "neutral"
      }
     ],
-    "major_count": 24,
+    "major_count": 32,
     "earnings": {
      "next": "2027-02-04",
      "next_time": "after the close",
@@ -1371,108 +1371,103 @@
    }
   },
   "GOOGL": {
-   "as_of": "2026-12-16",
-   "close": 266.0,
+   "as_of": "2026-12-17",
+   "close": 279.85,
    "returns": {
-    "1 week": -0.05854041213526806,
-    "1 month": -0.06173263708358767,
-    "3 months": -0.23356690187659113,
-    "1 year": -0.13463419845212266
+    "1 week": 0.028935932051209035,
+    "1 month": -0.00047860835383572997,
+    "3 months": -0.19875869579615302,
+    "1 year": -0.08467663773272804
    },
-   "ytd": -0.14784965263995586,
+   "ytd": -0.10348006306643376,
    "high_1y": 401.81,
    "low_1y": 262.57,
-   "off_high": -0.3379975771937219,
-   "sma50": 300.02135009765624,
-   "sma200": 333.935234375,
-   "rsi_14": 37.240589863143434,
-   "vol_now": 0.4562291370300001,
-   "vol_1y": 0.3460127239440767,
+   "off_high": -0.30352863886135695,
+   "sma50": 298.61375427246094,
+   "sma200": 333.82294357299804,
+   "rsi_14": 47.749937594358805,
+   "vol_now": 0.49447827998858895,
+   "vol_1y": 0.34991921372025614,
    "typical_day": 0.01188267459033987,
-   "up_days_1y": 0.4801587301587302,
+   "up_days_1y": 0.48412698412698413,
    "vs_market": {
-    "3 months": -0.14869764897317062,
-    "1 year": -0.16831951235853793
+    "3 months": -0.14283046324827398,
+    "1 year": -0.15535001511775992
    },
-   "beta": 1.258008626245239,
+   "beta": 1.2724965124106444,
    "models": {
     "up": {
-     "model": "ensemble",
-     "p": 0.38398,
-     "for_session_after": "2026-12-16",
-     "accuracy_recent": 0.6,
+     "model": "finbert",
+     "p": 0.35636,
+     "for_session_after": "2026-12-17",
+     "accuracy_recent": 0.55,
      "recent_sessions": 120,
-     "accuracy_live": 0.6964285714285714,
-     "live_sessions": 56,
-     "base_rate": 0.5357833655705996,
+     "accuracy_live": 0.5789473684210527,
+     "live_sessions": 57,
+     "base_rate": 0.5338208409506399,
      "last_calls": [
       {
-       "date": "2026-11-30",
-       "p": 0.46937,
-       "right": false
-      },
-      {
        "date": "2026-12-02",
-       "p": 0.4562,
+       "p": 0.41836,
        "right": false
       },
       {
        "date": "2026-12-03",
-       "p": 0.49957,
+       "p": 0.49007,
        "right": true
       },
       {
        "date": "2026-12-04",
-       "p": 0.45093,
+       "p": 0.38418,
        "right": true
       },
       {
        "date": "2026-12-07",
-       "p": 0.55652,
+       "p": 0.5572,
        "right": false
       },
       {
        "date": "2026-12-08",
-       "p": 0.45164,
+       "p": 0.44212,
        "right": true
       },
       {
        "date": "2026-12-09",
-       "p": 0.5201,
-       "right": false
+       "p": 0.3859,
+       "right": true
       },
       {
        "date": "2026-12-10",
-       "p": 0.40619,
+       "p": 0.28433,
        "right": false
       },
       {
        "date": "2026-12-11",
-       "p": 0.35877,
+       "p": 0.22419,
        "right": true
       },
       {
        "date": "2026-12-14",
-       "p": 0.46932,
+       "p": 0.41323,
        "right": true
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.39718,
+       "right": false
       }
      ]
     },
     "beat": {
      "model": "beat_full",
-     "p": 0.51332,
-     "for_session_after": "2026-12-16",
-     "accuracy_recent": 0.5166666666666667,
+     "p": 0.43252,
+     "for_session_after": "2026-12-17",
+     "accuracy_recent": 0.525,
      "recent_sessions": 120,
-     "accuracy_live": 0.5357142857142857,
-     "live_sessions": 56,
-     "base_rate": 0.5279048490393413,
+     "accuracy_live": 0.543859649122807,
+     "live_sessions": 57,
+     "base_rate": 0.5283363802559415,
      "last_calls": [
-      {
-       "date": "2026-11-30",
-       "p": 0.46528,
-       "right": false
-      },
       {
        "date": "2026-12-02",
        "p": 0.4446,
@@ -1517,59 +1512,64 @@
        "date": "2026-12-14",
        "p": 0.52255,
        "right": false
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.51332,
+       "right": true
       }
      ]
     }
    },
    "news": {
-    "count_7d": 727,
-    "mood_7d": -0.08684869325997249,
+    "count_7d": 691,
+    "mood_7d": -0.07617887120115774,
     "headlines": [
      {
-      "title": "Alphabet\u2019s AI Chip Business Could Send GOOGL Stock Back Above $400 - TipRanks",
-      "published": "2026-12-16"
-     },
-     {
-      "title": "Alphabet\u2019s AI Chip Business Could Send GOOGL Stock Back Above $400",
-      "published": "2026-12-16"
+      "title": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says - Stocktwits",
+      "published": "2026-12-17"
      },
      {
       "title": "Google Stock (GOOGL) Rises 1.3% to $266.00 (Dec 16) - Gotrade",
+      "published": "2026-12-17"
+     },
+     {
+      "title": "Alphabet Stock Is Down 30% From Its High. Here's What I'm Doing Before 2027. - The Motley Fool",
       "published": "2026-12-17"
      }
     ]
    },
    "summary": [
     "Downtrend: the price is below its 50-day and 200-day averages, and the shorter one is below the longer one.",
-    "Neither overbought nor oversold (RSI 37, normal range 30 to 70).",
-    "A typical day moves it about 1.2%. Lately it is choppier than its usual year (46% vs 35% annualised volatility).",
-    "Over the past year it lagged the S&P 500 (SPY) by 17 percentage points.",
-    "It sits 34% below its 1-year high of $401.81.",
-    "News mood over the last week: negative (727 headlines).",
-    "The models give 38% odds the next session closes above its open (a slight lean to fall). On this stock they were right 60.0% of the time over the last 120 sessions, a meaningful edge, if it lasts."
+    "Neither overbought nor oversold (RSI 48, normal range 30 to 70).",
+    "A typical day moves it about 1.2%. Lately it is choppier than its usual year (49% vs 35% annualised volatility).",
+    "Over the past year it lagged the S&P 500 (SPY) by 16 percentage points.",
+    "It sits 30% below its 1-year high of $401.81.",
+    "News mood over the last week: negative (691 headlines).",
+    "The models give 36% odds the next session closes above its open (a slight lean to fall). On this stock they were right 55.0% of the time over the last 120 sessions, a small but real edge."
    ],
    "press": {
     "week": {
-     "count": 132,
-     "score": 0.046315909090909095,
+     "count": 141,
+     "score": 0.05121702127659575,
      "positive": 40,
-     "neutral": 64,
-     "negative": 28
+     "neutral": 72,
+     "negative": 29
     },
     "previous_week": {
-     "count": 109,
-     "score": 0.034857798165137614,
-     "positive": 32,
-     "neutral": 55,
-     "negative": 22
+     "count": 102,
+     "score": 0.04552450980392157,
+     "positive": 33,
+     "neutral": 48,
+     "negative": 21
     },
     "trend": "steady",
     "major_mood": {
-     "count": 34,
-     "score": 0.12143235294117648,
+     "count": 37,
+     "score": 0.1030081081081081,
      "positive": 10,
-     "neutral": 21,
-     "negative": 3
+     "neutral": 23,
+     "negative": 4
     },
     "daily": [
      {
@@ -1629,58 +1629,58 @@
      },
      {
       "date": "2026-12-15",
-      "count": 29,
-      "score": 0.11506896551724137
+      "count": 30,
+      "score": 0.11741333333333333
      },
      {
       "date": "2026-12-16",
-      "count": 37,
-      "score": 0.2077108108108108
+      "count": 41,
+      "score": 0.23596829268292682
      },
      {
       "date": "2026-12-17",
-      "count": 2,
-      "score": 0.1731
+      "count": 25,
+      "score": -0.031904
      }
     ],
     "read": [
+     {
+      "title": "Inside Google\u2019s Decision to Roll Out A.I. for Kids",
+      "outlet": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdG1KdDdLVE1wMVJrOHhZaEdJZXBSLS13Vmh6UlN1Y2lVOENSS2Faa01pb3ZrNnVRLS1WNmxTYTZHZm9zTkVPVkNCRkVLRlo4V1Jhb3Q2bXV2SjBFTWZyRWJWNGVZV3I3eG5WdHN5MUlrU0dXUmNscEZaWFZKMGNybg?oc=5",
+      "published": "2026-12-17T20:24:05+00:00",
+      "mood": "neutral"
+     },
+     {
+      "title": "Why Alphabet Stock Is Rallying Off a 52-Week Low Today",
+      "outlet": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ec3BzWkl3TVNRN1gtbkI0c2FMbnFyVHpRS2Etemh2MlVTMFY2THZWWU0ySy0wa1dvbV8zcnBfU0pSeDZ6cW9qeXBXQ3MyaHlTeVl6S0FiVlJseTQ4X3VIc2g0ajVELTdWTGpVOV9wU2xVYUpaTWJoVw?oc=5",
+      "published": "2026-12-17T18:29:00+00:00",
+      "mood": "neutral"
+     },
+     {
+      "title": "Alphabet's Bullish Reversal Lends Itself To This Kind Of Trade",
+      "outlet": "Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRDRpcW1mZzFJTVRSM3FUcHN3LXVqZ29QMmswRG1DaDNyZkstZ3BwdFctTGN3OWhiRkV2dE9ZMmtOOXVpeXJ5dHVjUWIxQzJyaEF2UlhZMjF3SDNqVkFVN1gwbm9Eakk4RUk4Ynp3dS1WZUZteEd0T3otTDVaRGJTM2doOC1PSXdXeTB0QXlFRXJfT2tzYTJkQUJHMA?oc=5",
+      "published": "2026-12-17T17:02:00+00:00",
+      "mood": "neutral"
+     },
+     {
+      "title": "Trump Vetoes Epstein Files Bill, and Google Reverses Course on A.I. in Schools",
+      "outlet": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUzBGaFFSNkE5NTgtQlZIcDhXYlB4bUN2NDVkUHVDNWF2ak1Wdlo3cGlrSTUyNUlTV21ud3NuU0ZWdmU0T29WbVFjdGdXU3ZSWTRSVlRmUDN0X0hjRDU2b0kyWWVQT0dVRmF5aGZmeU5nczh5X2tqejJ0REFSS2E3NnlVVzNuWENucW9meTRLalNWTGlVdmVwaGhkTTY0MG9hd0VDSE1LcmpWY0NSdzdRS2tPOWJRN2llcUluUG9EWQ?oc=5",
+      "published": "2026-12-17T11:00:08+00:00",
+      "mood": "negative"
+     },
      {
       "title": "Sergey Brin\u2019s remaking of Google",
       "outlet": "Financial Times",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbWt2NlVqMlh1MHpETUo4bFFGY1ZUSnJ1c2xhSkJiVFctdHNxT2tjMUM5N3hmQ0c0Z251ZFZMNHZSTnl3VktWMnpQb3laR05xTm1qdldlUDdTdFhFVlZiWnh0b2lEU2o3RVhJakY1YTlla3RXUHVTUF8yWndEWjFub0tid2I?oc=5",
       "published": "2026-12-17T05:00:09+00:00",
       "mood": "neutral"
-     },
-     {
-      "title": "Google agrees to allow schools to turn off AI features in $1B settlement",
-      "outlet": "Fox Business",
-      "link": "https://www.foxbusiness.com/technology/google-agrees-allow-schools-turn-off-ai-features-1b-settlement?.tsrc=rss",
-      "published": "2026-12-17T02:49:50+00:00",
-      "mood": "positive"
-     },
-     {
-      "title": "Google Went \u2018Hardcore\u2019 in Bringing AI to Kids, Documents Show",
-      "outlet": "Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMHFXZTk5N2tIcWFsSXJtbjJScUJBMUpXY3gwUzZFVWJMZENXMlBLWlhoS3Q2MUl2VFBNWWxodnB2MTFNQTY4cUc1YnVEWFNQd2tzdFdTOHMwQVBWYWtweWRsbHdWbjlsQ3FJVHVRLVB6SGYxNW9DaGcxdGdLUTlxX0k3NkZNNXFfakR2TG53eU5zVmdzUWFKYzRyRUs5R2M3dHA0Qi1wTVVzZTVIeVE?oc=5",
-      "published": "2026-12-17T01:10:00+00:00",
-      "mood": "neutral"
-     },
-     {
-      "title": "Google\u2019s $1 Billion Settlement to Restrict AI for Kids",
-      "outlet": "The Wall Street Journal",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU0UtczVtSjRNbkc0cEJWZldQOEV6SzU0bUloWjhwRFdKSE5Tb1hmTE1saFUwSEZmVWprd1BSZ2oxVDd6cFFJSUk2bmc0cXRUUnBjblJSOEI4UnBhUU1xN0dZeUk1Y3BEREJKSFRIdWZmWVRKOFY5LUtFcWRyYnZyck1VeTFkU3NrcktZbzdROUNJY1RVaEowUklMbnZQUHdMbGRYT1I5ZGtXQWFFVXV2cU0tb0JOUlp6aW9WYW1QWlpFOEx6aVg2ZV9R?oc=5",
-      "published": "2026-12-16T22:32:00+00:00",
-      "mood": "neutral"
-     },
-     {
-      "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-      "outlet": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
-      "published": "2026-12-16T22:11:43+00:00",
-      "mood": "neutral"
      }
     ],
-    "major_count": 34,
+    "major_count": 37,
     "earnings": {
      "next": "2027-02-03",
      "next_time": "after the close",
@@ -1690,7 +1690,7 @@
       "surprise": -29.54,
       "move": -0.1264119827907848
      },
-     "typical_move": 0.05348051909291952,
+     "typical_move": 0.05348054783155126,
      "reports": 8,
      "beat_count": 7,
      "beat_of": 8
@@ -1707,108 +1707,103 @@
    }
   },
   "META": {
-   "as_of": "2026-12-16",
-   "close": 677.91,
+   "as_of": "2026-12-17",
+   "close": 703.84,
    "returns": {
-    "1 week": 0.04186032332078238,
-    "1 month": 0.08304175944017822,
-    "3 months": -0.004904574783947124,
-    "1 year": 0.05044668358950877
+    "1 week": 0.08475992226635776,
+    "1 month": 0.13816805488371742,
+    "3 months": 0.058856795720247046,
+    "1 year": 0.07462741228691439
    },
-   "ytd": 0.030427305039547603,
+   "ytd": 0.06984104600606456,
    "high_1y": 777.0,
    "low_1y": 524.42,
-   "off_high": -0.12752460585387437,
-   "sma50": 649.7528161621094,
-   "sma200": 626.5954876708985,
-   "rsi_14": 58.627099470824156,
-   "vol_now": 0.5169791703591665,
-   "vol_1y": 0.4340125360155856,
-   "typical_day": 0.01859442583449311,
+   "off_high": -0.09415242558229564,
+   "sma50": 649.4144360351562,
+   "sma200": 626.7871533203125,
+   "rsi_14": 63.49001420399994,
+   "vol_now": 0.5287215692089225,
+   "vol_1y": 0.43541298102154885,
+   "typical_day": 0.018874174382087272,
    "up_days_1y": 0.49603174603174605,
    "vs_market": {
-    "3 months": 0.07996467811947339,
-    "1 year": 0.016761369683093497
+    "3 months": 0.11478502826812609,
+    "1 year": 0.003954034901882508
    },
-   "beta": 1.340657634053191,
+   "beta": 1.3346922261581493,
    "models": {
     "up": {
-     "model": "ensemble",
-     "p": 0.4568,
-     "for_session_after": "2026-12-16",
-     "accuracy_recent": 0.5,
+     "model": "finbert",
+     "p": 0.34432,
+     "for_session_after": "2026-12-17",
+     "accuracy_recent": 0.5416666666666666,
      "recent_sessions": 120,
-     "accuracy_live": 0.5714285714285714,
-     "live_sessions": 56,
-     "base_rate": 0.5077369439071566,
+     "accuracy_live": 0.5614035087719298,
+     "live_sessions": 57,
+     "base_rate": 0.5045703839122486,
      "last_calls": [
       {
-       "date": "2026-11-30",
-       "p": 0.48867,
-       "right": false
-      },
-      {
        "date": "2026-12-02",
-       "p": 0.48613,
+       "p": 0.47533,
        "right": true
       },
       {
        "date": "2026-12-03",
-       "p": 0.47722,
+       "p": 0.42023,
        "right": true
       },
       {
        "date": "2026-12-04",
-       "p": 0.45926,
+       "p": 0.3694,
        "right": false
       },
       {
        "date": "2026-12-07",
-       "p": 0.52659,
-       "right": true
+       "p": 0.49866,
+       "right": false
       },
       {
        "date": "2026-12-08",
-       "p": 0.51055,
+       "p": 0.52976,
        "right": false
       },
       {
        "date": "2026-12-09",
-       "p": 0.55554,
-       "right": false
+       "p": 0.49464,
+       "right": true
       },
       {
        "date": "2026-12-10",
-       "p": 0.53384,
+       "p": 0.54948,
        "right": true
       },
       {
        "date": "2026-12-11",
-       "p": 0.46592,
+       "p": 0.45917,
        "right": true
       },
       {
        "date": "2026-12-14",
-       "p": 0.48996,
+       "p": 0.47423,
        "right": true
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.43202,
+       "right": false
       }
      ]
     },
     "beat": {
      "model": "beat_full",
-     "p": 0.34393,
-     "for_session_after": "2026-12-16",
-     "accuracy_recent": 0.525,
+     "p": 0.2206,
+     "for_session_after": "2026-12-17",
+     "accuracy_recent": 0.5333333333333333,
      "recent_sessions": 120,
-     "accuracy_live": 0.5357142857142857,
-     "live_sessions": 56,
-     "base_rate": 0.484903934126258,
+     "accuracy_live": 0.543859649122807,
+     "live_sessions": 57,
+     "base_rate": 0.4844606946983547,
      "last_calls": [
-      {
-       "date": "2026-11-30",
-       "p": 0.54364,
-       "right": true
-      },
       {
        "date": "2026-12-02",
        "p": 0.50796,
@@ -1853,58 +1848,63 @@
        "date": "2026-12-14",
        "p": 0.48234,
        "right": true
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.34393,
+       "right": true
       }
      ]
     }
    },
    "news": {
-    "count_7d": 683,
-    "mood_7d": -0.07157730600292825,
+    "count_7d": 642,
+    "mood_7d": -0.05365576323987539,
     "headlines": [
      {
       "title": "Meta faces more fines and lawsuits over ads and AI",
       "published": "2026-12-17"
      },
      {
-      "title": "Meta Platforms (META) Rallied on Strong Execution and Growing AI Capabilities - Yahoo Finance",
+      "title": "Meta Met Its 2026 Data Center Capacity Target Early and Is Already Building for 2027. That\u2019s Great News for Nvidia",
       "published": "2026-12-16"
      },
      {
-      "title": "The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices - WSJ",
-      "published": "2026-12-16"
+      "title": "Anthropic Stock Outlook as $1.78T Market Cap Surpasses Meta and Broadcom - CoinGape",
+      "published": "2026-12-17"
      }
     ]
    },
    "summary": [
     "Uptrend: the price is above its 50-day and 200-day averages, and the shorter one is above the longer one.",
-    "Neither overbought nor oversold (RSI 59, normal range 30 to 70).",
-    "A typical day moves it about 1.9%. Lately it is about as jumpy as its usual year (52% vs 43% annualised volatility).",
-    "Over the past year it beat the S&P 500 (SPY) by 2 percentage points.",
-    "It sits 13% below its 1-year high of $777.00.",
-    "News mood over the last week: negative (683 headlines).",
-    "The models give 46% odds the next session closes above its open (a slight lean to fall). On this stock they were right 50.0% of the time over the last 120 sessions, which is no better than a coin flip."
+    "Neither overbought nor oversold (RSI 63, normal range 30 to 70).",
+    "A typical day moves it about 1.9%. Lately it is about as jumpy as its usual year (53% vs 44% annualised volatility).",
+    "Over the past year it beat the S&P 500 (SPY) by 0 percentage points.",
+    "It is close to its 1-year high of $777.00 (-9.4%).",
+    "News mood over the last week: negative (642 headlines).",
+    "The models give 34% odds the next session closes above its open (a slight lean to fall). On this stock they were right 54.2% of the time over the last 120 sessions, a small but real edge."
    ],
    "press": {
     "week": {
      "count": 152,
-     "score": 0.04988881578947369,
-     "positive": 49,
-     "neutral": 66,
-     "negative": 37
+     "score": 0.06661052631578948,
+     "positive": 47,
+     "neutral": 72,
+     "negative": 33
     },
     "previous_week": {
-     "count": 136,
-     "score": -0.05884117647058823,
-     "positive": 35,
-     "neutral": 58,
-     "negative": 43
+     "count": 114,
+     "score": 0.029141228070175437,
+     "positive": 38,
+     "neutral": 46,
+     "negative": 30
     },
-    "trend": "improving",
+    "trend": "steady",
     "major_mood": {
-     "count": 28,
-     "score": -0.25162142857142855,
+     "count": 29,
+     "score": -0.2334103448275862,
      "positive": 3,
-     "neutral": 13,
+     "neutral": 14,
      "negative": 12
     },
     "daily": [
@@ -1965,8 +1965,8 @@
      },
      {
       "date": "2026-12-15",
-      "count": 25,
-      "score": -0.051708
+      "count": 26,
+      "score": -0.03583461538461538
      },
      {
       "date": "2026-12-16",
@@ -1975,11 +1975,25 @@
      },
      {
       "date": "2026-12-17",
-      "count": 0,
-      "score": null
+      "count": 16,
+      "score": 0.263825
      }
     ],
     "read": [
+     {
+      "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports",
+      "outlet": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlhuOVprS28zSkEzUUVMenVwNjhDWDZuNmt0am9VeTdENWR3SnBYcTR3VzExOVdXSTZoNXhVbTJFeGw0djZoR25xaTRUMmgwNzJlYU9BVXZxdVUwN1JzLVhEXzBja0pUeHNNQnVkY0NLYnRNOFVYbDNzV2JuS0RSUzVfZm9MVFRVTkNNb1dtZHQyLXdkOHFFYmE5M2FaRlNycWhEeElnWXhmaW96N2NwU0VlRGxQcGpCT0J1LQ?oc=5",
+      "published": "2026-12-17T20:05:43+00:00",
+      "mood": "neutral"
+     },
+     {
+      "title": "Meta\u2019s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device",
+      "outlet": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFp3eEhwUUE0eERxV1JIX1dLVXIzNVdqbm12blowcG1RRVdIWDZ1M2hmZ3NhTWhKSHREMmdXUUJNbC1BUEJRVF8wYWxwNDM3N2twa1oweVYxRFctekpvSzRBYk5FSFhxVUxEc2NNbGdScUlFdmk2VVRPMFk2eUUwdG4tam9YcGZkTkE?oc=5",
+      "published": "2026-12-17T15:33:38+00:00",
+      "mood": "neutral"
+     },
      {
       "title": "Meta bringing AI token budgets in January to rein in costs, the Information reports",
       "outlet": "Reuters",
@@ -1995,28 +2009,14 @@
       "mood": "positive"
      },
      {
-      "title": "Meta launches teen safety controls for Instagram, Facebook in US",
-      "outlet": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaE16UnRGVzhFbjk0YnlFcFg2bTkxejRKNnVKZV8tZFpTaDNUN3pOUUE5UnBLUUtzR0ZGc29aSFM1WTJnUHJWQldTc040S0ZLTVBxRDQtYlUyTC1XWlNralM1VnRQT3Qya2F3WXkzQzVSbGNzc2FldFVMNk1fcXl0ZnJpODI0VEFuOGFXbk5ZODBqTGZtU3JZbXVNcDREMlNOZ1JF?oc=5",
-      "published": "2026-12-16T13:43:06+00:00",
-      "mood": "neutral"
-     },
-     {
       "title": "The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices",
       "outlet": "The Wall Street Journal",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNREtjN2pGX3lSX0pwb0JscjRGc3Z0NmZlbDA4b01tR29WSEJ0VWF6N1R1S1JkVE40OUg2SnMxVjVfeTdyelRMQUdTNXo0TDROaTVpSGdRU19PeTdjM3AxQkdqUHd5cjd0SlpIZkxoVm1keEZkS0N3NWQzenBtdFZuUnNaMkgxdUNFc2I4a3VodzJMSTcwRmdabnNLR2FjMTZKZlh5TUpmci1Jd1VBU3FKODFQQ3ZHYURLUGVLVkJfU1BjS1BaSl9EcjVB?oc=5",
       "published": "2026-12-16T12:36:00+00:00",
       "mood": "negative"
-     },
-     {
-      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-      "outlet": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
-      "published": "2026-12-16T12:25:32+00:00",
-      "mood": "negative"
      }
     ],
-    "major_count": 28,
+    "major_count": 29,
     "earnings": {
      "next": "2027-01-27",
      "next_time": "after the close",
@@ -2026,9 +2026,9 @@
       "surprise": -29.33,
       "move": -0.06977584450514596
      },
-     "typical_move": 0.07781909625311642,
+     "typical_move": 0.07781912485549262,
      "reports": 8,
-     "beat_count": 6,
+     "beat_count": 5,
      "beat_of": 8
     },
     "analysts": {
@@ -2043,108 +2043,103 @@
    }
   },
   "TSLA": {
-   "as_of": "2026-12-16",
-   "close": 363.56,
+   "as_of": "2026-12-17",
+   "close": 376.1,
    "returns": {
-    "1 week": 0.041659529547324325,
-    "1 month": -0.042608082087417176,
-    "3 months": -0.007209215074916453,
-    "1 year": -0.235109719075968
+    "1 week": 0.08113665018452498,
+    "1 month": -0.010562690499030025,
+    "3 months": 0.03246221913325775,
+    "1 year": -0.2322711736098081
    },
-   "ytd": -0.19158588327901782,
-   "high_1y": 489.88,
+   "ytd": -0.16371297651906758,
+   "high_1y": 488.73,
    "low_1y": 298.32,
-   "off_high": -0.2578590799076125,
-   "sma50": 381.27519958496094,
-   "sma200": 379.28444915771485,
-   "rsi_14": 44.49806860117786,
-   "vol_now": 0.7261386212462987,
-   "vol_1y": 0.4842299422519523,
-   "typical_day": 0.015388257808956363,
+   "off_high": -0.23046468854718205,
+   "sma50": 381.24089965820315,
+   "sma200": 379.13522415161134,
+   "rsi_14": 49.43710241565109,
+   "vol_now": 0.7363747959680855,
+   "vol_1y": 0.4844927816565339,
+   "typical_day": 0.016169053153166635,
    "up_days_1y": 0.4880952380952381,
    "vs_market": {
-    "3 months": 0.07766003782850406,
-    "1 year": -0.2687950329823833
+    "3 months": 0.0883904516811368,
+    "1 year": -0.30294455099483997
    },
-   "beta": 2.032261825187378,
+   "beta": 1.9954656092731764,
    "models": {
     "up": {
-     "model": "ensemble",
-     "p": 0.53358,
-     "for_session_after": "2026-12-16",
-     "accuracy_recent": 0.5916666666666667,
+     "model": "finbert",
+     "p": 0.699,
+     "for_session_after": "2026-12-17",
+     "accuracy_recent": 0.575,
      "recent_sessions": 120,
-     "accuracy_live": 0.5178571428571429,
-     "live_sessions": 56,
-     "base_rate": 0.5009671179883946,
+     "accuracy_live": 0.543859649122807,
+     "live_sessions": 57,
+     "base_rate": 0.5,
      "last_calls": [
       {
-       "date": "2026-11-30",
-       "p": 0.52291,
-       "right": true
-      },
-      {
        "date": "2026-12-02",
-       "p": 0.44078,
+       "p": 0.39324,
        "right": false
       },
       {
        "date": "2026-12-03",
-       "p": 0.4392,
+       "p": 0.39505,
        "right": true
       },
       {
        "date": "2026-12-04",
-       "p": 0.46808,
+       "p": 0.40619,
        "right": true
       },
       {
        "date": "2026-12-07",
-       "p": 0.46481,
+       "p": 0.49891,
        "right": false
       },
       {
        "date": "2026-12-08",
-       "p": 0.53537,
+       "p": 0.56127,
        "right": false
       },
       {
        "date": "2026-12-09",
-       "p": 0.65734,
+       "p": 0.67392,
        "right": false
       },
       {
        "date": "2026-12-10",
-       "p": 0.58033,
+       "p": 0.60122,
        "right": true
       },
       {
        "date": "2026-12-11",
-       "p": 0.54594,
+       "p": 0.64085,
        "right": true
       },
       {
        "date": "2026-12-14",
-       "p": 0.60681,
+       "p": 0.66303,
        "right": false
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.58374,
+       "right": true
       }
      ]
     },
     "beat": {
      "model": "beat_full",
-     "p": 0.53473,
-     "for_session_after": "2026-12-16",
+     "p": 0.57333,
+     "for_session_after": "2026-12-17",
      "accuracy_recent": 0.575,
      "recent_sessions": 120,
-     "accuracy_live": 0.5357142857142857,
-     "live_sessions": 56,
-     "base_rate": 0.49130832570905764,
+     "accuracy_live": 0.5263157894736842,
+     "live_sessions": 57,
+     "base_rate": 0.49085923217550276,
      "last_calls": [
-      {
-       "date": "2026-11-30",
-       "p": 0.38786,
-       "right": false
-      },
       {
        "date": "2026-12-02",
        "p": 0.45055,
@@ -2189,59 +2184,64 @@
        "date": "2026-12-14",
        "p": 0.59333,
        "right": false
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.53473,
+       "right": false
       }
      ]
     }
    },
    "news": {
-    "count_7d": 525,
-    "mood_7d": -0.04091009523809523,
+    "count_7d": 530,
+    "mood_7d": -0.05396283018867925,
     "headlines": [
      {
-      "title": "Tesla Stock (NASDAQ:TSLA) Slips amid Charlie Munger\u2019s Call-Out - TipRanks",
-      "published": "2026-12-16"
-     },
-     {
-      "title": "Tesla\u2019s US Sales Set To Fall 10% In 2026, Toyota To Close Gap On GM, Cox Automotive Says",
-      "published": "2026-12-16"
+      "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
+      "published": "2026-12-17"
      },
      {
       "title": "Tesla Stock (TSLA) Falls 0.7% to $363.56 (Dec 16) - Gotrade",
+      "published": "2026-12-17"
+     },
+     {
+      "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas - Yahoo Finance",
       "published": "2026-12-17"
      }
     ]
    },
    "summary": [
     "Long-term trend is down (below the 200-day average), with some recent recovery.",
-    "Neither overbought nor oversold (RSI 44, normal range 30 to 70).",
-    "A typical day moves it about 1.5%. Lately it is choppier than its usual year (73% vs 48% annualised volatility).",
-    "Over the past year it lagged the S&P 500 (SPY) by 27 percentage points.",
-    "It sits 26% below its 1-year high of $489.88.",
-    "News mood over the last week: mixed (525 headlines).",
-    "The models give 53% odds the next session closes above its open (a slight lean to rise). On this stock they were right 59.2% of the time over the last 120 sessions, a meaningful edge, if it lasts."
+    "Neither overbought nor oversold (RSI 49, normal range 30 to 70).",
+    "A typical day moves it about 1.6%. Lately it is choppier than its usual year (74% vs 48% annualised volatility).",
+    "Over the past year it lagged the S&P 500 (SPY) by 30 percentage points.",
+    "It sits 23% below its 1-year high of $488.73.",
+    "News mood over the last week: negative (530 headlines).",
+    "The models give 70% odds the next session closes above its open (a slight lean to rise). On this stock they were right 57.5% of the time over the last 120 sessions, a meaningful edge, if it lasts."
    ],
    "press": {
     "week": {
-     "count": 209,
-     "score": 0.053777511961722486,
-     "positive": 69,
-     "neutral": 88,
-     "negative": 52
+     "count": 206,
+     "score": 0.05624563106796117,
+     "positive": 70,
+     "neutral": 83,
+     "negative": 53
     },
     "previous_week": {
-     "count": 256,
-     "score": -0.27008984375,
-     "positive": 28,
-     "neutral": 115,
-     "negative": 113
+     "count": 240,
+     "score": -0.28357541666666664,
+     "positive": 27,
+     "neutral": 105,
+     "negative": 108
     },
     "trend": "improving",
     "major_mood": {
-     "count": 17,
-     "score": 0.2949941176470588,
-     "positive": 8,
+     "count": 19,
+     "score": 0.2683578947368421,
+     "positive": 9,
      "neutral": 8,
-     "negative": 1
+     "negative": 2
     },
     "daily": [
      {
@@ -2307,15 +2307,29 @@
      {
       "date": "2026-12-16",
       "count": 30,
-      "score": 0.019383333333333346
+      "score": 0.019326666666666676
      },
      {
       "date": "2026-12-17",
-      "count": 0,
-      "score": null
+      "count": 23,
+      "score": -0.0036913043478260877
      }
     ],
     "read": [
+     {
+      "title": "Tesla Cybercab Crashes in Austin Suburb After Taking \u2018Evasive Action\u2019",
+      "outlet": "The Wall Street Journal",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFhCejVnWTZOdGUxUjk4T0lBWTFWOUdtcXh1eThSM3Ewd1UxR0hLU1dWRXktLWV4Q0Y5eURjSGdKaVFsaGFadENIVHdYdWdMSkh6dUJPWWh6RnJ1dVdTNDVCVTRCXzlqWFBjRENTNnRpVVVVWm1uZDNIbkVvUnJxc2pyUlVEcVh2aVNZa3hiampYNVFXbkNJYndGd2ZXSDl0VEJoTTZnUmV3VGJPNVNHMA?oc=5",
+      "published": "2026-12-17T19:21:00+00:00",
+      "mood": "negative"
+     },
+     {
+      "title": "Tesla Stock Gets a Needed Boost From the Tech Rally",
+      "outlet": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aRnBoeG1fNFVNbmpLVzJpa1IyRzlza25MV0FQbTZ2N0hORV9qNGlUeTA0RFgwdDR6NVExNWZrcFY5aEpLaGZUa3F6amVHVTRjUnFpVGZDeVRybVh4djNOdXMzNUxnRVA4Um5vTEdLM3dyQ0U?oc=5",
+      "published": "2026-12-17T13:06:00+00:00",
+      "mood": "positive"
+     },
      {
       "title": "Tesla Seeks California\u2019s Blessing to Test Driverless Vehicles",
       "outlet": "Bloomberg",
@@ -2336,23 +2350,9 @@
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVp6ZUVlRnlNVTNobXk1bVlGLTd0SmNCVUNxWjRMVzloMTYxS25HWGNBLUhSbUNkSGRGVERqN3MxRjVHRkJCRGh1VTZRUjJpWEhycHBvVmtuMzBzbFhvRmZ6TThDMVdTZ3h3eUJqYjNrdDBHbXAtZUo1NGVzRG9JU3FrMnI?oc=5",
       "published": "2026-12-16T12:29:00+00:00",
       "mood": "neutral"
-     },
-     {
-      "title": "Tesla\u2019s stock gains as investors cheer a big milestone in Europe",
-      "outlet": "MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaFNJd01Bd01qUjNWYThpUWs4cGtuRlNTMGZHeEZsblNCcVJMSDMxTFlLUTh1OVc5Y0ZsOXdqUzUwd3o3ODBaZUpBMkJid3FyNF9zak1TRzlEU09YRHpSX2ctRDRMNFRXSFM5RjhYQktmRU9OTUFaWnlBLW5fNjVvYzhHeXlvdTd6S3RPOElSc3RfS3F1cmlsRkxXeUltdTRjSlNzWU5UOEFjY3QxbXdoLXFuRDFUX1pvcWdoY1JWOA?oc=5",
-      "published": "2026-12-15T19:24:00+00:00",
-      "mood": "positive"
-     },
-     {
-      "title": "A Former Tesla Executive Could Succeed Mary Barra at G.M.",
-      "outlet": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWdVT3k5YUNaMmhuVE1TVDMwOE5XcHc0M2tkcmUxdzJ1eFdoT0VoS3lPc3ZJQ2lqN1kyMm5FOGpxYVJfZnZHVnVKNEZGWWJOZWdMb3pqcWNBTkZQSElqQlZQbnkxeS11c3ZoQUVWYXc0a0FjZjdpQ2s5WDV2N1NydzNieXo2dUdSeHNObzhpaFpJVGZDRXhr?oc=5",
-      "published": "2026-12-15T17:20:36+00:00",
-      "mood": "neutral"
      }
     ],
-    "major_count": 17,
+    "major_count": 19,
     "earnings": {
      "next": "2027-01-27",
      "next_time": "after the close",
@@ -2379,108 +2379,103 @@
    }
   },
   "JPM": {
-   "as_of": "2026-12-16",
-   "close": 292.01,
+   "as_of": "2026-12-17",
+   "close": 300.94,
    "returns": {
-    "1 week": -0.06613576550039013,
-    "1 month": -0.13660146907750215,
-    "3 months": -0.15986706550643848,
-    "1 year": -0.06995172947511274
+    "1 week": -0.007388318122859894,
+    "1 month": -0.08795002353375547,
+    "3 months": -0.13506634618319557,
+    "1 year": -0.027932014794135984
    },
-   "ytd": -0.07630172160556536,
+   "ytd": -0.04805417900095521,
    "high_1y": 363.37,
    "low_1y": 278.75,
-   "off_high": -0.19637760422265704,
-   "sma50": 327.5901983642578,
-   "sma200": 323.7052464294434,
-   "rsi_14": 26.003447252786415,
-   "vol_now": 0.2276846080044888,
-   "vol_1y": 0.22617336661737059,
-   "typical_day": 0.008516778364145217,
-   "up_days_1y": 0.5238095238095238,
+   "off_high": -0.17180193260734022,
+   "sma50": 327.0173986816406,
+   "sma200": 323.7346583557129,
+   "rsi_14": 37.22309748404485,
+   "vol_now": 0.25730563410992024,
+   "vol_1y": 0.2278293222036501,
+   "typical_day": 0.009060232472001994,
+   "up_days_1y": 0.5277777777777778,
    "vs_market": {
-    "3 months": -0.07499781260301797,
-    "1 year": -0.10363704338152802
+    "3 months": -0.07913811363531653,
+    "1 year": -0.09860539217916786
    },
-   "beta": 0.7712820392383191,
+   "beta": 0.7770665014621452,
    "models": {
     "up": {
-     "model": "ensemble",
-     "p": 0.46186,
-     "for_session_after": "2026-12-16",
-     "accuracy_recent": 0.4583333333333333,
+     "model": "finbert",
+     "p": 0.49656,
+     "for_session_after": "2026-12-17",
+     "accuracy_recent": 0.475,
      "recent_sessions": 120,
-     "accuracy_live": 0.375,
-     "live_sessions": 56,
-     "base_rate": 0.5328820116054158,
+     "accuracy_live": 0.5614035087719298,
+     "live_sessions": 57,
+     "base_rate": 0.5310786106032906,
      "last_calls": [
       {
-       "date": "2026-11-30",
-       "p": 0.49447,
-       "right": true
-      },
-      {
        "date": "2026-12-02",
-       "p": 0.47835,
+       "p": 0.4631,
        "right": false
       },
       {
        "date": "2026-12-03",
-       "p": 0.51159,
-       "right": false
+       "p": 0.48352,
+       "right": true
       },
       {
        "date": "2026-12-04",
-       "p": 0.47822,
+       "p": 0.43436,
        "right": true
       },
       {
        "date": "2026-12-07",
-       "p": 0.4609,
+       "p": 0.36133,
        "right": true
       },
       {
        "date": "2026-12-08",
-       "p": 0.41695,
+       "p": 0.30855,
        "right": false
       },
       {
        "date": "2026-12-09",
-       "p": 0.53041,
-       "right": false
+       "p": 0.41403,
+       "right": true
       },
       {
        "date": "2026-12-10",
-       "p": 0.48284,
+       "p": 0.48157,
        "right": false
       },
       {
        "date": "2026-12-11",
-       "p": 0.50541,
+       "p": 0.51848,
        "right": false
       },
       {
        "date": "2026-12-14",
-       "p": 0.5597,
+       "p": 0.59013,
        "right": false
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.5238,
+       "right": true
       }
      ]
     },
     "beat": {
      "model": "beat_full",
-     "p": 0.573,
-     "for_session_after": "2026-12-16",
-     "accuracy_recent": 0.43333333333333335,
+     "p": 0.42774,
+     "for_session_after": "2026-12-17",
+     "accuracy_recent": 0.425,
      "recent_sessions": 120,
-     "accuracy_live": 0.4642857142857143,
-     "live_sessions": 56,
-     "base_rate": 0.5279048490393413,
+     "accuracy_live": 0.45614035087719296,
+     "live_sessions": 57,
+     "base_rate": 0.5274223034734917,
      "last_calls": [
-      {
-       "date": "2026-11-30",
-       "p": 0.55125,
-       "right": false
-      },
       {
        "date": "2026-12-02",
        "p": 0.51118,
@@ -2525,18 +2520,19 @@
        "date": "2026-12-14",
        "p": 0.61665,
        "right": true
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.573,
+       "right": false
       }
      ]
     }
    },
    "news": {
-    "count_7d": 456,
-    "mood_7d": -0.06589780701754387,
+    "count_7d": 392,
+    "mood_7d": -0.05886556122448979,
     "headlines": [
-     {
-      "title": "JPMorgan Slashes S&P 500 Target to Street-Low 7,700 for 2027 - Bloomberg",
-      "published": "2026-12-15"
-     },
      {
       "title": "JPMorgan Now Has Wall Street\u2019s Lowest S&P 500 Target for 2027",
       "published": "2026-12-16"
@@ -2544,40 +2540,44 @@
      {
       "title": "JPM: CN Nov Retail Sales Grow 0.5% YoY, Missing Forecasts; Further Earnings Cut Risks for Sector - AAstocks",
       "published": "2026-12-16"
+     },
+     {
+      "title": "Netflix (NFLX) Stock Cheaper Than Disney: JPM Sees 38% Upside - Netflix (NASDAQ:NFLX) - Benzinga",
+      "published": "2026-12-16"
      }
     ]
    },
    "summary": [
     "Long-term trend is down (below the 200-day average), with some recent recovery.",
-    "Beaten down: RSI 26 (below 30 often means it sold off fast and may bounce).",
-    "A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (23% vs 23% annualised volatility).",
+    "Neither overbought nor oversold (RSI 37, normal range 30 to 70).",
+    "A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (26% vs 23% annualised volatility).",
     "Over the past year it lagged the S&P 500 (SPY) by 10 percentage points.",
-    "It sits 20% below its 1-year high of $363.37.",
-    "News mood over the last week: negative (456 headlines).",
-    "The models give 46% odds the next session closes above its open (a slight lean to fall). On this stock they were right 45.8% of the time over the last 120 sessions, which is no better than a coin flip."
+    "It sits 17% below its 1-year high of $363.37.",
+    "News mood over the last week: negative (392 headlines).",
+    "The models give 50% odds the next session closes above its open (a slight lean to fall). On this stock they were right 47.5% of the time over the last 120 sessions, which is no better than a coin flip."
    ],
    "press": {
     "week": {
-     "count": 109,
-     "score": -0.08906697247706422,
-     "positive": 26,
-     "neutral": 45,
-     "negative": 38
+     "count": 99,
+     "score": -0.02600808080808081,
+     "positive": 29,
+     "neutral": 40,
+     "negative": 30
     },
     "previous_week": {
-     "count": 104,
-     "score": -0.14653653846153847,
+     "count": 118,
+     "score": -0.15087372881355932,
      "positive": 12,
-     "neutral": 61,
-     "negative": 31
+     "neutral": 70,
+     "negative": 36
     },
     "trend": "improving",
     "major_mood": {
-     "count": 20,
-     "score": -0.13646,
+     "count": 12,
+     "score": -0.212125,
      "positive": 3,
-     "neutral": 10,
-     "negative": 7
+     "neutral": 3,
+     "negative": 6
     },
     "daily": [
      {
@@ -2637,8 +2637,8 @@
      },
      {
       "date": "2026-12-15",
-      "count": 24,
-      "score": -0.19240833333333332
+      "count": 25,
+      "score": -0.185056
      },
      {
       "date": "2026-12-16",
@@ -2647,8 +2647,8 @@
      },
      {
       "date": "2026-12-17",
-      "count": 0,
-      "score": null
+      "count": 14,
+      "score": 0.21473571428571428
      }
     ],
     "read": [
@@ -2688,7 +2688,7 @@
       "mood": "negative"
      }
     ],
-    "major_count": 20,
+    "major_count": 12,
     "earnings": {
      "next": "2027-01-14",
      "next_time": "before the open",
@@ -2698,7 +2698,7 @@
       "surprise": -3.24,
       "move": -0.008585088908124261
      },
-     "typical_move": 0.02124180324529075,
+     "typical_move": 0.021241818336882295,
      "reports": 8,
      "beat_count": 6,
      "beat_of": 8
@@ -2715,108 +2715,103 @@
    }
   },
   "XOM": {
-   "as_of": "2026-12-16",
-   "close": 146.9,
+   "as_of": "2026-12-17",
+   "close": 150.12,
    "returns": {
-    "1 week": -0.10048376650193536,
-    "1 month": -0.11967400853987453,
-    "3 months": -0.0945843053121298,
-    "1 year": 0.2805088284026249
+    "1 week": -0.06763554910366809,
+    "1 month": -0.10220687106319193,
+    "3 months": -0.07626539934957233,
+    "1 year": 0.343722064873073
    },
-   "ytd": 0.2530558343815339,
+   "ytd": 0.2805222537159595,
    "high_1y": 186.08,
-   "low_1y": 111.72,
-   "off_high": -0.21053554330901336,
-   "sma50": 167.16199829101564,
-   "sma200": 155.81630126953124,
-   "rsi_14": 25.78341020372038,
-   "vol_now": 0.27737457707124785,
-   "vol_1y": 0.27967351980266875,
+   "low_1y": 113.53,
+   "off_high": -0.1932307330988916,
+   "sma50": 166.9039776611328,
+   "sma200": 155.8322755432129,
+   "rsi_14": 33.60675691844692,
+   "vol_now": 0.26503210403595073,
+   "vol_1y": 0.27909487699296687,
    "typical_day": 0.008532322257720992,
-   "up_days_1y": 0.5634920634920635,
+   "up_days_1y": 0.5674603174603174,
    "vs_market": {
-    "3 months": -0.00971505240870929,
-    "1 year": 0.24682351449620965
+    "3 months": -0.020337166801693285,
+    "1 year": 0.2730486874880411
    },
-   "beta": -0.4457584947289061,
+   "beta": -0.40284806755580205,
    "models": {
     "up": {
-     "model": "ensemble",
-     "p": 0.4278,
-     "for_session_after": "2026-12-16",
-     "accuracy_recent": 0.525,
+     "model": "finbert",
+     "p": 0.65309,
+     "for_session_after": "2026-12-17",
+     "accuracy_recent": 0.5416666666666666,
      "recent_sessions": 120,
-     "accuracy_live": 0.5535714285714286,
-     "live_sessions": 56,
-     "base_rate": 0.5169409486931268,
+     "accuracy_live": 0.5263157894736842,
+     "live_sessions": 57,
+     "base_rate": 0.5187557182067704,
      "last_calls": [
       {
-       "date": "2026-11-30",
-       "p": 0.47945,
-       "right": true
-      },
-      {
        "date": "2026-12-02",
-       "p": 0.53697,
+       "p": 0.53219,
        "right": true
       },
       {
        "date": "2026-12-03",
-       "p": 0.54953,
+       "p": 0.54138,
        "right": true
       },
       {
        "date": "2026-12-04",
-       "p": 0.54744,
+       "p": 0.52875,
        "right": false
       },
       {
        "date": "2026-12-07",
-       "p": 0.56115,
+       "p": 0.60602,
        "right": true
       },
       {
        "date": "2026-12-08",
-       "p": 0.56968,
+       "p": 0.59416,
        "right": true
       },
       {
        "date": "2026-12-09",
-       "p": 0.63828,
+       "p": 0.58647,
        "right": false
       },
       {
        "date": "2026-12-10",
-       "p": 0.53529,
+       "p": 0.53758,
        "right": false
       },
       {
        "date": "2026-12-11",
-       "p": 0.49548,
-       "right": true
+       "p": 0.55052,
+       "right": false
       },
       {
        "date": "2026-12-14",
-       "p": 0.54608,
+       "p": 0.54257,
+       "right": false
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.42996,
        "right": false
       }
      ]
     },
     "beat": {
      "model": "beat_full",
-     "p": 0.48663,
-     "for_session_after": "2026-12-16",
-     "accuracy_recent": 0.5166666666666667,
+     "p": 0.46797,
+     "for_session_after": "2026-12-17",
+     "accuracy_recent": 0.525,
      "recent_sessions": 120,
-     "accuracy_live": 0.6071428571428571,
-     "live_sessions": 56,
-     "base_rate": 0.49725274725274726,
+     "accuracy_live": 0.6140350877192983,
+     "live_sessions": 57,
+     "base_rate": 0.4967978042086002,
      "last_calls": [
-      {
-       "date": "2026-11-30",
-       "p": 0.54521,
-       "right": false
-      },
       {
        "date": "2026-12-02",
        "p": 0.51697,
@@ -2861,58 +2856,63 @@
        "date": "2026-12-14",
        "p": 0.5385,
        "right": true
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.48663,
+       "right": true
       }
      ]
     }
    },
    "news": {
-    "count_7d": 145,
-    "mood_7d": -0.1093089655172414,
+    "count_7d": 168,
+    "mood_7d": -0.08985714285714284,
     "headlines": [
      {
       "title": "ExxonMobil Holdings Corp (XOM) Shares Fall 3.0% -- What GF Score of 73 Tells Investors - GuruFocus",
       "published": "2026-12-15"
      },
      {
-      "title": "ExxonMobil (NYSE:XOM) Shares Down 5.4% - Should You Sell? - MarketBeat",
-      "published": "2026-12-11"
+      "title": "ExxonMobil (XOM) Advances $14.5B PNG LNG Project to Double Output - GuruFocus",
+      "published": "2026-12-17"
      },
      {
-      "title": "Exxon Mobil Corp Stock (XOM) Opened Down by 4.47% on Dec 11: What Signal Does It Send? - TradingKey",
-      "published": "2026-12-11"
+      "title": "Papua New Guinea Lifts Papua LNG Stake to 25%; Exxon (XOM) FID Expected - GuruFocus",
+      "published": "2026-12-15"
      }
     ]
    },
    "summary": [
     "Long-term trend is down (below the 200-day average), with some recent recovery.",
-    "Beaten down: RSI 26 (below 30 often means it sold off fast and may bounce).",
-    "A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (28% vs 28% annualised volatility).",
-    "Over the past year it beat the S&P 500 (SPY) by 25 percentage points.",
-    "It sits 21% below its 1-year high of $186.08.",
-    "News mood over the last week: negative (145 headlines).",
-    "The models give 43% odds the next session closes above its open (a slight lean to fall). On this stock they were right 52.5% of the time over the last 120 sessions, which is no better than a coin flip."
+    "Neither overbought nor oversold (RSI 34, normal range 30 to 70).",
+    "A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (27% vs 28% annualised volatility).",
+    "Over the past year it beat the S&P 500 (SPY) by 27 percentage points.",
+    "It sits 19% below its 1-year high of $186.08.",
+    "News mood over the last week: negative (168 headlines).",
+    "The models give 65% odds the next session closes above its open (a slight lean to rise). On this stock they were right 54.2% of the time over the last 120 sessions, a small but real edge."
    ],
    "press": {
     "week": {
-     "count": 32,
-     "score": -0.10228125,
-     "positive": 9,
-     "neutral": 11,
-     "negative": 12
+     "count": 39,
+     "score": -0.006110256410256411,
+     "positive": 11,
+     "neutral": 17,
+     "negative": 11
     },
     "previous_week": {
-     "count": 29,
-     "score": 0.03845517241379309,
-     "positive": 6,
-     "neutral": 16,
+     "count": 22,
+     "score": -0.08161363636363637,
+     "positive": 3,
+     "neutral": 12,
      "negative": 7
     },
-    "trend": "worsening",
+    "trend": "improving",
     "major_mood": {
-     "count": 1,
-     "score": 0.0009,
+     "count": 2,
+     "score": 0.0561,
      "positive": 0,
-     "neutral": 1,
+     "neutral": 2,
      "negative": 0
     },
     "daily": [
@@ -2983,11 +2983,18 @@
      },
      {
       "date": "2026-12-17",
-      "count": 2,
-      "score": 0.6799
+      "count": 13,
+      "score": 0.26268461538461535
      }
     ],
     "read": [
+     {
+      "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+      "outlet": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01c3BJY3Y3Skt4bHpjME1SRjVXYmtqRmpLMnJhT1o5SUpZdnZ0dHZKYVVNdlpCOF9zb0hobFVXYThlS0JHNVFDdGo0U3Rsakdyc2N1QzhkeXhEd3B6cVNhbGNUQkZVV2JBVnoyS1NtZWRHeDRGVUllU2Q1RWJYd9IBgwFBVV95cUxPTVlPVWw3ZkhvTU9JZnhMY2R2YVY5YzY2QjJPV0M5XzlKdUtGQjJHTFY4OEtTd09sbUppVkpVb2VxSEJqTkt1RjBVY1BtT1VQOUdJRmhTUXd6Z2N5MTA3d3k5U29wVTJYT3NFb282Sk1aR0RQN1RLNXlFZmZDdG0tX3E2Zw?oc=5",
+      "published": "2026-12-17T08:01:06+00:00",
+      "mood": "neutral"
+     },
      {
       "title": "Check out ExxonMobil Holdings Corp's stock price (XOM) in real time",
       "outlet": "CNBC",
@@ -2996,7 +3003,7 @@
       "mood": "neutral"
      }
     ],
-    "major_count": 1,
+    "major_count": 2,
     "earnings": {
      "next": "2027-01-29",
      "next_time": "before the open",
@@ -3006,7 +3013,7 @@
       "surprise": 4.91,
       "move": 0.02160512883365473
      },
-     "typical_move": 0.012223482807867447,
+     "typical_move": 0.012223456007169564,
      "reports": 8,
      "beat_count": 7,
      "beat_of": 8
@@ -3023,108 +3030,103 @@
    }
   },
   "UNH": {
-   "as_of": "2026-12-16",
-   "close": 338.88,
+   "as_of": "2026-12-17",
+   "close": 349.14,
    "returns": {
-    "1 week": -0.057829148733657965,
-    "1 month": -0.1722128075095588,
-    "3 months": -0.09100270789743392,
-    "1 year": 0.01966602793029959
+    "1 week": 0.009016894207930726,
+    "1 month": -0.0982574217313702,
+    "3 months": -0.0676809813071203,
+    "1 year": 0.07222747685182584
    },
-   "ytd": 0.05361266169837764,
+   "ytd": 0.08551218644369318,
    "high_1y": 430.9,
    "low_1y": 254.33,
-   "off_high": -0.21355562389153715,
-   "sma50": 378.1718005371094,
-   "sma200": 369.55403289794924,
-   "rsi_14": 35.61121529077617,
-   "vol_now": 0.4765708298664648,
-   "vol_1y": 0.3635340024677648,
-   "typical_day": 0.01083952381846287,
-   "up_days_1y": 0.4801587301587302,
+   "off_high": -0.18974505123239194,
+   "sma50": 377.68317138671875,
+   "sma200": 369.87740509033205,
+   "rsi_14": 43.86216912067131,
+   "vol_now": 0.3335515345829226,
+   "vol_1y": 0.36417136209919254,
+   "typical_day": 0.011142211127680102,
+   "up_days_1y": 0.48412698412698413,
    "vs_market": {
-    "3 months": -0.00613345499401341,
-    "1 year": -0.01401928597611568
+    "3 months": -0.01175274875924126,
+    "1 year": 0.0015540994667939678
    },
-   "beta": 0.30350877146746325,
+   "beta": 0.3272953464487555,
    "models": {
     "up": {
-     "model": "ensemble",
-     "p": 0.47053,
-     "for_session_after": "2026-12-16",
-     "accuracy_recent": 0.5166666666666667,
+     "model": "finbert",
+     "p": 0.57397,
+     "for_session_after": "2026-12-17",
+     "accuracy_recent": 0.48333333333333334,
      "recent_sessions": 120,
-     "accuracy_live": 0.4642857142857143,
-     "live_sessions": 56,
-     "base_rate": 0.5111326234269119,
+     "accuracy_live": 0.40350877192982454,
+     "live_sessions": 57,
+     "base_rate": 0.5123513266239708,
      "last_calls": [
       {
-       "date": "2026-11-30",
-       "p": 0.50057,
-       "right": false
-      },
-      {
        "date": "2026-12-02",
-       "p": 0.44085,
+       "p": 0.41825,
        "right": false
       },
       {
        "date": "2026-12-03",
-       "p": 0.48835,
+       "p": 0.41414,
        "right": true
       },
       {
        "date": "2026-12-04",
-       "p": 0.50343,
-       "right": false
+       "p": 0.44769,
+       "right": true
       },
       {
        "date": "2026-12-07",
-       "p": 0.53555,
+       "p": 0.51776,
        "right": false
       },
       {
        "date": "2026-12-08",
-       "p": 0.49021,
+       "p": 0.46348,
        "right": false
       },
       {
        "date": "2026-12-09",
-       "p": 0.59679,
+       "p": 0.5524,
        "right": false
       },
       {
        "date": "2026-12-10",
-       "p": 0.55243,
+       "p": 0.53066,
        "right": false
       },
       {
        "date": "2026-12-11",
-       "p": 0.53102,
+       "p": 0.58566,
        "right": false
       },
       {
        "date": "2026-12-14",
-       "p": 0.52762,
+       "p": 0.5104,
        "right": false
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.52962,
+       "right": true
       }
      ]
     },
     "beat": {
      "model": "beat_full",
-     "p": 0.48354,
-     "for_session_after": "2026-12-16",
+     "p": 0.54323,
+     "for_session_after": "2026-12-17",
      "accuracy_recent": 0.6083333333333333,
      "recent_sessions": 120,
-     "accuracy_live": 0.6071428571428571,
-     "live_sessions": 56,
-     "base_rate": 0.47527472527472525,
+     "accuracy_live": 0.5964912280701754,
+     "live_sessions": 57,
+     "base_rate": 0.4757548032936871,
      "last_calls": [
-      {
-       "date": "2026-11-30",
-       "p": 0.4951,
-       "right": true
-      },
       {
        "date": "2026-12-02",
        "p": 0.38497,
@@ -3169,13 +3171,18 @@
        "date": "2026-12-14",
        "p": 0.48684,
        "right": false
+      },
+      {
+       "date": "2026-12-16",
+       "p": 0.48354,
+       "right": false
       }
      ]
     }
    },
    "news": {
-    "count_7d": 231,
-    "mood_7d": -0.05741471861471862,
+    "count_7d": 236,
+    "mood_7d": -0.025846186440677967,
     "headlines": [
      {
       "title": "UnitedHealth Stocks Edge Lower as 2027 Revenue Outlook Trails Estimates",
@@ -3193,34 +3200,34 @@
    },
    "summary": [
     "Long-term trend is down (below the 200-day average), with some recent recovery.",
-    "Neither overbought nor oversold (RSI 36, normal range 30 to 70).",
-    "A typical day moves it about 1.1%. Lately it is choppier than its usual year (48% vs 36% annualised volatility).",
-    "Over the past year it lagged the S&P 500 (SPY) by 1 percentage points.",
-    "It sits 21% below its 1-year high of $430.90.",
-    "News mood over the last week: negative (231 headlines).",
-    "The models give 47% odds the next session closes above its open (a slight lean to fall). On this stock they were right 51.7% of the time over the last 120 sessions, which is no better than a coin flip."
+    "Neither overbought nor oversold (RSI 44, normal range 30 to 70).",
+    "A typical day moves it about 1.1%. Lately it is about as jumpy as its usual year (33% vs 36% annualised volatility).",
+    "Over the past year it beat the S&P 500 (SPY) by 0 percentage points.",
+    "It sits 19% below its 1-year high of $430.90.",
+    "News mood over the last week: mixed (236 headlines).",
+    "The models give 57% odds the next session closes above its open (a slight lean to rise). On this stock they were right 48.3% of the time over the last 120 sessions, which is no better than a coin flip."
    ],
    "press": {
     "week": {
-     "count": 71,
-     "score": -0.010619718309859156,
-     "positive": 20,
-     "neutral": 30,
-     "negative": 21
+     "count": 91,
+     "score": 0.03361208791208791,
+     "positive": 26,
+     "neutral": 43,
+     "negative": 22
     },
     "previous_week": {
-     "count": 39,
-     "score": 0.12660000000000002,
-     "positive": 9,
-     "neutral": 27,
+     "count": 33,
+     "score": 0.0669848484848485,
+     "positive": 6,
+     "neutral": 24,
      "negative": 3
     },
-    "trend": "worsening",
+    "trend": "steady",
     "major_mood": {
-     "count": 10,
-     "score": -0.09577,
+     "count": 8,
+     "score": -0.1263125,
      "positive": 2,
-     "neutral": 5,
+     "neutral": 3,
      "negative": 3
     },
     "daily": [
@@ -3286,13 +3293,13 @@
      },
      {
       "date": "2026-12-16",
-      "count": 26,
-      "score": 0.0362076923076923
+      "count": 28,
+      "score": 0.03687857142857143
      },
      {
       "date": "2026-12-17",
-      "count": 1,
-      "score": -0.784
+      "count": 25,
+      "score": 0.096364
      }
     ],
     "read": [
@@ -3332,7 +3339,7 @@
       "mood": "neutral"
      }
     ],
-    "major_count": 10,
+    "major_count": 8,
     "earnings": {
      "next": "2027-01-12",
      "next_time": "before the open",
@@ -3342,7 +3349,7 @@
       "surprise": 13.26,
       "move": -0.00200772694524054
      },
-     "typical_move": 0.08040347517034688,
+     "typical_move": 0.08040350102705153,
      "reports": 8,
      "beat_count": 6,
      "beat_of": 8
@@ -3360,155 +3367,155 @@
   }
  },
  "news_record": {
-  "days": 372,
-  "matched": 0.49193548387096775
+  "days": 379,
+  "matched": 0.49340369393139843
  },
  "weekly": {
   "horizon": 5,
   "calls": {
    "AAPL": {
-    "feature_date": "2026-12-16",
-    "p_up": 0.500398406374502,
-    "model_up": 0.5342749126722416,
+    "feature_date": "2026-12-17",
+    "p_up": 0.501593625498008,
+    "model_up": 0.5170297927232533,
     "source": "usual odds",
-    "p_beat": 0.4960159362549801,
-    "model_beat": 0.49995965618513605,
-    "week_from": "2026-12-17",
-    "week_to": "2026-12-23",
+    "p_beat": 0.4956175298804781,
+    "model_beat": 0.49735413906422643,
+    "week_from": "2026-12-18",
+    "week_to": "2026-12-24",
     "context": {
-     "rsi": 32.43410601733777,
+     "rsi": 35.19059418279119,
      "state": "beaten down",
      "above_200d": true,
      "range_low": -0.0432693456805134,
-     "median": 0.005861430942165735,
-     "range_high": 0.05139678967620976,
-     "up_share_2y": 0.5557768924302788,
+     "median": 0.005707231388968559,
+     "range_high": 0.05139690812846417,
+     "up_share_2y": 0.5537848605577689,
      "similar_weeks": 67,
      "similar_up": 0.6268656716417911,
-     "similar_avg": 0.013255977533611431
+     "similar_avg": 0.013255949177069137
     }
    },
    "MSFT": {
-    "feature_date": "2026-12-16",
-    "p_up": 0.500398406374502,
-    "model_up": 0.5416637321641724,
+    "feature_date": "2026-12-17",
+    "p_up": 0.501593625498008,
+    "model_up": 0.5232152593491555,
     "source": "usual odds",
-    "p_beat": 0.4960159362549801,
-    "model_beat": 0.5123221161995385,
-    "week_from": "2026-12-17",
-    "week_to": "2026-12-23",
+    "p_beat": 0.4956175298804781,
+    "model_beat": 0.5069566532013848,
+    "week_from": "2026-12-18",
+    "week_to": "2026-12-24",
     "context": {
-     "rsi": 27.825186272607212,
+     "rsi": 37.317924069119584,
      "state": "beaten down",
      "above_200d": false,
-     "range_low": -0.04544105175528916,
-     "median": 0.0005469343780608593,
-     "range_high": 0.03942613200093629,
-     "up_share_2y": 0.5099601593625498,
-     "similar_weeks": 100,
-     "similar_up": 0.56,
-     "similar_avg": 0.009429363666867445
+     "range_low": -0.04544111866230366,
+     "median": 0.0005469979793468749,
+     "range_high": 0.03942605949048183,
+     "up_share_2y": 0.5119521912350598,
+     "similar_weeks": 101,
+     "similar_up": 0.5643564356435643,
+     "similar_avg": 0.009393081242041563
     }
    },
    "NVDA": {
-    "feature_date": "2026-12-16",
-    "p_up": 0.500398406374502,
-    "model_up": 0.5400216666349726,
+    "feature_date": "2026-12-17",
+    "p_up": 0.501593625498008,
+    "model_up": 0.5212080155558415,
     "source": "usual odds",
-    "p_beat": 0.4960159362549801,
-    "model_beat": 0.5369085397708774,
-    "week_from": "2026-12-17",
-    "week_to": "2026-12-23",
+    "p_beat": 0.4956175298804781,
+    "model_beat": 0.5282685099426946,
+    "week_from": "2026-12-18",
+    "week_to": "2026-12-24",
     "context": {
-     "rsi": 33.01780981868431,
-     "state": "beaten down",
+     "rsi": 44.022360581709954,
+     "state": "normal",
      "above_200d": false,
-     "range_low": -0.07422359424411025,
-     "median": 0.003357591067654986,
-     "range_high": 0.06872069999648123,
-     "up_share_2y": 0.5159362549800797,
-     "similar_weeks": 52,
-     "similar_up": 0.4423076923076923,
-     "similar_avg": -0.0036395995479102552
+     "range_low": -0.07422366087664753,
+     "median": 0.003819700571684237,
+     "range_high": 0.07063046847777861,
+     "up_share_2y": 0.5179282868525896,
+     "similar_weeks": 99,
+     "similar_up": 0.696969696969697,
+     "similar_avg": 0.02815927206970989
     }
    },
    "AMZN": {
-    "feature_date": "2026-12-16",
-    "p_up": 0.500398406374502,
-    "model_up": 0.5400599762677114,
+    "feature_date": "2026-12-17",
+    "p_up": 0.501593625498008,
+    "model_up": 0.5227689309547601,
     "source": "usual odds",
-    "p_beat": 0.4960159362549801,
-    "model_beat": 0.5047860035420608,
-    "week_from": "2026-12-17",
-    "week_to": "2026-12-23",
+    "p_beat": 0.4956175298804781,
+    "model_beat": 0.49938810390954,
+    "week_from": "2026-12-18",
+    "week_to": "2026-12-24",
     "context": {
-     "rsi": 45.053093307232785,
+     "rsi": 53.44547771311043,
      "state": "normal",
      "above_200d": true,
      "range_low": -0.0499040733636127,
      "median": -0.0006778845955646706,
      "range_high": 0.05134740011564734,
      "up_share_2y": 0.4900398406374502,
-     "similar_weeks": 455,
-     "similar_up": 0.5230769230769231,
-     "similar_avg": 0.001933891121169248
+     "similar_weeks": 456,
+     "similar_up": 0.5241228070175439,
+     "similar_avg": 0.0020039752837653097
     }
    },
    "GOOGL": {
-    "feature_date": "2026-12-16",
-    "p_up": 0.500398406374502,
-    "model_up": 0.5407326319493233,
+    "feature_date": "2026-12-17",
+    "p_up": 0.501593625498008,
+    "model_up": 0.5240325574548534,
     "source": "usual odds",
-    "p_beat": 0.4960159362549801,
-    "model_beat": 0.5105854627971,
-    "week_from": "2026-12-17",
-    "week_to": "2026-12-23",
+    "p_beat": 0.4956175298804781,
+    "model_beat": 0.5059962591147038,
+    "week_from": "2026-12-18",
+    "week_to": "2026-12-24",
     "context": {
-     "rsi": 37.240589863143434,
-     "state": "beaten down",
+     "rsi": 47.749937594358805,
+     "state": "normal",
      "above_200d": false,
-     "range_low": -0.05141921448768298,
-     "median": 0.003586804756191886,
-     "range_high": 0.05531965205639744,
+     "range_low": -0.051419136940203246,
+     "median": 0.003586719394222171,
+     "range_high": 0.055173119010564785,
      "up_share_2y": 0.5338645418326693,
-     "similar_weeks": 79,
-     "similar_up": 0.569620253164557,
-     "similar_avg": 0.007390418482080728
+     "similar_weeks": 145,
+     "similar_up": 0.5517241379310345,
+     "similar_avg": 0.007194001924040979
     }
    },
    "META": {
-    "feature_date": "2026-12-16",
-    "p_up": 0.500398406374502,
-    "model_up": 0.5286232090089822,
+    "feature_date": "2026-12-17",
+    "p_up": 0.501593625498008,
+    "model_up": 0.5071429662020259,
     "source": "usual odds",
-    "p_beat": 0.4960159362549801,
-    "model_beat": 0.49456031115510074,
-    "week_from": "2026-12-17",
-    "week_to": "2026-12-23",
+    "p_beat": 0.4956175298804781,
+    "model_beat": 0.4884089424268491,
+    "week_from": "2026-12-18",
+    "week_to": "2026-12-24",
     "context": {
-     "rsi": 58.627099470824156,
-     "state": "normal",
+     "rsi": 63.49001420399994,
+     "state": "stretched",
      "above_200d": true,
-     "range_low": -0.060579970189469486,
+     "range_low": -0.06057998655203989,
      "median": 0.00026507256653263145,
-     "range_high": 0.07236081722565288,
+     "range_high": 0.07236070579353435,
      "up_share_2y": 0.5039840637450199,
-     "similar_weeks": 321,
-     "similar_up": 0.5700934579439252,
-     "similar_avg": 0.0034489043064869183
+     "similar_weeks": 279,
+     "similar_up": 0.5448028673835126,
+     "similar_avg": 0.003991290091144361
     }
    },
    "TSLA": {
-    "feature_date": "2026-12-16",
-    "p_up": 0.500398406374502,
-    "model_up": 0.5400391112631887,
+    "feature_date": "2026-12-17",
+    "p_up": 0.501593625498008,
+    "model_up": 0.5195659252784675,
     "source": "usual odds",
-    "p_beat": 0.4960159362549801,
-    "model_beat": 0.5112049753085568,
-    "week_from": "2026-12-17",
-    "week_to": "2026-12-23",
+    "p_beat": 0.4956175298804781,
+    "model_beat": 0.5058926141523791,
+    "week_from": "2026-12-18",
+    "week_to": "2026-12-24",
     "context": {
-     "rsi": 44.49806860117786,
+     "rsi": 49.43710241565109,
      "state": "normal",
      "above_200d": false,
      "range_low": -0.07884900487772262,
@@ -3521,113 +3528,109 @@
     }
    },
    "JPM": {
-    "feature_date": "2026-12-16",
-    "p_up": 0.500398406374502,
-    "model_up": 0.5392079307295714,
+    "feature_date": "2026-12-17",
+    "p_up": 0.501593625498008,
+    "model_up": 0.5219370040920527,
     "source": "usual odds",
-    "p_beat": 0.4960159362549801,
-    "model_beat": 0.5044783167287351,
-    "week_from": "2026-12-17",
-    "week_to": "2026-12-23",
+    "p_beat": 0.4956175298804781,
+    "model_beat": 0.5014169252869987,
+    "week_from": "2026-12-18",
+    "week_to": "2026-12-24",
     "context": {
-     "rsi": 26.003447252786415,
+     "rsi": 37.22309748404485,
      "state": "beaten down",
      "above_200d": false,
-     "range_low": -0.03536302335641718,
+     "range_low": -0.035363033534808894,
      "median": 0.003923672884150187,
-     "range_high": 0.0425711369514327,
+     "range_high": 0.04257111342547912,
      "up_share_2y": 0.5557768924302788,
-     "similar_weeks": 42,
-     "similar_up": 0.6190476190476191,
-     "similar_avg": 0.010395252376698598
+     "similar_weeks": 43,
+     "similar_up": 0.6046511627906976,
+     "similar_avg": 0.01012186623742768
     }
    },
    "XOM": {
-    "feature_date": "2026-12-16",
-    "p_up": 0.500398406374502,
-    "model_up": 0.5444297724358423,
+    "feature_date": "2026-12-17",
+    "p_up": 0.501593625498008,
+    "model_up": 0.5256087535343317,
     "source": "usual odds",
-    "p_beat": 0.4960159362549801,
-    "model_beat": 0.5128004686923846,
-    "week_from": "2026-12-17",
-    "week_to": "2026-12-23",
+    "p_beat": 0.4956175298804781,
+    "model_beat": 0.5093018125717811,
+    "week_from": "2026-12-18",
+    "week_to": "2026-12-24",
     "context": {
-     "rsi": 25.78341020372038,
+     "rsi": 33.60675691844692,
      "state": "beaten down",
      "above_200d": false,
-     "range_low": -0.04493622923216638,
-     "median": 0.0071574193716561485,
-     "range_high": 0.043847826330783664,
+     "range_low": -0.04359328001103075,
+     "median": 0.007157331846146198,
+     "range_high": 0.04384802771510468,
      "up_share_2y": 0.5677290836653387,
      "similar_weeks": 91,
      "similar_up": 0.7142857142857143,
-     "similar_avg": 0.011416238038033646
+     "similar_avg": 0.011416235104408376
     }
    },
    "UNH": {
-    "feature_date": "2026-12-16",
-    "p_up": 0.500398406374502,
-    "model_up": 0.5406746563895231,
+    "feature_date": "2026-12-17",
+    "p_up": 0.501593625498008,
+    "model_up": 0.5212990008109157,
     "source": "usual odds",
-    "p_beat": 0.4960159362549801,
-    "model_beat": 0.5123508397469154,
-    "week_from": "2026-12-17",
-    "week_to": "2026-12-23",
+    "p_beat": 0.4956175298804781,
+    "model_beat": 0.5055047245664748,
+    "week_from": "2026-12-18",
+    "week_to": "2026-12-24",
     "context": {
-     "rsi": 35.61121529077617,
-     "state": "beaten down",
+     "rsi": 43.86216912067131,
+     "state": "normal",
      "above_200d": false,
-     "range_low": -0.05728774763396564,
-     "median": 0.0006229857339575817,
-     "range_high": 0.05748508761635867,
-     "up_share_2y": 0.5099601593625498,
-     "similar_weeks": 197,
-     "similar_up": 0.6192893401015228,
-     "similar_avg": 0.006677482666316391
+     "range_low": -0.05678481939980394,
+     "median": 0.0007270338122651321,
+     "range_high": 0.05748499967092513,
+     "up_share_2y": 0.5119521912350598,
+     "similar_weeks": 331,
+     "similar_up": 0.4743202416918429,
+     "similar_avg": -0.0003457463164093258
     }
    }
   },
   "record": {
    "up": {
-    "weeks": 8010,
+    "weeks": 8020,
     "from": "2023-10-02",
     "usual": {
-     "accuracy": 0.5481897627965043,
-     "brier": 0.24752047579374223
+     "accuracy": 0.5487531172069825,
+     "brier": 0.24746131588166123
     },
     "model": {
-     "accuracy": 0.5382022471910113,
-     "brier": 0.24828390867093636
+     "accuracy": 0.5391521197007482,
+     "brier": 0.2482255753838823
     },
     "champion": "usual"
    },
    "beat": {
-    "weeks": 8010,
+    "weeks": 8020,
     "from": "2023-10-02",
     "usual": {
-     "accuracy": 0.5037453183520599,
-     "brier": 0.25035514895054284
+     "accuracy": 0.5037406483790524,
+     "brier": 0.25035470612142746
     },
     "model": {
-     "accuracy": 0.5058676654182273,
-     "brier": 0.25080109030169623
+     "accuracy": 0.5059850374064838,
+     "brier": 0.2507900898429882
     },
     "champion": "usual"
    }
   },
   "live": {
    "all": {
-    "calls": 430,
-    "right": 157
+    "calls": 440,
+    "right": 164
    },
    "AAPL": {
-    "calls": 43,
+    "calls": 44,
     "right": 21,
     "last": [
-     {
-      "date": "2026-11-24",
-      "right": false
-     },
      {
       "date": "2026-11-25",
       "right": false
@@ -3662,18 +3665,18 @@
      },
      {
       "date": "2026-12-09",
+      "right": false
+     },
+     {
+      "date": "2026-12-10",
       "right": false
      }
     ]
    },
    "AMZN": {
-    "calls": 43,
-    "right": 14,
+    "calls": 44,
+    "right": 15,
     "last": [
-     {
-      "date": "2026-11-24",
-      "right": true
-     },
      {
       "date": "2026-11-25",
       "right": true
@@ -3709,17 +3712,17 @@
      {
       "date": "2026-12-09",
       "right": false
+     },
+     {
+      "date": "2026-12-10",
+      "right": true
      }
     ]
    },
    "GOOGL": {
-    "calls": 43,
-    "right": 13,
+    "calls": 44,
+    "right": 14,
     "last": [
-     {
-      "date": "2026-11-24",
-      "right": true
-     },
      {
       "date": "2026-11-25",
       "right": true
@@ -3755,17 +3758,17 @@
      {
       "date": "2026-12-09",
       "right": false
+     },
+     {
+      "date": "2026-12-10",
+      "right": true
      }
     ]
    },
    "JPM": {
-    "calls": 43,
+    "calls": 44,
     "right": 17,
     "last": [
-     {
-      "date": "2026-11-24",
-      "right": true
-     },
      {
       "date": "2026-11-25",
       "right": false
@@ -3800,18 +3803,18 @@
      },
      {
       "date": "2026-12-09",
+      "right": false
+     },
+     {
+      "date": "2026-12-10",
       "right": false
      }
     ]
    },
    "META": {
-    "calls": 43,
-    "right": 15,
+    "calls": 44,
+    "right": 16,
     "last": [
-     {
-      "date": "2026-11-24",
-      "right": true
-     },
      {
       "date": "2026-11-25",
       "right": false
@@ -3846,18 +3849,18 @@
      },
      {
       "date": "2026-12-09",
+      "right": true
+     },
+     {
+      "date": "2026-12-10",
       "right": true
      }
     ]
    },
    "MSFT": {
-    "calls": 43,
-    "right": 7,
+    "calls": 44,
+    "right": 8,
     "last": [
-     {
-      "date": "2026-11-24",
-      "right": false
-     },
      {
       "date": "2026-11-25",
       "right": false
@@ -3893,17 +3896,17 @@
      {
       "date": "2026-12-09",
       "right": false
+     },
+     {
+      "date": "2026-12-10",
+      "right": true
      }
     ]
    },
    "NVDA": {
-    "calls": 43,
-    "right": 5,
+    "calls": 44,
+    "right": 6,
     "last": [
-     {
-      "date": "2026-11-24",
-      "right": true
-     },
      {
       "date": "2026-11-25",
       "right": false
@@ -3939,17 +3942,17 @@
      {
       "date": "2026-12-09",
       "right": false
+     },
+     {
+      "date": "2026-12-10",
+      "right": true
      }
     ]
    },
    "TSLA": {
-    "calls": 43,
-    "right": 23,
+    "calls": 44,
+    "right": 24,
     "last": [
-     {
-      "date": "2026-11-24",
-      "right": true
-     },
      {
       "date": "2026-11-25",
       "right": true
@@ -3984,18 +3987,18 @@
      },
      {
       "date": "2026-12-09",
+      "right": true
+     },
+     {
+      "date": "2026-12-10",
       "right": true
      }
     ]
    },
    "UNH": {
-    "calls": 43,
-    "right": 20,
+    "calls": 44,
+    "right": 21,
     "last": [
-     {
-      "date": "2026-11-24",
-      "right": true
-     },
      {
       "date": "2026-11-25",
       "right": true
@@ -4031,17 +4034,17 @@
      {
       "date": "2026-12-09",
       "right": false
+     },
+     {
+      "date": "2026-12-10",
+      "right": true
      }
     ]
    },
    "XOM": {
-    "calls": 43,
+    "calls": 44,
     "right": 22,
     "last": [
-     {
-      "date": "2026-11-24",
-      "right": true
-     },
      {
       "date": "2026-11-25",
       "right": true
@@ -4076,6 +4079,10 @@
      },
      {
       "date": "2026-12-09",
+      "right": false
+     },
+     {
+      "date": "2026-12-10",
       "right": false
      }
     ]
