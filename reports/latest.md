@@ -1,46 +1,46 @@
 # Stock prediction lab: latest report
 
-Generated 2026-12-19 06:11 UTC.
+Generated 2026-12-22 03:20 UTC.
 
 ## Next-session calls
 
 | Rank | Stock | P(up) | Call | P(beats SPY) | vs the market | Headlines (24 h) | Mood: VADER | Mood: FinBERT |
 |---|---|---|---|---|---|---|---|---|
-| 1 | AAPL | **59.0%** | **Buy at open** | 47.0% | – | 44 | positive (+0.16) | positive (+0.05) |
-| 2 | NVDA | **53.7%** | **Buy at open** | 41.7% | – | 64 | neutral (-0.02) | negative (-0.08) |
-| 3 | JPM | **49.0%** | Stay out | 41.0% | – | 32 | negative (-0.07) | neutral (-0.02) |
-| 4 | XOM | **47.6%** | Stay out | 35.2% | – | 13 | positive (+0.19) | positive (+0.29) |
-| 5 | AMZN | **46.9%** | Stay out | 48.1% | – | 45 | positive (+0.16) | positive (+0.14) |
-| 6 | UNH | **46.4%** | Stay out | 40.0% | – | 13 | neutral (-0.01) | positive (+0.11) |
-| 7 | TSLA | **45.2%** | Stay out | 48.0% | – | 31 | neutral (+0.01) | positive (+0.20) |
-| 8 | META | **41.5%** | Stay out | 38.1% | – | 27 | positive (+0.09) | neutral (+0.03) |
-| 9 | MSFT | **40.2%** | Stay out | 37.0% | – | 40 | positive (+0.16) | positive (+0.23) |
-| 10 | GOOGL | **37.3%** | Stay out | 29.1% | – | 32 | positive (+0.05) | positive (+0.08) |
+| 1 | NVDA | **68.9%** | **Buy at open** | 64.9% | **Outperform** | 56 | neutral (+0.01) | neutral (-0.04) |
+| 2 | GOOGL | **59.9%** | **Buy at open** | 31.6% | – | 34 | positive (+0.08) | positive (+0.18) |
+| 3 | XOM | **57.9%** | **Buy at open** | 55.0% | **Outperform** | 9 | positive (+0.18) | positive (+0.21) |
+| 4 | AAPL | **55.1%** | Stay out | 57.2% | **Outperform** | 82 | neutral (+0.03) | neutral (+0.04) |
+| 5 | UNH | **52.9%** | Stay out | 39.5% | – | 9 | positive (+0.25) | negative (-0.18) |
+| 6 | TSLA | **47.5%** | Stay out | 48.7% | – | 35 | positive (+0.13) | positive (+0.07) |
+| 7 | JPM | **47.2%** | Stay out | 45.9% | – | 26 | positive (+0.15) | neutral (-0.03) |
+| 8 | MSFT | **44.6%** | Stay out | 40.9% | – | 36 | neutral (+0.01) | negative (-0.09) |
+| 9 | AMZN | **43.1%** | Stay out | 51.3% | – | 60 | positive (+0.12) | positive (+0.18) |
+| 10 | META | **31.3%** | Stay out | 32.9% | – | 32 | positive (+0.14) | positive (+0.11) |
 
 Every model's probability:
 
 | Stock | P(up): logistic, price only | P(up): logistic, all sources (VADER) | P(up): logistic, all sources (FinBERT) | P(beats SPY): logistic, all sources (VADER) | P(up): gradient boosting | P(beats SPY): gradient boosting | P(up): ensemble | P(beats SPY): ensemble |
 |---|---|---|---|---|---|---|---|---|
-| AAPL | 61.1% | 58.9% | 59.0% | 47.0% | 57.6% | 50.2% | 58.2% | 48.6% |
-| AMZN | 47.6% | 49.1% | 46.9% | 48.1% | 54.1% | 49.7% | 51.6% | 48.9% |
-| GOOGL | 38.7% | 34.8% | 37.3% | 29.1% | 44.9% | 48.9% | 39.8% | 39.0% |
-| JPM | 49.8% | 47.8% | 49.0% | 41.0% | 58.3% | 49.6% | 53.1% | 45.3% |
-| META | 46.4% | 41.0% | 41.5% | 38.1% | 61.3% | 53.7% | 51.2% | 45.9% |
-| MSFT | 49.1% | 41.0% | 40.2% | 37.0% | 56.6% | 50.2% | 48.8% | 43.6% |
-| NVDA | 56.0% | 53.3% | 53.7% | 41.7% | 44.5% | 49.4% | 48.9% | 45.5% |
-| TSLA | 52.8% | 44.9% | 45.2% | 48.0% | 53.1% | 48.9% | 49.0% | 48.5% |
-| UNH | 50.7% | 45.7% | 46.4% | 40.0% | 56.7% | 51.8% | 51.2% | 45.9% |
-| XOM | 48.3% | 47.7% | 47.6% | 35.2% | 56.9% | 50.2% | 52.3% | 42.7% |
+| AAPL | 56.2% | 58.1% | 55.1% | 57.2% | 46.9% | 49.4% | 52.5% | 53.3% |
+| AMZN | 46.2% | 49.9% | 43.1% | 51.3% | 48.0% | 49.2% | 49.0% | 50.3% |
+| GOOGL | 60.4% | 54.7% | 59.9% | 31.6% | 52.8% | 48.7% | 53.7% | 40.1% |
+| JPM | 51.7% | 48.0% | 47.2% | 45.9% | 49.1% | 49.4% | 48.6% | 47.6% |
+| META | 41.3% | 30.3% | 31.3% | 32.9% | 50.4% | 48.7% | 40.3% | 40.8% |
+| MSFT | 52.9% | 45.6% | 44.6% | 40.9% | 47.9% | 49.2% | 46.7% | 45.1% |
+| NVDA | 70.3% | 68.1% | 68.9% | 64.9% | 50.9% | 49.6% | 59.5% | 57.3% |
+| TSLA | 53.4% | 47.7% | 47.5% | 48.7% | 50.5% | 49.0% | 49.1% | 48.9% |
+| UNH | 49.5% | 53.6% | 52.9% | 39.5% | 53.5% | 49.5% | 53.5% | 44.5% |
+| XOM | 53.6% | 57.9% | 57.9% | 55.0% | 48.0% | 49.4% | 53.0% | 52.2% |
 
 ## Accuracy: up or down?
 
 | | Predictions | Accuracy | 95% range | Always up | Same as today | Beats baselines? | Brier |
 |---|---|---|---|---|---|---|---|
-| Live, logistic, price only | 580 | **50.7%** | 46.6%–54.8% | 45.5% | 52.2% | no | 0.2528 |
-| Live, logistic, all sources (VADER) | 580 | **52.1%** | 48.0%–56.1% | 45.5% | 52.2% | no | 0.2547 |
-| Live, logistic, all sources (FinBERT) | 580 | **52.9%** | 48.9%–57.0% | 45.5% | 52.2% | no | 0.2539 |
-| Live, gradient boosting | 580 | **49.0%** | 44.9%–53.0% | 45.5% | 52.2% | no | 0.2550 |
-| Live, ensemble | 580 | **50.9%** | 46.8%–54.9% | 45.5% | 52.2% | no | 0.2518 |
+| Live, logistic, price only | 590 | **50.7%** | 46.6%–54.7% | 45.6% | 52.0% | no | 0.2526 |
+| Live, logistic, all sources (VADER) | 590 | **52.0%** | 48.0%–56.1% | 45.6% | 52.0% | no | 0.2541 |
+| Live, logistic, all sources (FinBERT) | 590 | **52.9%** | 48.9%–56.9% | 45.6% | 52.0% | no | 0.2533 |
+| Live, gradient boosting | 590 | **49.3%** | 45.3%–53.4% | 45.6% | 52.0% | no | 0.2546 |
+| Live, ensemble | 590 | **51.5%** | 47.5%–55.6% | 45.6% | 52.0% | no | 0.2514 |
 | Historical replay, logistic, price only | 10,368 | **50.9%** | 50.0%–51.9% | 52.2% | 49.7% | no | 0.2524 |
 | Historical replay, logistic, all sources (VADER) | 10,368 | **50.4%** | 49.4%–51.3% | 52.2% | 49.7% | no | 0.2544 |
 | Historical replay, logistic, all sources (FinBERT) | 10,368 | **50.4%** | 49.4%–51.3% | 52.2% | 49.7% | no | 0.2544 |
@@ -51,9 +51,9 @@ Every model's probability:
 
 | | Predictions | Accuracy | 95% range | Always beats | Same as today | Beats baselines? | Brier |
 |---|---|---|---|---|---|---|---|
-| Live, logistic, all sources (VADER) | 580 | **54.8%** | 50.8%–58.9% | 45.3% | 48.3% | within noise | 0.2517 |
-| Live, gradient boosting | 580 | **51.9%** | 47.8%–56.0% | 45.3% | 48.3% | no | 0.2491 |
-| Live, ensemble | 580 | **54.7%** | 50.6%–58.7% | 45.3% | 48.3% | within noise | 0.2482 |
+| Live, logistic, all sources (VADER) | 590 | **54.7%** | 50.7%–58.8% | 45.4% | 48.0% | within noise | 0.2516 |
+| Live, gradient boosting | 590 | **52.0%** | 48.0%–56.1% | 45.4% | 48.0% | no | 0.2491 |
+| Live, ensemble | 590 | **54.6%** | 50.6%–58.6% | 45.4% | 48.0% | no | 0.2482 |
 | Historical replay, logistic, all sources (VADER) | 10,368 | **51.3%** | 50.4%–52.3% | 50.4% | 49.8% | within noise | 0.2542 |
 | Historical replay, gradient boosting | 9,778 | **50.6%** | 49.6%–51.6% | 50.5% | 49.9% | within noise | 0.2544 |
 | Historical replay, ensemble | 9,778 | **51.1%** | 50.2%–52.1% | 50.5% | 49.9% | within noise | 0.2520 |
@@ -70,29 +70,29 @@ Predictions grouped by confidence. For an honest model, the share that happened 
 
 | Predicted | Logistic, price only | Logistic, all sources (VADER) | Logistic, all sources (FinBERT) | Gradient boosting | Ensemble |
 |---|---|---|---|---|---|
-| under 40% | 47.1% (n=34) | 45.1% (n=91) | 45.7% (n=92) | 44.4% (n=9) | 40.9% (n=22) |
-| 40–45% | 48.6% (n=74) | 44.0% (n=91) | 40.0% (n=90) | 36.4% (n=66) | 36.2% (n=80) |
-| 45–48% | 40.4% (n=89) | 41.9% (n=62) | 45.6% (n=68) | 55.4% (n=83) | 48.9% (n=94) |
-| 48–50% | 42.9% (n=63) | 42.0% (n=50) | 40.7% (n=59) | 44.0% (n=84) | 48.1% (n=77) |
-| 50–52% | 49.3% (n=73) | 46.9% (n=49) | 52.8% (n=36) | 47.4% (n=97) | 42.9% (n=84) |
-| 52–55% | 43.0% (n=128) | 38.5% (n=78) | 45.9% (n=74) | 45.5% (n=112) | 52.3% (n=107) |
-| 55–60% | 51.7% (n=87) | 52.7% (n=91) | 45.6% (n=90) | 43.5% (n=85) | 45.5% (n=88) |
-| 60% or more | 40.6% (n=32) | 51.5% (n=68) | 52.1% (n=71) | 43.2% (n=44) | 39.3% (n=28) |
-| **Average gap** | **7.7 pts** | **7.7 pts** | **7.6 pts** | **8.4 pts** | **5.9 pts** |
+| under 40% | 45.7% (n=35) | 44.6% (n=92) | 45.2% (n=93) | 44.4% (n=9) | 39.1% (n=23) |
+| 40–45% | 48.6% (n=74) | 42.6% (n=94) | 39.1% (n=92) | 35.3% (n=68) | 36.2% (n=80) |
+| 45–48% | 40.7% (n=91) | 44.6% (n=65) | 47.2% (n=72) | 55.4% (n=83) | 48.9% (n=94) |
+| 48–50% | 43.9% (n=66) | 43.1% (n=51) | 41.7% (n=60) | 44.0% (n=84) | 46.2% (n=80) |
+| 50–52% | 50.0% (n=74) | 46.9% (n=49) | 52.8% (n=36) | 47.4% (n=97) | 43.7% (n=87) |
+| 52–55% | 42.6% (n=129) | 38.0% (n=79) | 45.3% (n=75) | 45.6% (n=114) | 53.2% (n=109) |
+| 55–60% | 51.1% (n=88) | 53.3% (n=92) | 46.2% (n=91) | 45.6% (n=90) | 46.1% (n=89) |
+| 60% or more | 42.4% (n=33) | 51.5% (n=68) | 52.1% (n=71) | 42.2% (n=45) | 39.3% (n=28) |
+| **Average gap** | **7.4 pts** | **7.0 pts** | **7.5 pts** | **8.4 pts** | **5.6 pts** |
 
 **Beats the market?**
 
 | Predicted | Logistic, all sources (VADER) | Gradient boosting | Ensemble |
 |---|---|---|---|
-| under 40% | 41.4% (n=87) | – | 47.1% (n=17) |
-| 40–45% | 39.3% (n=107) | 0.0% (n=1) | 38.8% (n=80) |
-| 45–48% | 42.9% (n=63) | 34.0% (n=47) | 40.5% (n=126) |
-| 48–50% | 42.0% (n=50) | 45.2% (n=230) | 44.2% (n=95) |
-| 50–52% | 50.0% (n=52) | 47.3% (n=292) | 48.3% (n=89) |
-| 52–55% | 53.5% (n=71) | 50.0% (n=10) | 48.9% (n=94) |
+| under 40% | 41.3% (n=92) | – | 44.4% (n=18) |
+| 40–45% | 39.4% (n=109) | 0.0% (n=1) | 39.0% (n=82) |
+| 45–48% | 43.8% (n=64) | 34.0% (n=47) | 40.8% (n=130) |
+| 48–50% | 42.3% (n=52) | 45.1% (n=235) | 44.9% (n=98) |
+| 50–52% | 50.0% (n=52) | 47.6% (n=296) | 48.3% (n=89) |
+| 52–55% | 53.5% (n=71) | 45.5% (n=11) | 48.9% (n=94) |
 | 55–60% | 42.5% (n=73) | – | 54.7% (n=75) |
 | 60% or more | 54.5% (n=77) | – | 25.0% (n=4) |
-| **Average gap** | **5.9 pts** | **4.5 pts** | **4.8 pts** |
+| **Average gap** | **5.7 pts** | **4.4 pts** | **4.5 pts** |
 
 ![Calibration](calibration.png)
 
@@ -102,10 +102,10 @@ Every headline is scored by both. Two ways to compare them: the live accuracy of
 
 | Scorer | Stock-days with a clear mood | Mood matched the next session | Next-session return: positive mood | negative mood | Rank correlation with return |
 |---|---|---|---|---|---|
-| VADER | 480 | 47.3% | -0.3% | -1.0% | -0.054 |
-| FinBERT | 385 | 49.9% | -0.2% | -0.2% | +0.007 |
+| VADER | 487 | 47.2% | -0.3% | -0.9% | -0.048 |
+| FinBERT | 393 | 50.1% | -0.2% | -0.2% | +0.007 |
 
-The two scorers agree on the direction of the mood on 61% of 590 stock-days with headlines.
+The two scorers agree on the direction of the mood on 61% of 600 stock-days with headlines.
 
 ## Per stock: up or down?
 
@@ -113,16 +113,16 @@ Based on live predictions.
 
 | Stock | Sessions | Logistic, price only | Logistic, all sources (VADER) | Logistic, all sources (FinBERT) | Gradient boosting | Ensemble | Always up |
 |---|---|---|---|---|---|---|---|
-| AAPL | 58 | 41.4% | 50.0% | 50.0% | 43.1% | 48.3% | 53.4% |
-| AMZN | 58 | 53.4% | 53.4% | 58.6% | 39.7% | 48.3% | 48.3% |
-| GOOGL | 58 | 58.6% | 58.6% | 56.9% | 51.7% | 67.2% | 37.9% |
-| JPM | 58 | 46.6% | 48.3% | 55.2% | 36.2% | 37.9% | 37.9% |
-| META | 58 | 50.0% | 56.9% | 55.2% | 56.9% | 55.2% | 44.8% |
-| MSFT | 58 | 41.4% | 48.3% | 48.3% | 56.9% | 43.1% | 44.8% |
-| NVDA | 58 | 55.2% | 56.9% | 56.9% | 53.4% | 55.2% | 32.8% |
-| TSLA | 58 | 53.4% | 55.2% | 55.2% | 44.8% | 53.4% | 53.4% |
-| UNH | 58 | 51.7% | 41.4% | 39.7% | 53.4% | 44.8% | 46.6% |
-| XOM | 58 | 55.2% | 51.7% | 53.4% | 53.4% | 55.2% | 55.2% |
+| AAPL | 59 | 42.4% | 50.8% | 50.8% | 44.1% | 49.2% | 54.2% |
+| AMZN | 59 | 52.5% | 52.5% | 57.6% | 40.7% | 49.2% | 49.2% |
+| GOOGL | 59 | 59.3% | 59.3% | 57.6% | 52.5% | 67.8% | 37.3% |
+| JPM | 59 | 45.8% | 47.5% | 54.2% | 37.3% | 39.0% | 39.0% |
+| META | 59 | 50.8% | 57.6% | 55.9% | 55.9% | 54.2% | 44.1% |
+| MSFT | 59 | 42.4% | 49.2% | 49.2% | 55.9% | 44.1% | 44.1% |
+| NVDA | 59 | 54.2% | 55.9% | 55.9% | 54.2% | 55.9% | 32.2% |
+| TSLA | 59 | 52.5% | 55.9% | 55.9% | 44.1% | 54.2% | 52.5% |
+| UNH | 59 | 52.5% | 40.7% | 39.0% | 54.2% | 45.8% | 47.5% |
+| XOM | 59 | 54.2% | 50.8% | 52.5% | 54.2% | 55.9% | 55.9% |
 
 ## Per stock: beats the market?
 
@@ -130,16 +130,16 @@ Based on live predictions.
 
 | Stock | Sessions | Logistic, all sources (VADER) | Gradient boosting | Ensemble | Always beats |
 |---|---|---|---|---|---|
-| AAPL | 58 | 56.9% | 44.8% | 60.3% | 60.3% |
-| AMZN | 58 | 55.2% | 55.2% | 55.2% | 50.0% |
-| GOOGL | 58 | 55.2% | 55.2% | 53.4% | 39.7% |
-| JPM | 58 | 46.6% | 51.7% | 44.8% | 39.7% |
-| META | 58 | 55.2% | 46.6% | 51.7% | 36.2% |
-| MSFT | 58 | 53.4% | 46.6% | 53.4% | 43.1% |
-| NVDA | 58 | 51.7% | 46.6% | 51.7% | 34.5% |
-| TSLA | 58 | 53.4% | 62.1% | 55.2% | 53.4% |
-| UNH | 58 | 58.6% | 56.9% | 58.6% | 43.1% |
-| XOM | 58 | 62.1% | 53.4% | 62.1% | 53.4% |
+| AAPL | 59 | 55.9% | 45.8% | 59.3% | 61.0% |
+| AMZN | 59 | 54.2% | 54.2% | 54.2% | 50.8% |
+| GOOGL | 59 | 55.9% | 55.9% | 54.2% | 39.0% |
+| JPM | 59 | 45.8% | 50.8% | 44.1% | 40.7% |
+| META | 59 | 55.9% | 45.8% | 52.5% | 35.6% |
+| MSFT | 59 | 54.2% | 45.8% | 54.2% | 42.4% |
+| NVDA | 59 | 52.5% | 47.5% | 52.5% | 33.9% |
+| TSLA | 59 | 54.2% | 62.7% | 55.9% | 52.5% |
+| UNH | 59 | 57.6% | 57.6% | 57.6% | 44.1% |
+| XOM | 59 | 61.0% | 54.2% | 61.0% | 54.2% |
 
 ## Paper trading (simulated from prices)
 
@@ -149,21 +149,21 @@ Hypothetical: each session a strategy buys, at the open, the (up to) 3 stocks it
 
 | Strategy | Sessions | Total return | Per year | Sharpe | Winning days |
 |---|---|---|---|---|---|
-| Top 3 by logistic, price only | 1,095 | +21.6% | +4.6% | 0.32 | 50.2% |
-| Top 3 by logistic, all sources (VADER) | 1,095 | +15.5% | +3.4% | 0.27 | 50.0% |
-| Top 3 by logistic, all sources (FinBERT) | 1,095 | +17.5% | +3.8% | 0.29 | 49.9% |
-| Top 3 by gradient boosting | 1,036 | +43.8% | +9.2% | 0.55 | 36.6% |
-| Top 3 by ensemble | 1,036 | +1.0% | +0.2% | 0.11 | 45.6% |
-| Buy every stock, every session | 1,095 | -18.0% | -4.5% | -0.17 | 51.9% |
+| Top 3 by logistic, price only | 1,096 | +20.2% | +4.3% | 0.31 | 50.2% |
+| Top 3 by logistic, all sources (VADER) | 1,096 | +15.0% | +3.3% | 0.26 | 49.9% |
+| Top 3 by logistic, all sources (FinBERT) | 1,096 | +17.0% | +3.7% | 0.28 | 49.8% |
+| Top 3 by gradient boosting | 1,037 | +46.7% | +9.8% | 0.57 | 36.6% |
+| Top 3 by ensemble | 1,037 | +1.8% | +0.4% | 0.12 | 45.6% |
+| Buy every stock, every session | 1,096 | -18.3% | -4.5% | -0.17 | 51.8% |
 
 **Beats the market (market-neutral)**
 
 | Strategy | Sessions | Total return | Per year | Sharpe | Winning days |
 |---|---|---|---|---|---|
-| Top 3 by logistic, all sources (VADER) | 1,095 | -29.4% | -7.7% | -0.48 | 46.8% |
-| Top 3 by gradient boosting | 1,036 | -42.8% | -12.7% | -0.79 | 38.1% |
-| Top 3 by ensemble | 1,036 | -17.8% | -4.7% | -0.22 | 46.2% |
-| Every stock minus SPY | 1,095 | -58.6% | -18.4% | -2.64 | 41.7% |
+| Top 3 by logistic, all sources (VADER) | 1,096 | -29.4% | -7.7% | -0.48 | 46.8% |
+| Top 3 by gradient boosting | 1,037 | -43.1% | -12.8% | -0.80 | 38.1% |
+| Top 3 by ensemble | 1,037 | -17.8% | -4.7% | -0.22 | 46.2% |
+| Every stock minus SPY | 1,096 | -58.8% | -18.4% | -2.65 | 41.7% |
 
 ![Paper trading](paper_trading.png)
 
@@ -176,33 +176,35 @@ No paper orders yet. Connect an Alpaca paper account (see the README) and the ch
 | Source | Calls ok | Failed | Items | Note |
 |---|---|---|---|---|
 | alpaca | 0 | 0 | 0 | skipped: set ALPACA_API_KEY and ALPACA_SECRET_KEY to enable |
-| analysts | 10 | 0 | 7762 |  |
+| analysts | 10 | 0 | 7835 |  |
 | earnings | 10 | 0 | 400 |  |
-| finbert | 10 | 0 | 213 |  |
+| finbert | 10 | 0 | 940 |  |
 | finnhub | 0 | 0 | 0 | skipped: set FINNHUB_API_KEY to enable |
 | fred | 0 | 1 | 0 | ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20) |
-| google_news | 10 | 0 | 1000 |  |
+| google_news | 10 | 0 | 992 |  |
 | macro_yahoo | 1 | 0 | 1090 |  |
 | major_news | 10 | 0 | 1000 |  |
+| options | 10 | 0 | 20 |  |
 | prices | 11 | 0 | 11957 |  |
 | reddit | 0 | 0 | 0 | skipped: set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to enable |
 | sec_filings | 0 | 0 | 0 | skipped: set SEC_USER_AGENT to enable |
-| yahoo_rss | 10 | 0 | 162 |  |
+| stocktwits | 10 | 0 | 299 |  |
+| yahoo_rss | 10 | 0 | 190 |  |
 
 ## This run, per stock
 
 | Stock | Status | Data through | History replayed | Scored today | Headlines (24 h) |
 |---|---|---|---|---|---|
-| AAPL | ok | 2026-12-18 | 0 | 0 | 0 |
-| MSFT | ok | 2026-12-18 | 0 | 0 | 0 |
-| NVDA | ok | 2026-12-18 | 0 | 0 | 0 |
-| AMZN | ok | 2026-12-18 | 0 | 0 | 0 |
-| GOOGL | ok | 2026-12-18 | 0 | 0 | 0 |
-| META | ok | 2026-12-18 | 0 | 0 | 0 |
-| TSLA | ok | 2026-12-18 | 0 | 0 | 0 |
-| JPM | ok | 2026-12-18 | 0 | 0 | 0 |
-| XOM | ok | 2026-12-18 | 0 | 0 | 0 |
-| UNH | ok | 2026-12-18 | 0 | 0 | 0 |
+| AAPL | ok | 2026-12-21 | 0 | 8 | 82 |
+| MSFT | ok | 2026-12-21 | 0 | 8 | 36 |
+| NVDA | ok | 2026-12-21 | 0 | 8 | 56 |
+| AMZN | ok | 2026-12-21 | 0 | 8 | 60 |
+| GOOGL | ok | 2026-12-21 | 0 | 8 | 34 |
+| META | ok | 2026-12-21 | 0 | 8 | 32 |
+| TSLA | ok | 2026-12-21 | 0 | 8 | 35 |
+| JPM | ok | 2026-12-21 | 0 | 8 | 26 |
+| XOM | ok | 2026-12-21 | 0 | 8 | 9 |
+| UNH | ok | 2026-12-21 | 0 | 8 | 9 |
 
 ---
 
