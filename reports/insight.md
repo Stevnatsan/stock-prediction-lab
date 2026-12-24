@@ -1,6 +1,6 @@
 # Market insight
 
-Generated 2026-12-24 02:37 UTC. Plain-language snapshot of each stock. Describes what has happened; it is not a forecast or advice.
+Generated 2026-12-24 07:26 UTC. Plain-language snapshot of each stock. Describes what has happened; it is not a forecast or advice.
 
 ## The market (SPY) · $734.44 on 2026-12-23
 
@@ -15,7 +15,7 @@ Generated 2026-12-24 02:37 UTC. Plain-language snapshot of each stock. Describes
 | NVDA | $140.81 | +14.2% | -14.6% | -37.2% | -24.2% | -23.0% | -31.5% | -41.0% | 51% |
 | AMZN | $273.24 | +9.2% | +7.0% | +9.6% | +18.4% | +19.6% | +11.2% | -3.8% | 52% |
 | GOOGL | $289.42 | +8.8% | +2.7% | -15.4% | -7.3% | -6.3% | -14.8% | -28.0% | 50% |
-| META | $730.20 | +7.7% | +22.3% | -6.0% | +11.0% | +10.8% | +2.3% | -6.0% | 47% |
+| META | $730.22 | +7.7% | +22.3% | -6.0% | +11.0% | +10.8% | +2.3% | -6.0% | 47% |
 | TSLA | $394.02 | +8.4% | +2.2% | +4.3% | -12.4% | -19.4% | -27.8% | -18.9% | 46% |
 | JPM | $308.99 | +5.8% | -2.4% | -8.3% | -2.3% | -2.5% | -11.0% | -15.0% | 52% |
 | XOM | $159.18 | +8.4% | +1.5% | -1.2% | +35.8% | +38.3% | +29.9% | -14.5% | 50% |
@@ -28,14 +28,14 @@ Generated 2026-12-24 02:37 UTC. Plain-language snapshot of each stock. Describes
 - A typical day moves it about 1.0%. Lately it is about as jumpy as its usual year (21% vs 25% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 18 percentage points.
 - It is close to its 1-year high of $358.54 (-4.5%).
-- News mood over the last week: mixed (585 headlines).
+- News mood over the last week: mixed (600 headlines).
 - The models give 50% odds the next session closes above its open (a slight lean to fall). On this stock they were right 49.2% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
 
-- 2026-12-22: Apple (AAPL): iPhone, Wearables, and Mac Sales Beat Expectations Ahead of Major Launch Cycle
-- 2026-12-23: Is Apple (AAPL) Fully Valued As AI Devices And Services Lift Sentiment?
-- 2026-12-22: Apple Has Left Nvidia Behind in 2026. Is the AI King Losing Its Crown?
+- 2026-12-24: AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside
+- 2026-12-24: AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside - TradingView
+- 2026-12-24: AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside - Stocktwits
 
 ## MSFT · $460.21 on 2026-12-23
 
@@ -44,7 +44,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.4%. Lately it is about as jumpy as its usual year (38% vs 35% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 13 percentage points.
 - It sits 17% below its 1-year high of $554.73.
-- News mood over the last week: negative (478 headlines).
+- News mood over the last week: negative (469 headlines).
 - The models give 50% odds the next session closes above its open (a slight lean to rise). On this stock they were right 52.5% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -82,8 +82,8 @@ Headlines with the strongest tone this week:
 Headlines with the strongest tone this week:
 
 - 2026-12-23: Judge blocks NYC from enforcing delivery driver protection law (AMZN) - Seeking Alpha
-- 2026-12-23: Why Is Amazon Stock Up? AMZN Rises 1.2% to $272.83 (Dec 22) - Gotrade
 - 2026-12-23: Rep. Jared Moskowitz Trims Amazon.com Holdings, Selling Up To $250,000 - Benzinga
+- 2026-12-24: New York Liberty general manager arrested on charge of taking Amazon driver's phone after argument - AP News
 
 ## GOOGL · $289.42 on 2026-12-23
 
@@ -92,7 +92,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.2%. Lately it is about as jumpy as its usual year (42% vs 35% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 15 percentage points.
 - It sits 28% below its 1-year high of $401.81.
-- News mood over the last week: mixed (492 headlines).
+- News mood over the last week: mixed (493 headlines).
 - The models give 50% odds the next session closes above its open (a slight lean to fall). On this stock they were right 58.3% of the time over the last 120 sessions, a meaningful edge, if it lasts.
 
 Headlines with the strongest tone this week:
@@ -101,21 +101,21 @@ Headlines with the strongest tone this week:
 - 2026-12-22: Wall Street Is Piling Into Alphabet Stock: Up 10.5% in 4 Days on Gemini Helium - 24/7 Wall St.
 - 2026-12-22: ‘I Think It’s a Real Good Spec,’ Says Jim Cramer. Google-Backed TeraWulf Just Fell 5% and Sits Near the Bottom of Its Range - The Globe and Mail
 
-## META · $730.20 on 2026-12-23
+## META · $730.22 on 2026-12-23
 
 - Uptrend: the price is above its 50-day and 200-day averages, and the shorter one is above the longer one.
 - Neither overbought nor oversold (RSI 68, normal range 30 to 70).
 - A typical day moves it about 1.6%. Lately it is about as jumpy as its usual year (38% vs 44% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 2 percentage points.
 - It is close to its 1-year high of $777.00 (-6.0%).
-- News mood over the last week: mixed (542 headlines).
+- News mood over the last week: negative (558 headlines).
 - The models give 47% odds the next session closes above its open (a slight lean to fall). On this stock they were right 47.5% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
 
+- 2026-12-24: Why Is Meta Stock Down? Shares Fall 0.2% to $730.22 (Dec 23) - Gotrade
 - 2026-12-23: Meta and SpaceX Just Scored Big Wins Against One of AI's Biggest Headwinds
 - 2026-12-23: Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
-- 2026-12-23: Why Is Meta Stock Up? 5 Straight Gains Despite a Target Cut - FinanceFeeds
 
 ## TSLA · $394.02 on 2026-12-23
 
@@ -124,7 +124,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.6%. Lately it is about as jumpy as its usual year (56% vs 48% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 28 percentage points.
 - It sits 19% below its 1-year high of $485.56.
-- News mood over the last week: negative (488 headlines).
+- News mood over the last week: negative (495 headlines).
 - The models give 46% odds the next session closes above its open (a slight lean to fall). On this stock they were right 59.2% of the time over the last 120 sessions, a meaningful edge, if it lasts.
 
 Headlines with the strongest tone this week:
@@ -140,7 +140,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (23% vs 23% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 11 percentage points.
 - It sits 15% below its 1-year high of $363.37.
-- News mood over the last week: mixed (300 headlines).
+- News mood over the last week: mixed (295 headlines).
 - The models give 52% odds the next session closes above its open (a slight lean to rise). On this stock they were right 46.7% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -156,7 +156,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (28% vs 28% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 30 percentage points.
 - It sits 14% below its 1-year high of $186.08.
-- News mood over the last week: positive (135 headlines).
+- News mood over the last week: positive (133 headlines).
 - The models give 50% odds the next session closes above its open (a slight lean to fall). On this stock they were right 54.2% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
@@ -172,7 +172,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.2%. Lately it is calmer than its usual year (24% vs 36% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 1 percentage points.
 - It sits 20% below its 1-year high of $430.90.
-- News mood over the last week: negative (197 headlines).
+- News mood over the last week: mixed (193 headlines).
 - The models give 51% odds the next session closes above its open (a slight lean to rise). On this stock they were right 50.8% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
