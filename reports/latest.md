@@ -1,6 +1,6 @@
 # Stock prediction lab: latest report
 
-Generated 2026-12-25 02:34 UTC.
+Generated 2026-12-25 07:40 UTC.
 
 ## Next-session calls
 
@@ -152,7 +152,7 @@ Hypothetical: each session a strategy buys, at the open, the (up to) 3 stocks it
 | Top 3 by logistic, price only | 1,099 | +21.3% | +4.5% | 0.32 | 50.2% |
 | Top 3 by logistic, all sources (VADER) | 1,099 | +16.2% | +3.5% | 0.27 | 50.0% |
 | Top 3 by logistic, all sources (FinBERT) | 1,099 | +18.5% | +4.0% | 0.30 | 50.0% |
-| Top 3 by gradient boosting | 1,040 | +42.7% | +9.0% | 0.54 | 36.5% |
+| Top 3 by gradient boosting | 1,040 | +41.5% | +8.8% | 0.53 | 36.7% |
 | Top 3 by ensemble | 1,040 | +2.1% | +0.5% | 0.12 | 45.7% |
 | Buy every stock, every session | 1,099 | -17.5% | -4.3% | -0.16 | 51.9% |
 
@@ -161,8 +161,8 @@ Hypothetical: each session a strategy buys, at the open, the (up to) 3 stocks it
 | Strategy | Sessions | Total return | Per year | Sharpe | Winning days |
 |---|---|---|---|---|---|
 | Top 3 by logistic, all sources (VADER) | 1,099 | -30.3% | -7.9% | -0.50 | 46.7% |
-| Top 3 by gradient boosting | 1,040 | -42.7% | -12.6% | -0.79 | 38.0% |
-| Top 3 by ensemble | 1,040 | -19.1% | -5.0% | -0.25 | 46.1% |
+| Top 3 by gradient boosting | 1,040 | -43.1% | -12.8% | -0.80 | 38.0% |
+| Top 3 by ensemble | 1,040 | -19.2% | -5.0% | -0.25 | 46.1% |
 | Every stock minus SPY | 1,099 | -59.0% | -18.5% | -2.67 | 41.6% |
 
 ![Paper trading](paper_trading.png)
@@ -178,33 +178,31 @@ No paper orders yet. Connect an Alpaca paper account (see the README) and the ch
 | alpaca | 0 | 0 | 0 | skipped: set ALPACA_API_KEY and ALPACA_SECRET_KEY to enable |
 | analysts | 10 | 0 | 7762 |  |
 | earnings | 10 | 0 | 400 |  |
-| finbert | 10 | 0 | 525 |  |
+| finbert | 9 | 0 | 102 |  |
 | finnhub | 0 | 0 | 0 | skipped: set FINNHUB_API_KEY to enable |
 | fred | 0 | 1 | 0 | ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20) |
 | google_news | 10 | 0 | 1004 |  |
-| macro_yahoo | 1 | 0 | 1090 |  |
+| macro_yahoo | 1 | 0 | 1089 |  |
 | major_news | 10 | 0 | 999 |  |
-| options | 10 | 0 | 20 |  |
-| prices | 11 | 0 | 11957 |  |
+| prices | 11 | 0 | 11946 |  |
 | reddit | 0 | 0 | 0 | skipped: set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to enable |
 | sec_filings | 0 | 0 | 0 | skipped: set SEC_USER_AGENT to enable |
-| stocktwits | 10 | 0 | 300 |  |
-| yahoo_rss | 10 | 0 | 190 |  |
+| yahoo_rss | 10 | 0 | 192 |  |
 
 ## This run, per stock
 
 | Stock | Status | Data through | History replayed | Scored today | Headlines (24 h) |
 |---|---|---|---|---|---|
-| AAPL | ok | 2026-12-24 | 0 | 8 | 29 |
-| MSFT | ok | 2026-12-24 | 0 | 8 | 33 |
-| NVDA | ok | 2026-12-24 | 0 | 8 | 71 |
-| AMZN | ok | 2026-12-24 | 0 | 8 | 48 |
-| GOOGL | ok | 2026-12-24 | 0 | 8 | 37 |
-| META | ok | 2026-12-24 | 0 | 8 | 42 |
-| TSLA | ok | 2026-12-24 | 0 | 8 | 32 |
-| JPM | ok | 2026-12-24 | 0 | 8 | 14 |
-| XOM | ok | 2026-12-24 | 0 | 8 | 11 |
-| UNH | ok | 2026-12-24 | 0 | 8 | 7 |
+| AAPL | ok | 2026-12-24 | 0 | 0 | 0 |
+| MSFT | ok | 2026-12-24 | 0 | 0 | 0 |
+| NVDA | ok | 2026-12-24 | 0 | 0 | 0 |
+| AMZN | ok | 2026-12-24 | 0 | 0 | 0 |
+| GOOGL | ok | 2026-12-24 | 0 | 0 | 0 |
+| META | ok | 2026-12-24 | 0 | 0 | 0 |
+| TSLA | ok | 2026-12-24 | 0 | 0 | 0 |
+| JPM | ok | 2026-12-24 | 0 | 0 | 0 |
+| XOM | ok | 2026-12-24 | 0 | 0 | 0 |
+| UNH | ok | 2026-12-24 | 0 | 0 | 0 |
 
 ---
 
