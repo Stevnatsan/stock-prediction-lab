@@ -1,6 +1,6 @@
 # Market insight
 
-Generated 2026-12-29 04:13 UTC. Plain-language snapshot of each stock. Describes what has happened; it is not a forecast or advice.
+Generated 2026-12-29 08:19 UTC. Plain-language snapshot of each stock. Describes what has happened; it is not a forecast or advice.
 
 ## The market (SPY) · $738.58 on 2026-12-28
 
@@ -28,7 +28,7 @@ Generated 2026-12-29 04:13 UTC. Plain-language snapshot of each stock. Describes
 - A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (21% vs 25% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 18 percentage points.
 - It is close to its 1-year high of $358.54 (-4.1%).
-- News mood over the last week: negative (463 headlines).
+- News mood over the last week: negative (467 headlines).
 - The models give 47% odds the next session closes above its open (a slight lean to fall). On this stock they were right 49.2% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -44,14 +44,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.4%. Lately it is about as jumpy as its usual year (38% vs 35% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 12 percentage points.
 - It sits 16% below its 1-year high of $554.73.
-- News mood over the last week: mixed (290 headlines).
+- News mood over the last week: mixed (288 headlines).
 - The models give 54% odds the next session closes above its open (a slight lean to rise). On this stock they were right 51.7% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
 
 - 2026-12-25: Microsoft Stock (MSFT) Down 3.5% in 2026; $1,000 Is Now $965 - FourWeekMBA
 - 2026-12-29: Microsoft (MSFT) Down 0.6%: GF Value $615.94 vs $463.73 - GuruFocus
-- 2026-12-25: Opinion: OpenAI May “Have to Accept the Valuation of $700 Billion” Instead of $1.25 Trillion. Microsoft’s Stake Shrinks With It
+- 2026-12-28: Microsoft Stock Dips Amid SpaceX Spending Forecast: What's Going On? - Microsoft (NASDAQ:MSFT) - Benzinga
 
 ## NVDA · $141.85 on 2026-12-28
 
@@ -60,14 +60,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 2.5%. Lately it is choppier than its usual year (70% vs 55% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 33 percentage points.
 - It sits 41% below its 1-year high of $238.86.
-- News mood over the last week: negative (521 headlines).
+- News mood over the last week: negative (528 headlines).
 - The models give 56% odds the next session closes above its open (a slight lean to rise). On this stock they were right 55.8% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
 
-- 2026-12-28: Cathie Wood's Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount - 24/7 Wall St.
-- 2026-12-28: Cathie Wood’s Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount - The Globe and Mail
-- 2026-12-28: Cathie Wood’s Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount - Yahoo Finance
+- 2026-12-28: Nvidia Stock Is Down 41% From Its Peak. Here's the Price I'd Start Buying More. - The Motley Fool
+- 2026-12-28: Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why - Yahoo Finance
+- 2026-12-29: S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus
 
 ## AMZN · $274.04 on 2026-12-28
 
@@ -76,7 +76,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.5%. Lately it is calmer than its usual year (24% vs 35% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 10 percentage points.
 - It is close to its 1-year high of $284.02 (-3.5%).
-- News mood over the last week: mixed (463 headlines).
+- News mood over the last week: mixed (472 headlines).
 - The models give 53% odds the next session closes above its open (a slight lean to rise). On this stock they were right 48.3% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -92,7 +92,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.2%. Lately it is about as jumpy as its usual year (41% vs 35% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 16 percentage points.
 - It sits 28% below its 1-year high of $401.81.
-- News mood over the last week: mixed (461 headlines).
+- News mood over the last week: mixed (479 headlines).
 - The models give 53% odds the next session closes above its open (a slight lean to rise). On this stock they were right 58.3% of the time over the last 120 sessions, a meaningful edge, if it lasts.
 
 Headlines with the strongest tone this week:
@@ -108,14 +108,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.5%. Lately it is about as jumpy as its usual year (37% vs 44% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 1 percentage points.
 - It is close to its 1-year high of $777.00 (-6.2%).
-- News mood over the last week: negative (561 headlines).
+- News mood over the last week: negative (591 headlines).
 - The models give 49% odds the next session closes above its open (a slight lean to fall). On this stock they were right 46.7% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
 
 - 2026-12-24: Google, Meta and Amazon Stocks in Focus as Citi Predicts 2027 AI Agent Boom - Stocks Down Under
 - 2026-12-28: Meta Platforms (NASDAQ:META) Stock Falls 1.1% - Should You Sell? - MarketBeat
-- 2026-12-24: Investor Sentiment Lifted Meta Platforms (META) Shares Following Rapid Adoption of Muse AI Agent
+- 2026-12-25: Meta Stock (META) Is Up 11.6% in 2026, 5.2% Below Its High - FourWeekMBA
 
 ## TSLA · $385.83 on 2026-12-28
 
@@ -124,7 +124,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.8%. Lately it is about as jumpy as its usual year (53% vs 48% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 29 percentage points.
 - It sits 19% below its 1-year high of $475.19.
-- News mood over the last week: mixed (324 headlines).
+- News mood over the last week: mixed (328 headlines).
 - The models give 48% odds the next session closes above its open (a slight lean to fall). On this stock they were right 60.0% of the time over the last 120 sessions, a meaningful edge, if it lasts.
 
 Headlines with the strongest tone this week:
@@ -140,7 +140,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 0.8%. Lately it is about as jumpy as its usual year (22% vs 23% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 12 percentage points.
 - It sits 14% below its 1-year high of $363.37.
-- News mood over the last week: mixed (161 headlines).
+- News mood over the last week: mixed (162 headlines).
 - The models give 57% odds the next session closes above its open (a slight lean to rise). On this stock they were right 47.5% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -172,7 +172,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.2%. Lately it is calmer than its usual year (24% vs 36% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 3 percentage points.
 - It sits 18% below its 1-year high of $430.90.
-- News mood over the last week: positive (90 headlines).
+- News mood over the last week: positive (94 headlines).
 - The models give 50% odds the next session closes above its open (a slight lean to rise). On this stock they were right 51.7% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
