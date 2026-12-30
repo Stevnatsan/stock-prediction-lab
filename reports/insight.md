@@ -1,6 +1,6 @@
 # Market insight
 
-Generated 2026-12-30 02:42 UTC. Plain-language snapshot of each stock. Describes what has happened; it is not a forecast or advice.
+Generated 2026-12-30 07:54 UTC. Plain-language snapshot of each stock. Describes what has happened; it is not a forecast or advice.
 
 ## The market (SPY) · $736.27 on 2026-12-29
 
@@ -28,7 +28,7 @@ Generated 2026-12-30 02:42 UTC. Plain-language snapshot of each stock. Describes
 - A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (20% vs 25% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 18 percentage points.
 - It is close to its 1-year high of $358.54 (-4.2%).
-- News mood over the last week: mixed (430 headlines).
+- News mood over the last week: mixed (442 headlines).
 - The models give 46% odds the next session closes above its open (a slight lean to fall). On this stock they were right 50.0% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -44,7 +44,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.4%. Lately it is about as jumpy as its usual year (38% vs 35% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 12 percentage points.
 - It sits 17% below its 1-year high of $554.73.
-- News mood over the last week: mixed (286 headlines).
+- News mood over the last week: mixed (292 headlines).
 - The models give 49% odds the next session closes above its open (a slight lean to fall). On this stock they were right 50.8% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -60,14 +60,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 2.5%. Lately it is choppier than its usual year (70% vs 55% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 34 percentage points.
 - It sits 41% below its 1-year high of $238.86.
-- News mood over the last week: mixed (530 headlines).
+- News mood over the last week: mixed (555 headlines).
 - The models give 57% odds the next session closes above its open (a slight lean to rise). On this stock they were right 52.5% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
 
-- 2026-12-29: 'NVIDIA Is Rigorous About Consistent Pricing,' Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year - 24/7 Wall St.
-- 2026-12-29: ‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year - Yahoo Finance
+- 2026-12-30: Nvidia Stock (NVDA) Falls 1.2% as Chip Stocks Slide (Dec 29) - Gotrade
 - 2026-12-29: S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini — NVDA, GOOG, SBUX, SPCX, COIN In Focus
+- 2026-12-30: Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China - Yahoo Finance
 
 ## AMZN · $273.99 on 2026-12-29
 
@@ -76,14 +76,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.5%. Lately it is calmer than its usual year (24% vs 35% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 10 percentage points.
 - It is close to its 1-year high of $284.02 (-3.5%).
-- News mood over the last week: mixed (445 headlines).
+- News mood over the last week: mixed (455 headlines).
 - The models give 52% odds the next session closes above its open (a slight lean to rise). On this stock they were right 55.8% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
 
 - 2026-12-29: Amazon.com (AMZN) Down 0.1%: GF Value $263.69 vs $274.04 - GuruFocus
-- 2026-12-28: Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will) - Yahoo Finance
-- 2026-12-28: Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)
+- 2026-12-29: AMZN Stock Slips as Options Traders Turn Cautious - GuruFocus
+- 2026-12-30: Amazon.com (AMZN) Falls 0.0%, GF Value Says Overvalued - GuruFocus
 
 ## GOOGL · $285.55 on 2026-12-29
 
@@ -92,14 +92,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.2%. Lately it is about as jumpy as its usual year (32% vs 35% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 17 percentage points.
 - It sits 29% below its 1-year high of $401.81.
-- News mood over the last week: negative (506 headlines).
+- News mood over the last week: negative (547 headlines).
 - The models give 38% odds the next session closes above its open (a slight lean to fall). On this stock they were right 54.2% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
 
 - 2026-12-29: Microsoft Stock: Azure's Lead Over Google Cloud Shrinks to $2.5 Billion
-- 2026-12-29: Update: US Equities Fall for Second Day as Alphabet Slides After Google Cyberattack
-- 2026-12-29: S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini — NVDA, GOOG, SBUX, SPCX, COIN In Focus
+- 2026-12-29: Google (NASDAQ:GOOG) Stock Falls as Hacker Steals Code From Two Gemini AI Models in Major Security Breach - Stocks Down Under
+- 2026-12-30: GOOGL: Alphabet Stock Sheds 1.6% After Hacker Steals Gemini AI Code - TradingView
 
 ## META · $722.07 on 2026-12-29
 
@@ -108,7 +108,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.5%. Lately it is about as jumpy as its usual year (38% vs 44% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 1 percentage points.
 - It is close to its 1-year high of $777.00 (-7.1%).
-- News mood over the last week: negative (572 headlines).
+- News mood over the last week: negative (612 headlines).
 - The models give 43% odds the next session closes above its open (a slight lean to fall). On this stock they were right 51.7% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -124,7 +124,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.6%. Lately it is about as jumpy as its usual year (51% vs 48% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 27 percentage points.
 - It sits 16% below its 1-year high of $459.64.
-- News mood over the last week: mixed (303 headlines).
+- News mood over the last week: mixed (301 headlines).
 - The models give 43% odds the next session closes above its open (a slight lean to fall). On this stock they were right 59.2% of the time over the last 120 sessions, a meaningful edge, if it lasts.
 
 Headlines with the strongest tone this week:
@@ -156,14 +156,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (28% vs 28% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 32 percentage points.
 - It sits 12% below its 1-year high of $186.08.
-- News mood over the last week: positive (75 headlines).
+- News mood over the last week: positive (85 headlines).
 - The models give 54% odds the next session closes above its open (a slight lean to rise). On this stock they were right 55.8% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
 
 - 2026-12-29: FuelCell Energy Is Down 26% in a Month After an Earnings Miss and an ExxonMobil Patent Fight. What Will It Take to Get FCEL Stock Back to $7.50? - The Globe and Mail
+- 2026-12-29: FuelCell Energy Is Down 26% in a Month After an Earnings Miss and an ExxonMobil Patent Fight. What Will It Take to Get FCEL Stock Back to $7.50? - 24/7 Wall St.
 - 2026-12-29: FuelCell Energy Is Down 26% in a Month After an Earnings Miss and an ExxonMobil Patent Fight. What Will It Take to Get FCEL Stock Back to $7.50?
-- 2026-12-29: ExxonMobil Holdings (XOM) Up 0.8%, GF Value Says Overvalued - GuruFocus
 
 ## UNH · $353.85 on 2026-12-29
 
