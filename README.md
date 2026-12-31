@@ -7,24 +7,24 @@
 ## Live scoreboard
 
 <!-- scoreboard:start -->
-**Updated:** 2026-12-30 07:54 UTC · predictions made after the close of 2026-12-29
+**Updated:** 2026-12-31 02:41 UTC · predictions made after the close of 2026-12-30
 
 ### Next-session calls
 
-Two questions for every stock: will it close above its opening price, and will it beat the market (SPY) over the same session? Each is answered by its **champion**, the model most accurate over the last 120 sessions (now: logistic, all sources (FinBERT) and logistic, all sources (VADER)). **Buy at open** marks the (up to) 3 highest-rated stocks with P(up) ≥ 52%: the paper-trading strategy, sent to Alpaca when connected. **Outperform** marks the top 3 with P(beats SPY) ≥ 52%.
+Two questions for every stock: will it close above its opening price, and will it beat the market (SPY) over the same session? Each is answered by its **champion**, the model most accurate over the last 120 sessions (now: ensemble and logistic, all sources (VADER)). **Buy at open** marks the (up to) 3 highest-rated stocks with P(up) ≥ 52%: the paper-trading strategy, sent to Alpaca when connected. **Outperform** marks the top 3 with P(beats SPY) ≥ 52%.
 
 | Rank | Stock | P(up) | Call | P(beats SPY) | vs the market | Headlines (24 h) | Mood: VADER | Mood: FinBERT |
 |---|---|---|---|---|---|---|---|---|
-| 1 | NVDA | **57.0%** | **Buy at open** | 57.3% | **Outperform** | 84 | neutral (+0.04) | negative (-0.10) |
-| 2 | JPM | **53.9%** | **Buy at open** | 54.1% | **Outperform** | 24 | positive (+0.16) | negative (-0.10) |
-| 3 | XOM | **53.5%** | **Buy at open** | 51.6% | – | 21 | positive (+0.22) | positive (+0.15) |
-| 4 | AMZN | **51.7%** | Stay out | 49.2% | – | 47 | positive (+0.23) | neutral (-0.05) |
-| 5 | UNH | **50.7%** | Stay out | 43.3% | – | 13 | negative (-0.07) | neutral (+0.04) |
-| 6 | MSFT | **49.2%** | Stay out | 41.2% | – | 39 | positive (+0.09) | negative (-0.13) |
-| 7 | AAPL | **46.2%** | Stay out | 52.4% | **Outperform** | 34 | positive (+0.13) | neutral (-0.01) |
-| 8 | META | **43.0%** | Stay out | 45.9% | – | 35 | positive (+0.13) | negative (-0.16) |
-| 9 | TSLA | **42.7%** | Stay out | 44.8% | – | 37 | neutral (+0.04) | negative (-0.09) |
-| 10 | GOOGL | **37.8%** | Stay out | 45.4% | – | 43 | neutral (+0.02) | negative (-0.30) |
+| 1 | JPM | **53.6%** | **Buy at open** | 56.3% | **Outperform** | 25 | neutral (-0.04) | positive (+0.11) |
+| 2 | NVDA | **51.5%** | Stay out | 53.7% | **Outperform** | 84 | neutral (+0.03) | neutral (-0.03) |
+| 3 | UNH | **49.4%** | Stay out | 43.8% | – | 11 | positive (+0.12) | negative (-0.31) |
+| 4 | MSFT | **48.8%** | Stay out | 42.7% | – | 43 | neutral (+0.02) | neutral (-0.01) |
+| 5 | AMZN | **47.7%** | Stay out | 52.7% | – | 51 | positive (+0.16) | positive (+0.17) |
+| 6 | XOM | **47.4%** | Stay out | 55.1% | **Outperform** | 22 | positive (+0.28) | neutral (+0.02) |
+| 7 | GOOGL | **46.9%** | Stay out | 46.8% | – | 48 | positive (+0.09) | negative (-0.05) |
+| 8 | META | **46.8%** | Stay out | 45.8% | – | 36 | neutral (+0.04) | negative (-0.20) |
+| 9 | AAPL | **46.3%** | Stay out | 51.7% | – | 35 | positive (+0.08) | neutral (-0.03) |
+| 10 | TSLA | **44.7%** | Stay out | 49.1% | – | 33 | negative (-0.08) | negative (-0.33) |
 
 ### Which model is winning?
 
@@ -32,21 +32,21 @@ Accuracy over the last 120 sessions.
 
 | Model | Up or down? | Beats the market? |
 |---|---|---|
-| Logistic, all sources (VADER) | 51.8% | **54.1% (champion)** |
-| Logistic, all sources (FinBERT) | **52.4% (champion)** | – |
-| Logistic, price only | 50.1% | – |
-| Gradient boosting | 49.9% | 50.3% |
-| Ensemble | 52.3% | 52.7% |
+| Logistic, all sources (VADER) | 51.5% | **54.2% (champion)** |
+| Logistic, all sources (FinBERT) | 52.0% | – |
+| Logistic, price only | 49.9% | – |
+| Gradient boosting | 50.4% | 50.2% |
+| Ensemble | **52.3% (champion)** | 52.8% |
 
 ### How accurate has it been? Up or down?
 
 | | Predictions | Accuracy | 95% range | Always up | Same as today | Beats baselines? |
 |---|---|---|---|---|---|---|
-| Live, logistic, price only | 640 | **51.1%** | 47.2%–55.0% | 46.9% | 52.0% | no |
-| Live, logistic, all sources (VADER) | 640 | **51.7%** | 47.8%–55.6% | 46.9% | 52.0% | no |
-| Live, logistic, all sources (FinBERT) | 640 | **52.8%** | 48.9%–56.7% | 46.9% | 52.0% | no |
-| Live, gradient boosting | 640 | **50.2%** | 46.3%–54.0% | 46.9% | 52.0% | no |
-| Live, ensemble | 640 | **51.7%** | 47.8%–55.6% | 46.9% | 52.0% | no |
+| Live, logistic, price only | 650 | **51.1%** | 47.2%–54.9% | 46.3% | 52.2% | no |
+| Live, logistic, all sources (VADER) | 650 | **51.7%** | 47.9%–55.5% | 46.3% | 52.2% | no |
+| Live, logistic, all sources (FinBERT) | 650 | **52.6%** | 48.8%–56.5% | 46.3% | 52.2% | no |
+| Live, gradient boosting | 650 | **50.6%** | 46.8%–54.5% | 46.3% | 52.2% | no |
+| Live, ensemble | 650 | **51.8%** | 48.0%–55.7% | 46.3% | 52.2% | no |
 | Historical replay, logistic, price only | 10,368 | **50.9%** | 50.0%–51.9% | 52.2% | 49.7% | no |
 | Historical replay, logistic, all sources (VADER) | 10,368 | **50.4%** | 49.4%–51.3% | 52.2% | 49.7% | no |
 | Historical replay, logistic, all sources (FinBERT) | 10,368 | **50.4%** | 49.4%–51.3% | 52.2% | 49.7% | no |
@@ -57,9 +57,9 @@ Accuracy over the last 120 sessions.
 
 | | Predictions | Accuracy | 95% range | Always beats | Same as today | Beats baselines? |
 |---|---|---|---|---|---|---|
-| Live, logistic, all sources (VADER) | 640 | **54.7%** | 50.8%–58.5% | 45.3% | 48.3% | no |
-| Live, gradient boosting | 640 | **51.1%** | 47.2%–55.0% | 45.3% | 48.3% | no |
-| Live, ensemble | 640 | **54.4%** | 50.5%–58.2% | 45.3% | 48.3% | no |
+| Live, logistic, all sources (VADER) | 650 | **54.8%** | 50.9%–58.6% | 45.2% | 48.3% | no |
+| Live, gradient boosting | 650 | **50.8%** | 46.9%–54.6% | 45.2% | 48.3% | no |
+| Live, ensemble | 650 | **54.5%** | 50.6%–58.3% | 45.2% | 48.3% | no |
 | Historical replay, logistic, all sources (VADER) | 10,368 | **51.3%** | 50.4%–52.3% | 50.4% | 49.8% | within noise |
 | Historical replay, gradient boosting | 9,778 | **50.6%** | 49.6%–51.6% | 50.5% | 49.9% | within noise |
 | Historical replay, ensemble | 9,778 | **51.1%** | 50.2%–52.1% | 50.5% | 49.9% | within noise |
@@ -68,18 +68,18 @@ Any model has to beat simple rules: always say yes (*Always up* / *Always beats*
 
 ### Are the probabilities honest?
 
-When the champion (logistic, all sources (FinBERT)) says a stock has a given chance of rising, how often does it? Based on live predictions; on average its probabilities are off by **7.2 percentage points**.
+When the champion (ensemble) says a stock has a given chance of rising, how often does it? Based on live predictions; on average its probabilities are off by **4.3 percentage points**.
 
 | Predicted | Calls | Average prediction | Actually went up | Verdict |
 |---|---|---|---|---|
-| under 40% | 96 | 34.2% | **46.9%** | happened more often than predicted |
-| 40–45% | 98 | 42.7% | **38.8%** | honest |
-| 45–48% | 83 | 46.7% | **49.4%** | honest |
-| 48–50% | 63 | 49.0% | **42.9%** | honest |
-| 50–52% | 40 | 51.1% | **52.5%** | honest |
-| 52–55% | 82 | 53.5% | **45.1%** | honest |
-| 55–60% | 102 | 57.2% | **49.0%** | honest |
-| 60% or more | 76 | 64.7% | **53.9%** | happened less often than predicted |
+| under 40% | 23 | 36.8% | **39.1%** | honest |
+| 40–45% | 83 | 42.9% | **37.3%** | honest |
+| 45–48% | 105 | 46.5% | **45.7%** | honest |
+| 48–50% | 95 | 49.1% | **49.5%** | honest |
+| 50–52% | 97 | 50.9% | **44.3%** | honest |
+| 52–55% | 123 | 53.5% | **52.8%** | honest |
+| 55–60% | 96 | 57.0% | **49.0%** | honest |
+| 60% or more | 28 | 62.8% | **39.3%** | happened less often than predicted |
 
 ![Rolling accuracy](reports/rolling_accuracy.png)
 
