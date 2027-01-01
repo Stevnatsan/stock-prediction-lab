@@ -1,115 +1,115 @@
 # Market insight
 
-Generated 2026-12-31 07:57 UTC. Plain-language snapshot of each stock. Describes what has happened; it is not a forecast or advice.
+Generated 2027-01-01 02:44 UTC. Plain-language snapshot of each stock. Describes what has happened; it is not a forecast or advice.
 
-## The market (SPY) · $729.61 on 2026-12-30
+## The market (SPY) · $723.41 on 2026-12-31
 
-- Long-term trend is down (below the 200-day average), with some recent recovery.
+- Downtrend: the price is below its 50-day and 200-day averages, and the shorter one is below the longer one.
 - A typical day moves it about 0.6%. Lately it is choppier than its usual year (21% vs 16% annualised volatility).
-- Last month -0.1%, this year +8.2%, past year +7.2%.
+- Last month -1.8%, this year +7.3%, past year +6.5%.
 
 | Stock | Price | 1 week | 1 month | 3 months | This year | 1 year | vs SPY (1 y) | Off 1-y high | P(up) next session |
 |---|---|---|---|---|---|---|---|---|---|
-| AAPL | $339.98 | -0.5% | -4.0% | +2.2% | +25.5% | +24.6% | +17.4% | -5.2% | 46% |
-| MSFT | $462.17 | +0.7% | -5.1% | -9.7% | -3.6% | -4.3% | -11.6% | -16.7% | 49% |
-| NVDA | $136.67 | +1.3% | -10.3% | -40.1% | -26.4% | -27.1% | -34.4% | -42.8% | 51% |
-| AMZN | $271.84 | -0.4% | +5.1% | +9.1% | +17.8% | +17.1% | +9.9% | -4.3% | 48% |
-| GOOGL | $282.05 | -2.7% | -4.4% | -18.0% | -9.6% | -9.8% | -17.1% | -29.8% | 47% |
-| META | $705.19 | -3.7% | +11.4% | -2.7% | +7.2% | +7.4% | +0.2% | -9.2% | 47% |
-| TSLA | $387.54 | -1.2% | -6.3% | +9.2% | -13.8% | -15.7% | -22.9% | -14.7% | 45% |
-| JPM | $308.22 | +0.2% | -4.4% | -6.4% | -2.5% | -3.0% | -10.2% | -15.2% | 54% |
-| XOM | $161.81 | +2.0% | +0.2% | +0.0% | +38.0% | +37.8% | +30.6% | -13.0% | 47% |
-| UNH | $349.50 | +1.6% | -1.0% | -4.2% | +8.7% | +9.0% | +1.8% | -18.9% | 49% |
+| AAPL | $337.33 | -1.5% | -3.9% | +2.2% | +24.5% | +24.0% | +17.5% | -5.9% | 50% |
+| MSFT | $457.31 | -0.6% | -3.8% | -10.6% | -4.7% | -5.4% | -11.9% | -17.6% | 47% |
+| NVDA | $134.85 | -4.2% | -13.8% | -41.5% | -27.4% | -27.8% | -34.3% | -43.5% | 46% |
+| AMZN | $270.02 | -1.2% | +2.9% | +8.8% | +17.0% | +16.1% | +9.7% | -4.9% | 49% |
+| GOOGL | $281.25 | -2.8% | -6.2% | -16.8% | -9.9% | -10.1% | -16.6% | -30.0% | 46% |
+| META | $703.13 | -3.7% | +8.6% | -3.1% | +6.9% | +5.9% | -0.5% | -9.5% | 43% |
+| TSLA | $389.99 | -1.0% | -8.1% | +10.1% | -13.3% | -14.2% | -20.6% | -13.7% | 43% |
+| JPM | $305.29 | -1.2% | -5.8% | -7.9% | -3.4% | -3.8% | -10.3% | -16.0% | 50% |
+| XOM | $163.73 | +2.9% | +1.0% | +0.6% | +39.7% | +38.9% | +32.4% | -12.0% | 44% |
+| UNH | $350.10 | +1.1% | +0.5% | -3.5% | +8.8% | +8.2% | +1.7% | -18.8% | 48% |
 
-## AAPL · $339.98 on 2026-12-30
+## AAPL · $337.33 on 2026-12-31
 
 - Long-term uptrend, but the last couple of months have been mixed (the price and its 50-day average disagree).
-- Neither overbought nor oversold (RSI 47, normal range 30 to 70).
-- A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (20% vs 25% annualised volatility).
+- Neither overbought nor oversold (RSI 44, normal range 30 to 70).
+- A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (21% vs 25% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 17 percentage points.
-- It is close to its 1-year high of $358.54 (-5.2%).
+- It is close to its 1-year high of $358.54 (-5.9%).
 - News mood over the last week: mixed (401 headlines).
-- The models give 46% odds the next session closes above its open (a slight lean to fall). On this stock they were right 50.8% of the time over the last 120 sessions, which is no better than a coin flip.
+- The models give 50% odds the next session closes above its open (a slight lean to fall). On this stock they were right 51.7% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
 
+- 2026-12-31: Apple Stock (AAPL) Slips amid Reports of Hackers Focusing on iOS Exploits - TipRanks
 - 2026-12-30: Apple (AAPL) Stock Slips Near 50-Day Average at $340 - GuruFocus
-- 2026-12-29: Apple (AAPL) Surged Following Record June Quarter Revenue and iPhone Growth
-- 2026-12-30: Apple's memory costs are surging — why that's a warning for Micron and Samsung
+- 2026-12-31: Jim Cramer Says Apple's 2016 Selloff Shows the Danger of Confusing a Falling Stock With a Failing Business - 24/7 Wall St.
 
-## MSFT · $462.17 on 2026-12-30
+## MSFT · $457.31 on 2026-12-31
 
 - Long-term uptrend, but the last couple of months have been mixed (the price and its 50-day average disagree).
-- Neither overbought nor oversold (RSI 48, normal range 30 to 70).
+- Neither overbought nor oversold (RSI 45, normal range 30 to 70).
 - A typical day moves it about 1.4%. Lately it is about as jumpy as its usual year (37% vs 35% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 12 percentage points.
-- It sits 17% below its 1-year high of $554.73.
-- News mood over the last week: negative (337 headlines).
-- The models give 49% odds the next session closes above its open (a slight lean to fall). On this stock they were right 50.0% of the time over the last 120 sessions, which is no better than a coin flip.
+- It sits 18% below its 1-year high of $554.73.
+- News mood over the last week: negative (346 headlines).
+- The models give 47% odds the next session closes above its open (a slight lean to fall). On this stock they were right 50.0% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
 
-- 2026-12-29: Microsoft Stock: Azure's Lead Over Google Cloud Shrinks to $2.5 Billion
-- 2026-12-29: Microsoft Stock: Azure's Lead Over Google Cloud Shrinks to $2.5 Billion - TradingView
-- 2026-12-30: Microsoft (MSFT) Down 0.4%: GF Value $616.25 vs $461.84 - GuruFocus
+- 2026-12-31: MSFT Shares Slip $7.05 as Options Show Rising Hedging Demand - GuruFocus
+- 2026-12-31: The Fund Liquidated Microsoft Corporation (MSFT) Following Concerns Over Aggressive Data Center Capex Accounting - Yahoo Finance
+- 2026-12-31: The Fund Liquidated Microsoft Corporation (MSFT) Following Concerns Over Aggressive Data Center Capex Accounting
 
-## NVDA · $136.67 on 2026-12-30
+## NVDA · $134.85 on 2026-12-31
 
 - Downtrend: the price is below its 50-day and 200-day averages, and the shorter one is below the longer one.
-- Neither overbought nor oversold (RSI 44, normal range 30 to 70).
-- A typical day moves it about 2.5%. Lately it is choppier than its usual year (69% vs 55% annualised volatility).
+- Neither overbought nor oversold (RSI 43, normal range 30 to 70).
+- A typical day moves it about 2.5%. Lately it is about as jumpy as its usual year (69% vs 55% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 34 percentage points.
-- It sits 43% below its 1-year high of $238.86.
-- News mood over the last week: negative (551 headlines).
-- The models give 51% odds the next session closes above its open (a slight lean to rise). On this stock they were right 54.2% of the time over the last 120 sessions, a small but real edge.
+- It sits 44% below its 1-year high of $238.86.
+- News mood over the last week: negative (571 headlines).
+- The models give 46% odds the next session closes above its open (a slight lean to fall). On this stock they were right 53.3% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
 
-- 2026-12-31: Nvidia Stock (NVDA) Falls 2.5% as Chip Stocks Retreat (Dec 30) - Gotrade
-- 2026-12-31: AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off
-- 2026-12-31: Michael Burry sends a strong signal to Nvidia stock investors
+- 2026-12-31: Nvidia closes 2026 down 28%, erases $1.3 trillion in value
+- 2026-12-31: The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27% - The Globe and Mail
+- 2026-12-31: Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout
 
-## AMZN · $271.84 on 2026-12-30
+## AMZN · $270.02 on 2026-12-31
 
 - Uptrend: the price is above its 50-day and 200-day averages, and the shorter one is above the longer one.
-- Neither overbought nor oversold (RSI 60, normal range 30 to 70).
-- A typical day moves it about 1.5%. Lately it is calmer than its usual year (23% vs 35% annualised volatility).
+- Neither overbought nor oversold (RSI 58, normal range 30 to 70).
+- A typical day moves it about 1.4%. Lately it is calmer than its usual year (24% vs 35% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 10 percentage points.
-- It is close to its 1-year high of $284.02 (-4.3%).
-- News mood over the last week: mixed (439 headlines).
-- The models give 48% odds the next session closes above its open (a slight lean to fall). On this stock they were right 49.2% of the time over the last 120 sessions, which is no better than a coin flip.
+- It is close to its 1-year high of $284.02 (-4.9%).
+- News mood over the last week: mixed (442 headlines).
+- The models give 49% odds the next session closes above its open (a slight lean to fall). On this stock they were right 49.2% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
 
+- 2026-12-31: Amazon Stock (AMZN) Slips amid a Highlight of the E-commerce Giant’s Investments in Wyoming - TipRanks
+- 2026-12-31: Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60%
 - 2026-12-30: Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street
-- 2026-12-30: Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks - 24/7 Wall St.
-- 2026-12-31: Why Is Amazon Stock Down? AMZN Falls 0.8% to $271.84 (Dec 30) - Gotrade
 
-## GOOGL · $282.05 on 2026-12-30
+## GOOGL · $281.25 on 2026-12-31
 
 - Downtrend: the price is below its 50-day and 200-day averages, and the shorter one is below the longer one.
 - Neither overbought nor oversold (RSI 47, normal range 30 to 70).
-- A typical day moves it about 1.2%. Lately it is about as jumpy as its usual year (32% vs 35% annualised volatility).
+- A typical day moves it about 1.2%. Lately it is about as jumpy as its usual year (30% vs 35% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 17 percentage points.
 - It sits 30% below its 1-year high of $401.81.
-- News mood over the last week: negative (572 headlines).
-- The models give 47% odds the next session closes above its open (a slight lean to fall). On this stock they were right 57.5% of the time over the last 120 sessions, a meaningful edge, if it lasts.
+- News mood over the last week: negative (569 headlines).
+- The models give 46% odds the next session closes above its open (a slight lean to fall). On this stock they were right 57.5% of the time over the last 120 sessions, a meaningful edge, if it lasts.
 
 Headlines with the strongest tone this week:
 
-- 2026-12-30: Google Stock Falls 1.6% as Alphabet Reports Gemini Theft - FinanceFeeds
-- 2026-12-30: GOOGL: Alphabet Stock Sheds 1.6% After Hacker Steals Gemini AI Code - TradingView
 - 2026-12-30: Alphabet (NASDAQ:GOOGL) Stock Edges Lower Today After Disclosing Cyber Intrusion at a Gemini Test Environment - kalkine.com
+- 2026-12-31: Google Stock (GOOGL) in 2026: Earned $16 a Share, Fell $23 - FourWeekMBA
+- 2026-12-31: Cloudflare Shares Rise Overnight - Alphabet (NASDAQ:GOOGL), Alphabet (NASDAQ:GOOG) - Benzinga
 
-## META · $705.19 on 2026-12-30
+## META · $703.13 on 2026-12-31
 
 - Uptrend: the price is above its 50-day and 200-day averages, and the shorter one is above the longer one.
-- Neither overbought nor oversold (RSI 57, normal range 30 to 70).
+- Neither overbought nor oversold (RSI 56, normal range 30 to 70).
 - A typical day moves it about 1.5%. Lately it is about as jumpy as its usual year (39% vs 44% annualised volatility).
-- Over the past year it beat the S&P 500 (SPY) by 0 percentage points.
-- It is close to its 1-year high of $777.00 (-9.2%).
+- Over the past year it lagged the S&P 500 (SPY) by 1 percentage points.
+- It is close to its 1-year high of $777.00 (-9.5%).
 - News mood over the last week: negative (614 headlines).
-- The models give 47% odds the next session closes above its open (a slight lean to fall). On this stock they were right 47.5% of the time over the last 120 sessions, which is no better than a coin flip.
+- The models give 43% odds the next session closes above its open (a slight lean to fall). On this stock they were right 47.5% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
 
@@ -117,47 +117,47 @@ Headlines with the strongest tone this week:
 - 2026-12-30: Meta, IBD Stock Of The Day, Slips After AI Chief Disparages Humans - Investor's Business Daily
 - 2026-12-30: Meta Platforms (NASDAQ:META) Stock Price Down 2.3% - Here's What Happened - MarketBeat
 
-## TSLA · $387.54 on 2026-12-30
+## TSLA · $389.99 on 2026-12-31
 
 - Uptrend: the price is above its 50-day and 200-day averages, and the shorter one is above the longer one.
-- Neither overbought nor oversold (RSI 52, normal range 30 to 70).
+- Neither overbought nor oversold (RSI 54, normal range 30 to 70).
 - A typical day moves it about 1.4%. Lately it is about as jumpy as its usual year (50% vs 48% annualised volatility).
-- Over the past year it lagged the S&P 500 (SPY) by 23 percentage points.
-- It sits 15% below its 1-year high of $454.43.
-- News mood over the last week: negative (349 headlines).
-- The models give 45% odds the next session closes above its open (a slight lean to fall). On this stock they were right 60.0% of the time over the last 120 sessions, a meaningful edge, if it lasts.
+- Over the past year it lagged the S&P 500 (SPY) by 21 percentage points.
+- It sits 14% below its 1-year high of $451.67.
+- News mood over the last week: negative (374 headlines).
+- The models give 43% odds the next session closes above its open (a slight lean to fall). On this stock they were right 59.2% of the time over the last 120 sessions, a meaningful edge, if it lasts.
 
 Headlines with the strongest tone this week:
 
 - 2026-12-30: Elon Musk Says ‘Tesla Owners Are the Happiest’ After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets
-- 2026-12-30: Tesla Stock (TSLA) Is Heading for an Unusual 15% Yearly Drop due to AI Doubts and Ended SpaceX Talks - TipRanks
-- 2026-12-30: TSLA Stock Down 15% in 2025 as SpaceX Merger Talks End - GuruFocus
+- 2027-01-01: Tesla ($TSLA) loses 13% in 2026, its first yearly drop since 2022 - Drive Tesla Canada
+- 2026-12-31: 'The Relationship With Anthropic Is Very Positive,' Says Elon Musk After Tesla Signed a Long-Term Deal. Tesla Stock Is Down 14% in 2026 - 24/7 Wall St.
 
-## JPM · $308.22 on 2026-12-30
+## JPM · $305.29 on 2026-12-31
 
 - Downtrend: the price is below its 50-day and 200-day averages, and the shorter one is below the longer one.
-- Neither overbought nor oversold (RSI 45, normal range 30 to 70).
+- Neither overbought nor oversold (RSI 42, normal range 30 to 70).
 - A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (22% vs 23% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 10 percentage points.
-- It sits 15% below its 1-year high of $363.37.
-- News mood over the last week: mixed (147 headlines).
-- The models give 54% odds the next session closes above its open (a slight lean to rise). On this stock they were right 47.5% of the time over the last 120 sessions, which is no better than a coin flip.
+- It sits 16% below its 1-year high of $363.37.
+- News mood over the last week: mixed (162 headlines).
+- The models give 50% odds the next session closes above its open (a slight lean to fall). On this stock they were right 46.7% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
 
-- 2026-12-26: JPMorgan Stock (JPM) Down 3.3% in 2026, 14.7% Off Its High - FourWeekMBA
 - 2026-12-30: JPMorgan Chase (JPM) Down 0.1%: GF Value $336.09 vs $311.19 - GuruFocus
 - 2026-12-29: Could Credit Card Rate Cap Derail JPMorgan's NII Growth?
+- 2026-12-31: JPMorgan CEO Jamie Dimon warns ‘someone’s gonna get hurt’ as one debt triggers big risk for retirees
 
-## XOM · $161.81 on 2026-12-30
+## XOM · $163.73 on 2026-12-31
 
 - Long-term uptrend, but the last couple of months have been mixed (the price and its 50-day average disagree).
-- Neither overbought nor oversold (RSI 55, normal range 30 to 70).
-- A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (28% vs 28% annualised volatility).
-- Over the past year it beat the S&P 500 (SPY) by 31 percentage points.
-- It sits 13% below its 1-year high of $186.08.
-- News mood over the last week: positive (125 headlines).
-- The models give 47% odds the next session closes above its open (a slight lean to fall). On this stock they were right 55.8% of the time over the last 120 sessions, a small but real edge.
+- Neither overbought nor oversold (RSI 58, normal range 30 to 70).
+- A typical day moves it about 1.0%. Lately it is about as jumpy as its usual year (29% vs 28% annualised volatility).
+- Over the past year it beat the S&P 500 (SPY) by 32 percentage points.
+- It sits 12% below its 1-year high of $186.08.
+- News mood over the last week: mixed (143 headlines).
+- The models give 44% odds the next session closes above its open (a slight lean to fall). On this stock they were right 55.0% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
 
@@ -165,15 +165,15 @@ Headlines with the strongest tone this week:
 - 2026-12-29: FuelCell Energy Is Down 26% in a Month After an Earnings Miss and an ExxonMobil Patent Fight. What Will It Take to Get FCEL Stock Back to $7.50? - 24/7 Wall St.
 - 2026-12-29: FuelCell Energy Is Down 26% in a Month After an Earnings Miss and an ExxonMobil Patent Fight. What Will It Take to Get FCEL Stock Back to $7.50?
 
-## UNH · $349.50 on 2026-12-30
+## UNH · $350.10 on 2026-12-31
 
 - Downtrend: the price is below its 50-day and 200-day averages, and the shorter one is below the longer one.
 - Neither overbought nor oversold (RSI 46, normal range 30 to 70).
-- A typical day moves it about 1.1%. Lately it is calmer than its usual year (24% vs 36% annualised volatility).
+- A typical day moves it about 1.1%. Lately it is calmer than its usual year (22% vs 36% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 2 percentage points.
 - It sits 19% below its 1-year high of $430.90.
-- News mood over the last week: positive (83 headlines).
-- The models give 49% odds the next session closes above its open (a slight lean to fall). On this stock they were right 50.8% of the time over the last 120 sessions, which is no better than a coin flip.
+- News mood over the last week: positive (74 headlines).
+- The models give 48% odds the next session closes above its open (a slight lean to fall). On this stock they were right 50.0% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
 
