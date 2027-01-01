@@ -1,6 +1,6 @@
 # Market insight
 
-Generated 2027-01-01 02:44 UTC. Plain-language snapshot of each stock. Describes what has happened; it is not a forecast or advice.
+Generated 2027-01-01 08:15 UTC. Plain-language snapshot of each stock. Describes what has happened; it is not a forecast or advice.
 
 ## The market (SPY) · $723.41 on 2026-12-31
 
@@ -28,7 +28,7 @@ Generated 2027-01-01 02:44 UTC. Plain-language snapshot of each stock. Describes
 - A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (21% vs 25% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 17 percentage points.
 - It is close to its 1-year high of $358.54 (-5.9%).
-- News mood over the last week: mixed (401 headlines).
+- News mood over the last week: mixed (417 headlines).
 - The models give 50% odds the next session closes above its open (a slight lean to fall). On this stock they were right 51.7% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -44,14 +44,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.4%. Lately it is about as jumpy as its usual year (37% vs 35% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 12 percentage points.
 - It sits 18% below its 1-year high of $554.73.
-- News mood over the last week: negative (346 headlines).
+- News mood over the last week: negative (348 headlines).
 - The models give 47% odds the next session closes above its open (a slight lean to fall). On this stock they were right 50.0% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
 
+- 2026-12-31: The Fund Liquidated Following Concerns Over Aggressive Data Center Capex Accounting Microsoft Corporation (MSFT) - Yahoo Finance
 - 2026-12-31: MSFT Shares Slip $7.05 as Options Show Rising Hedging Demand - GuruFocus
 - 2026-12-31: The Fund Liquidated Microsoft Corporation (MSFT) Following Concerns Over Aggressive Data Center Capex Accounting - Yahoo Finance
-- 2026-12-31: The Fund Liquidated Microsoft Corporation (MSFT) Following Concerns Over Aggressive Data Center Capex Accounting
 
 ## NVDA · $134.85 on 2026-12-31
 
@@ -60,7 +60,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 2.5%. Lately it is about as jumpy as its usual year (69% vs 55% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 34 percentage points.
 - It sits 44% below its 1-year high of $238.86.
-- News mood over the last week: negative (571 headlines).
+- News mood over the last week: negative (589 headlines).
 - The models give 46% odds the next session closes above its open (a slight lean to fall). On this stock they were right 53.3% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
@@ -76,14 +76,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.4%. Lately it is calmer than its usual year (24% vs 35% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 10 percentage points.
 - It is close to its 1-year high of $284.02 (-4.9%).
-- News mood over the last week: mixed (442 headlines).
+- News mood over the last week: mixed (453 headlines).
 - The models give 49% odds the next session closes above its open (a slight lean to fall). On this stock they were right 49.2% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
 
 - 2026-12-31: Amazon Stock (AMZN) Slips amid a Highlight of the E-commerce Giant’s Investments in Wyoming - TipRanks
 - 2026-12-31: Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60%
-- 2026-12-30: Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street
+- 2026-12-31: Why Is Amazon Stock Down? AMZN Falls 0.8% to $271.84 (Dec 30) - Gotrade
 
 ## GOOGL · $281.25 on 2026-12-31
 
@@ -92,14 +92,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.2%. Lately it is about as jumpy as its usual year (30% vs 35% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 17 percentage points.
 - It sits 30% below its 1-year high of $401.81.
-- News mood over the last week: negative (569 headlines).
+- News mood over the last week: negative (571 headlines).
 - The models give 46% odds the next session closes above its open (a slight lean to fall). On this stock they were right 57.5% of the time over the last 120 sessions, a meaningful edge, if it lasts.
 
 Headlines with the strongest tone this week:
 
-- 2026-12-30: Alphabet (NASDAQ:GOOGL) Stock Edges Lower Today After Disclosing Cyber Intrusion at a Gemini Test Environment - kalkine.com
 - 2026-12-31: Google Stock (GOOGL) in 2026: Earned $16 a Share, Fell $23 - FourWeekMBA
 - 2026-12-31: Cloudflare Shares Rise Overnight - Alphabet (NASDAQ:GOOGL), Alphabet (NASDAQ:GOOG) - Benzinga
+- 2026-12-30: Google Could Match Nvidia's AI Chip Production in 2027
 
 ## META · $703.13 on 2026-12-31
 
@@ -108,7 +108,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.5%. Lately it is about as jumpy as its usual year (39% vs 44% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 1 percentage points.
 - It is close to its 1-year high of $777.00 (-9.5%).
-- News mood over the last week: negative (614 headlines).
+- News mood over the last week: negative (626 headlines).
 - The models give 43% odds the next session closes above its open (a slight lean to fall). On this stock they were right 47.5% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -124,7 +124,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.4%. Lately it is about as jumpy as its usual year (50% vs 48% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 21 percentage points.
 - It sits 14% below its 1-year high of $451.67.
-- News mood over the last week: negative (374 headlines).
+- News mood over the last week: negative (384 headlines).
 - The models give 43% odds the next session closes above its open (a slight lean to fall). On this stock they were right 59.2% of the time over the last 120 sessions, a meaningful edge, if it lasts.
 
 Headlines with the strongest tone this week:
@@ -140,7 +140,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (22% vs 23% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 10 percentage points.
 - It sits 16% below its 1-year high of $363.37.
-- News mood over the last week: mixed (162 headlines).
+- News mood over the last week: mixed (168 headlines).
 - The models give 50% odds the next session closes above its open (a slight lean to fall). On this stock they were right 46.7% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -156,7 +156,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.0%. Lately it is about as jumpy as its usual year (29% vs 28% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 32 percentage points.
 - It sits 12% below its 1-year high of $186.08.
-- News mood over the last week: mixed (143 headlines).
+- News mood over the last week: mixed (148 headlines).
 - The models give 44% odds the next session closes above its open (a slight lean to fall). On this stock they were right 55.0% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
