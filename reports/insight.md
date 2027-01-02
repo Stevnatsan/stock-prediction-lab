@@ -1,6 +1,6 @@
 # Market insight
 
-Generated 2027-01-02 02:42 UTC. Plain-language snapshot of each stock. Describes what has happened; it is not a forecast or advice.
+Generated 2027-01-02 07:44 UTC. Plain-language snapshot of each stock. Describes what has happened; it is not a forecast or advice.
 
 ## The market (SPY) · $723.41 on 2026-12-31
 
@@ -28,7 +28,7 @@ Generated 2027-01-02 02:42 UTC. Plain-language snapshot of each stock. Describes
 - A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (21% vs 25% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 17 percentage points.
 - It is close to its 1-year high of $358.54 (-5.9%).
-- News mood over the last week: mixed (452 headlines).
+- News mood over the last week: mixed (461 headlines).
 - The models give 50% odds the next session closes above its open (a slight lean to fall). On this stock they were right 51.7% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -44,7 +44,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.4%. Lately it is about as jumpy as its usual year (37% vs 35% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 12 percentage points.
 - It sits 18% below its 1-year high of $554.73.
-- News mood over the last week: negative (361 headlines).
+- News mood over the last week: negative (368 headlines).
 - The models give 47% odds the next session closes above its open (a slight lean to fall). On this stock they were right 50.0% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -60,14 +60,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 2.5%. Lately it is about as jumpy as its usual year (69% vs 55% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 34 percentage points.
 - It sits 44% below its 1-year high of $238.86.
-- News mood over the last week: negative (614 headlines).
+- News mood over the last week: negative (634 headlines).
 - The models give 46% odds the next session closes above its open (a slight lean to fall). On this stock they were right 53.3% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
 
 - 2027-01-01: Nvidia Stock Is Down 44% from Its High. Dan Ives Thinks Investors Are Getting AI Wrong - TipRanks
 - 2027-01-01: Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - 24/7 Wall St.
-- 2026-12-31: Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout
+- 2027-01-01: Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson
 
 ## AMZN · $270.02 on 2026-12-31
 
@@ -76,7 +76,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.4%. Lately it is calmer than its usual year (24% vs 35% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 10 percentage points.
 - It is close to its 1-year high of $284.02 (-4.9%).
-- News mood over the last week: mixed (476 headlines).
+- News mood over the last week: mixed (480 headlines).
 - The models give 49% odds the next session closes above its open (a slight lean to fall). On this stock they were right 49.2% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -92,7 +92,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.2%. Lately it is about as jumpy as its usual year (30% vs 35% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 17 percentage points.
 - It sits 30% below its 1-year high of $401.81.
-- News mood over the last week: negative (587 headlines).
+- News mood over the last week: negative (610 headlines).
 - The models give 46% odds the next session closes above its open (a slight lean to fall). On this stock they were right 57.5% of the time over the last 120 sessions, a meaningful edge, if it lasts.
 
 Headlines with the strongest tone this week:
@@ -108,7 +108,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.5%. Lately it is about as jumpy as its usual year (39% vs 44% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 1 percentage points.
 - It is close to its 1-year high of $777.00 (-9.5%).
-- News mood over the last week: negative (646 headlines).
+- News mood over the last week: negative (678 headlines).
 - The models give 43% odds the next session closes above its open (a slight lean to fall). On this stock they were right 47.5% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -124,14 +124,14 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.4%. Lately it is about as jumpy as its usual year (50% vs 48% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 21 percentage points.
 - It sits 14% below its 1-year high of $451.67.
-- News mood over the last week: negative (416 headlines).
+- News mood over the last week: negative (428 headlines).
 - The models give 43% odds the next session closes above its open (a slight lean to fall). On this stock they were right 59.2% of the time over the last 120 sessions, a meaningful edge, if it lasts.
 
 Headlines with the strongest tone this week:
 
 - 2027-01-01: Tesla ($TSLA) loses 13% in 2026, its first yearly drop since 2022 - Drive Tesla Canada
 - 2026-12-31: 'The Relationship With Anthropic Is Very Positive,' Says Elon Musk After Tesla Signed a Long-Term Deal. Tesla Stock Is Down 14% in 2026 - 24/7 Wall St.
-- 2026-12-31: Whitney Tilson Lost Money Shorting Tesla More Than a Decade Ago. Now the Former Hedge Fund Manager Likes That the Stock Is Down 13% This Year - 24/7 Wall St.
+- 2027-01-01: Tesla (TSLA) Stock Falls 13% in 2026 Despite Sales Growth - GuruFocus
 
 ## JPM · $305.29 on 2026-12-31
 
@@ -140,7 +140,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 0.9%. Lately it is about as jumpy as its usual year (22% vs 23% annualised volatility).
 - Over the past year it lagged the S&P 500 (SPY) by 10 percentage points.
 - It sits 16% below its 1-year high of $363.37.
-- News mood over the last week: negative (170 headlines).
+- News mood over the last week: negative (174 headlines).
 - The models give 50% odds the next session closes above its open (a slight lean to fall). On this stock they were right 46.7% of the time over the last 120 sessions, which is no better than a coin flip.
 
 Headlines with the strongest tone this week:
@@ -156,7 +156,7 @@ Headlines with the strongest tone this week:
 - A typical day moves it about 1.0%. Lately it is about as jumpy as its usual year (29% vs 28% annualised volatility).
 - Over the past year it beat the S&P 500 (SPY) by 32 percentage points.
 - It sits 12% below its 1-year high of $186.08.
-- News mood over the last week: mixed (165 headlines).
+- News mood over the last week: mixed (167 headlines).
 - The models give 44% odds the next session closes above its open (a slight lean to fall). On this stock they were right 55.0% of the time over the last 120 sessions, a small but real edge.
 
 Headlines with the strongest tone this week:
